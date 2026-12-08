@@ -1,1 +1,103 @@
-IyAtKi0gbW9kZTogcHl0aG9uIDsgY29kaW5nOiB1dGYtOCAtKi0NCmltcG9ydCBvcyBhcyBfb3MNCmltcG9ydCBzeXMgYXMgX3N5cw0KDQpmcm9tIFB5SW5zdGFsbGVyLnV0aWxzLmhvb2tzIGltcG9ydCBjb2xsZWN0X2FsbCwgY29sbGVjdF9kYXRhX2ZpbGVzLCBjb2xsZWN0X3N1Ym1vZHVsZXMNCg0KYmxvY2tfY2lwaGVyID0gTm9uZQ0KDQojIOiHquWKqOiOt+WPluW9k+WJjSBQeXRob24g546v5aKD55qE5omA5pyJIHNpdGUtcGFja2FnZXMg6Lev5b6EDQpfc2l0ZV9wYWNrYWdlcyA9IFtwIGZvciBwIGluIF9zeXMucGF0aCBpZiAnc2l0ZS1wYWNrYWdlcycgaW4gcCBhbmQgX29zLnBhdGguaXNkaXIocCldDQppZiBub3QgX3NpdGVfcGFja2FnZXM6DQogICAgIyDlm57pgIDvvJrkvb/nlKggc3lzY29uZmlnDQogICAgaW1wb3J0IHN5c2NvbmZpZyBhcyBfc2MNCiAgICBfc3AgPSBfc2MuZ2V0X3BhdGhzKCkuZ2V0KCdwdXJlbGliJywgJycpDQogICAgaWYgX3NwIGFuZCBfb3MucGF0aC5pc2Rpcihfc3ApOg0KICAgICAgICBfc2l0ZV9wYWNrYWdlcyA9IFtfc3BdDQojIFNQRUNQQVRIIOaYryBQeUluc3RhbGxlciDmj5DkvpvnmoTlj5jph4/vvIzmjIflkJEgLnNwZWMg5paH5Lu25omA5Zyo55uu5b2VDQpfaG9va3NfZGlyID0gX29zLnBhdGguam9pbihfb3MucGF0aC5kaXJuYW1lKF9vcy5wYXRoLmFic3BhdGgoU1BFQ1BBVEgpKSwgJ2hvb2tzJykNCg0KIyDmlLbpm4blhbPplK7ljIXnmoTmiYDmnInlhoXlrrkNCmN1c3RvbXRraW50ZXJfZGF0YXMsIGN1c3RvbXRraW50ZXJfYmluYXJpZXMsIGN1c3RvbXRraW50ZXJfaGlkZGVuaW1wb3J0cyA9IGNvbGxlY3RfYWxsKCdjdXN0b210a2ludGVyJykNCnBpbF9kYXRhcywgcGlsX2JpbmFyaWVzLCBwaWxfaGlkZGVuaW1wb3J0cyA9IGNvbGxlY3RfYWxsKCdQSUwnKQ0KbmVtYWNvdW50ZXJfZGF0YXMsIG5lbWFjb3VudGVyX2JpbmFyaWVzLCBuZW1hY291bnRlcl9oaWRkZW5pbXBvcnRzID0gY29sbGVjdF9hbGwoJ25lbWFjb3VudGVyJykNCnlvbG92NV9kYXRhcywgeW9sb3Y1X2JpbmFyaWVzLCB5b2xvdjVfaGlkZGVuaW1wb3J0cyA9IGNvbGxlY3RfYWxsKCd5b2xvdjUnKQ0Kc2VnbWVudF9hbnl0aGluZ19kYXRhcywgc2VnbWVudF9hbnl0aGluZ19iaW5hcmllcywgc2VnbWVudF9hbnl0aGluZ19oaWRkZW5pbXBvcnRzID0gY29sbGVjdF9hbGwoJ3NlZ21lbnRfYW55dGhpbmcnKQ0KDQojIOaUtumbhuWtkOaooeWdl++8iGNvbGxlY3RfYWxsIOWPr+iDvemBl+a8j+eahO+8iQ0KY3VzdG9tdGtpbnRlcl9zdWJtb2R1bGVzID0gY29sbGVjdF9zdWJtb2R1bGVzKCdjdXN0b210a2ludGVyJykNCnlvbG92NV9zdWJtb2R1bGVzID0gY29sbGVjdF9zdWJtb2R1bGVzKCd5b2xvdjUnKQ0KeW9sb3Y1X2RhdGFfZmlsZXMgPSBjb2xsZWN0X2RhdGFfZmlsZXMoJ3lvbG92NScpDQpzZWdtZW50X2FueXRoaW5nX3N1Ym1vZHVsZXMgPSBjb2xsZWN0X3N1Ym1vZHVsZXMoJ3NlZ21lbnRfYW55dGhpbmcnKQ0Kc2VnbWVudF9hbnl0aGluZ19kYXRhX2ZpbGVzID0gY29sbGVjdF9kYXRhX2ZpbGVzKCdzZWdtZW50X2FueXRoaW5nJykNCg0KYSA9IEFuYWx5c2lzKA0KICAgIFsnTmVtYWNvdW50ZXJfZ3VpLnB5J10sDQogICAgcGF0aGV4PV9zaXRlX3BhY2thZ2VzLA0KICAgIGJpbmFyaWVzPVtdLA0KICAgIGRhdGFzPVsNCiAgICAgICAgKCdtb2RlbHMnLCAnbW9kZWxzJyksDQogICAgICAgICgnY29uZicsICdjb25mJyksDQogICAgICAgICgnZG9jJywgJ2RvYycpLA0KICAgIF0gKyBjdXN0b210a2ludGVyX2RhdGFzICsgcGlsX2RhdGFzICsgbmVtYWNvdW50ZXJfZGF0YXMgKyB5b2xvdjVfZGF0YXMgKyB5b2xvdjVfZGF0YV9maWxlcyArIHNlZ21lbnRfYW55dGhpbmdfZGF0YXMgKyBzZWdtZW50X2FueXRoaW5nX2RhdGFfZmlsZXMsDQogICAgaGlkZGVuaW1wb3J0cz1bDQogICAgICAgICd0a2ludGVyJywNCiAgICAgICAgJ3RraW50ZXIudHRrJywNCiAgICAgICAgJ3RraW50ZXIubWVzc2FnZWJveCcsDQogICAgICAgICd0a2ludGVyLmZpbGVkaWFsb2cnLA0KICAgICAgICAnUElMJywNCiAgICAgICAgJ1BJTC5JbWFnZScsDQogICAgICAgICdjdXN0b210a2ludGVyJywNCiAgICAgICAgJ2RhcmtkZXRlY3QnLCAgICAgICAjIGN1c3RvbXRraW50ZXIg5L6d6LWWDQogICAgICAgICd0b3JjaCcsDQogICAgICAgICdjdjInLA0KICAgICAgICAnbnVtcHknLA0KICAgICAgICAncGFuZGFzJywNCiAgICAgICAgJ3NjaXB5JywNCiAgICAgICAgJ3NrbGVhcm4nLA0KICAgICAgICAneW9sb3Y1JywNCiAgICAgICAgJ3NlZ21lbnRfYW55dGhpbmcnLA0KICAgICAgICAnc2V0dXB0b29scycsDQogICAgICAgICdwa2dfcmVzb3VyY2VzJywNCiAgICBdICsgY3VzdG9tdGtpbnRlcl9oaWRkZW5pbXBvcnRzICsgY3VzdG9tdGtpbnRlcl9zdWJtb2R1bGVzICsgcGlsX2hpZGRlbmltcG9ydHMgKyBuZW1hY291bnRlcl9oaWRkZW5pbXBvcnRzICsgeW9sb3Y1X2hpZGRlbmltcG9ydHMgKyB5b2xvdjVfc3VibW9kdWxlcyArIHNlZ21lbnRfYW55dGhpbmdfaGlkZGVuaW1wb3J0cyArIHNlZ21lbnRfYW55dGhpbmdfc3VibW9kdWxlcywNCiAgICBob29rc3BhdGg9W19ob29rc19kaXJdLA0KICAgIGhvb2tzY29uZmlnPXt9LA0KICAgIHJ1bnRpbWVfaG9va3M9W10sDQogICAgZXhjbHVkZXM9WydQeVF0NScsICdQeVF0NS5RdENvcmUnLCAnUHlRdDUuUXRHdWknLCAnUHlRdDUuUXRXaWRnZXRzJ10sDQogICAgd2luX25vX3ByZWZlcl9yZWRpcmVjdHM9RmFsc2UsDQogICAgd2luX3ByaXZhdGVfYXNzZW1ibGllcz1GYWxzZSwNCiAgICBjaXBoZXI9YmxvY2tfY2lwaGVyLA0KICAgIG5vYXJjaGl2ZT1GYWxzZSwNCikNCg0KcHl6ID0gUFlaKGEucHVyZSwgYS56aXBwZWRfZGF0YSwgY2lwaGVyPWJsb2NrX2NpcGhlcikNCg0KZXhlID0gRVhFKA0KICAgIHB5eiwNCiAgICBhLnNjcmlwdHMsDQogICAgW10sDQogICAgZXhjbHVkZV9iaW5hcmllcz1UcnVlLA0KICAgIG5hbWU9J1BDTkNvdW50ZXInLA0KICAgIGRlYnVnPUZhbHNlLA0KICAgIGJvb3Rsb2FkZXJfaWdub3JlX3NpZ25hbHM9RmFsc2UsDQogICAgc3RyaXA9RmFsc2UsDQogICAgdXB4PVRydWUsDQogICAgY29uc29sZT1GYWxzZSwgICMg5YWz6Zet5o6n5Yi25Y+w56qX5Y+jDQogICAgZGlzYWJsZV93aW5kb3dlZF90cmFjZWJhY2s9RmFsc2UsDQogICAgYXJndl9lbXVsYXRpb249RmFsc2UsDQogICAgdGFyZ2V0X2FyY2g9Tm9uZSwNCiAgICBjb2Rlc2lnbl9pZGVudGl0eT1Ob25lLA0KICAgIGVudGl0bGVtZW50c19maWxlPU5vbmUsDQogICAgaWNvbj0nY29uZi9pY29uLmljbycgaWYgX19pbXBvcnRfXygnb3MnKS5wYXRoLmV4aXN0cygnY29uZi9pY29uLmljbycpIGVsc2UgTm9uZSwNCikNCg0KY29sbCA9IENPTExFQ1QoDQogICAgZXhlLA0KICAgIGEuYmluYXJpZXMgKyBjdXN0b210a2ludGVyX2JpbmFyaWVzICsgcGlsX2JpbmFyaWVzICsgbmVtYWNvdW50ZXJfYmluYXJpZXMgKyB5b2xvdjVfYmluYXJpZXMgKyBzZWdtZW50X2FueXRoaW5nX2JpbmFyaWVzLA0KICAgIGEuemlwZmlsZXMsDQogICAgYS5kYXRhcywNCiAgICBzdHJpcD1GYWxzZSwNCiAgICB1cHg9VHJ1ZSwNCiAgICB1cHhfZXhjbHVkZT1bXSwNCiAgICBuYW1lPSdQQ05Db3VudGVyJywNCikNCg==
+# -*- mode: python ; coding: utf-8 -*-
+import os as _os
+import sys as _sys
+
+from PyInstaller.utils.hooks import collect_all, collect_data_files, collect_submodules
+
+block_cipher = None
+
+# 自动获取当前 Python 环境的所有 site-packages 路径
+_site_packages = [p for p in _sys.path if 'site-packages' in p and _os.path.isdir(p)]
+if not _site_packages:
+    # 回退：使用 sysconfig
+    import sysconfig as _sc
+    _sp = _sc.get_paths().get('purelib', '')
+    if _sp and _os.path.isdir(_sp):
+        _site_packages = [_sp]
+# SPECPATH 是 PyInstaller 提供的变量，指向 .spec 文件所在目录
+_hooks_dir = _os.path.join(_os.path.dirname(_os.path.abspath(SPECPATH)), 'hooks')
+
+# 收集关键包的所有内容
+customtkinter_datas, customtkinter_binaries, customtkinter_hiddenimports = collect_all('customtkinter')
+pil_datas, pil_binaries, pil_hiddenimports = collect_all('PIL')
+nemacounter_datas, nemacounter_binaries, nemacounter_hiddenimports = collect_all('nemacounter')
+yolov5_datas, yolov5_binaries, yolov5_hiddenimports = collect_all('yolov5')
+segment_anything_datas, segment_anything_binaries, segment_anything_hiddenimports = collect_all('segment_anything')
+
+# 收集子模块（collect_all 可能遗漏的）
+customtkinter_submodules = collect_submodules('customtkinter')
+yolov5_submodules = collect_submodules('yolov5')
+yolov5_data_files = collect_data_files('yolov5')
+segment_anything_submodules = collect_submodules('segment_anything')
+segment_anything_data_files = collect_data_files('segment_anything')
+
+a = Analysis(
+    ['Nemacounter_gui.py'],
+    pathex=_site_packages,
+    binaries=[],
+    datas=[
+        ('models', 'models'),
+        ('conf', 'conf'),
+        ('doc', 'doc'),
+    ] + customtkinter_datas + pil_datas + nemacounter_datas + yolov5_datas + yolov5_data_files + segment_anything_datas + segment_anything_data_files,
+    hiddenimports=[
+        'tkinter',
+        'tkinter.ttk',
+        'tkinter.messagebox',
+        'tkinter.filedialog',
+        'PIL',
+        'PIL.Image',
+        'customtkinter',
+        'darkdetect',       # customtkinter 依赖
+        'torch',
+        'cv2',
+        'numpy',
+        'pandas',
+        'scipy',
+        'sklearn',
+        'yolov5',
+        'segment_anything',
+        'setuptools',
+        'pkg_resources',
+    ] + customtkinter_hiddenimports + customtkinter_submodules + pil_hiddenimports + nemacounter_hiddenimports + yolov5_hiddenimports + yolov5_submodules + segment_anything_hiddenimports + segment_anything_submodules,
+    hookspath=[_hooks_dir],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=['PyQt5', 'PyQt5.QtCore', 'PyQt5.QtGui', 'PyQt5.QtWidgets'],
+    win_no_prefer_redirects=False,
+    win_private_assemblies=False,
+    cipher=block_cipher,
+    noarchive=False,
+)
+
+pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    [],
+    exclude_binaries=True,
+    name='PCNCounter',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    console=False,  # 关闭控制台窗口
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon='conf/icon.ico' if __import__('os').path.exists('conf/icon.ico') else None,
+)
+
+coll = COLLECT(
+    exe,
+    a.binaries + customtkinter_binaries + pil_binaries + nemacounter_binaries + yolov5_binaries + segment_anything_binaries,
+    a.zipfiles,
+    a.datas,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    name='PCNCounter',
+)

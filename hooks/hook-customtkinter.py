@@ -1,1 +1,46 @@
-ZnJvbSBQeUluc3RhbGxlci51dGlscy5ob29rcyBpbXBvcnQgY29sbGVjdF9zdWJtb2R1bGVzLCBjb2xsZWN0X2RhdGFfZmlsZXMNCg0KIyDmlLbpm4YgY3VzdG9tdGtpbnRlciDmiYDmnInlrZDmqKHlnZcNCmhpZGRlbmltcG9ydHMgPSBjb2xsZWN0X3N1Ym1vZHVsZXMoJ2N1c3RvbXRraW50ZXInKQ0KDQojIOaUtumbhuaVsOaNruaWh+S7tu+8iOS4u+mimEpTT07nrYnvvIkNCmRhdGFzID0gY29sbGVjdF9kYXRhX2ZpbGVzKCdjdXN0b210a2ludGVyJykNCg0KIyDmiYvliqjmt7vliqDlrrnmmJPpgZfmvI/nmoTph43opoHlrZDmqKHlnZcNCmhpZGRlbmltcG9ydHMgKz0gWw0KICAgICdjdXN0b210a2ludGVyJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLmN0a190aycsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy5jdGtfdG9wbGV2ZWwnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cycsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLmNvcmVfcmVuZGVyaW5nJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY29yZV93aWRnZXRfY2xhc3NlcycsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLmN0a19idXR0b24nLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfY2FudmFzJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX2NoZWNrYm94JywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX2NvbWJvYm94JywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX2VudHJ5JywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX2ZyYW1lJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX2xhYmVsJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX29wdGlvbm1lbnUnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfcHJvZ3Jlc3NiYXInLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfcmFkaW9idXR0b24nLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfc2Nyb2xsYmFyJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX3Njcm9sbGFibGVfZnJhbWUnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfc2VnbWVudGVkX2J1dHRvbicsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLmN0a19zbGlkZXInLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfc3dpdGNoJywNCiAgICAnY3VzdG9tdGtpbnRlci53aW5kb3dzLndpZGdldHMuY3RrX3RhYnZpZXcnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5jdGtfdGV4dGJveCcsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLmZvbnQnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy5pbWFnZScsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLnNjYWxpbmcnLA0KICAgICdjdXN0b210a2ludGVyLndpbmRvd3Mud2lkZ2V0cy50aGVtZScsDQogICAgJ2N1c3RvbXRraW50ZXIud2luZG93cy53aWRnZXRzLnV0aWxpdHknLA0KICAgICMg5L6d6LWWDQogICAgJ2RhcmtkZXRlY3QnLA0KICAgICdwYWNrYWdpbmcnLA0KXQ0KDQojIOWOu+mHjQ0KaGlkZGVuaW1wb3J0cyA9IGxpc3Qoc2V0KGhpZGRlbmltcG9ydHMpKQ0K
+from PyInstaller.utils.hooks import collect_submodules, collect_data_files
+
+# 收集 customtkinter 所有子模块
+hiddenimports = collect_submodules('customtkinter')
+
+# 收集数据文件（主题JSON等）
+datas = collect_data_files('customtkinter')
+
+# 手动添加容易遗漏的重要子模块
+hiddenimports += [
+    'customtkinter',
+    'customtkinter.windows',
+    'customtkinter.windows.ctk_tk',
+    'customtkinter.windows.ctk_toplevel',
+    'customtkinter.windows.widgets',
+    'customtkinter.windows.widgets.core_rendering',
+    'customtkinter.windows.widgets.core_widget_classes',
+    'customtkinter.windows.widgets.ctk_button',
+    'customtkinter.windows.widgets.ctk_canvas',
+    'customtkinter.windows.widgets.ctk_checkbox',
+    'customtkinter.windows.widgets.ctk_combobox',
+    'customtkinter.windows.widgets.ctk_entry',
+    'customtkinter.windows.widgets.ctk_frame',
+    'customtkinter.windows.widgets.ctk_label',
+    'customtkinter.windows.widgets.ctk_optionmenu',
+    'customtkinter.windows.widgets.ctk_progressbar',
+    'customtkinter.windows.widgets.ctk_radiobutton',
+    'customtkinter.windows.widgets.ctk_scrollbar',
+    'customtkinter.windows.widgets.ctk_scrollable_frame',
+    'customtkinter.windows.widgets.ctk_segmented_button',
+    'customtkinter.windows.widgets.ctk_slider',
+    'customtkinter.windows.widgets.ctk_switch',
+    'customtkinter.windows.widgets.ctk_tabview',
+    'customtkinter.windows.widgets.ctk_textbox',
+    'customtkinter.windows.widgets.font',
+    'customtkinter.windows.widgets.image',
+    'customtkinter.windows.widgets.scaling',
+    'customtkinter.windows.widgets.theme',
+    'customtkinter.windows.widgets.utility',
+    # 依赖
+    'darkdetect',
+    'packaging',
+]
+
+# 去重
+hiddenimports = list(set(hiddenimports))

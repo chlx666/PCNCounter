@@ -1,1 +1,14 @@
-DQoNCmZyb20gbmVtYWNvdW50ZXIuYXJnc3BhcnNlcnMgaW1wb3J0IHNlZ21lbnRhdGlvbl9hcmd1bWVudF9wYXJzZXINCmZyb20gbmVtYWNvdW50ZXIuc2VnbWVudGF0aW9uIGltcG9ydCBzZWdtZW50YXRpb25fd29ya2Zsb3cNCg0KDQogICAgDQogICAgDQppZiBfX25hbWVfXz09Il9fbWFpbl9fIjoNCiAgICBhcmdzID0gc2VnbWVudGF0aW9uX2FyZ3VtZW50X3BhcnNlcigpDQogICAgIyBUcmFuc2Zvcm0gdGhlIGFyZ3BhcnNlIG91dHB1dCB0byBhIGRpY3Rpb25hcnkgd2hpY2ggY29udGFpbnMgDQogICAgIyB0aGUgYXJndW1lbnRzIGFuZCB0aGVpciB2YWx1ZXMNCiAgICBkY3RfYXJncyA9IHZhcnMoYXJncykNCiAgICBzZWdtZW50YXRpb25fd29ya2Zsb3coZGN0X2FyZ3MpDQo=
+
+
+from nemacounter.argsparsers import segmentation_argument_parser
+from nemacounter.segmentation import segmentation_workflow
+
+
+    
+    
+if __name__=="__main__":
+    args = segmentation_argument_parser()
+    # Transform the argparse output to a dictionary which contains 
+    # the arguments and their values
+    dct_args = vars(args)
+    segmentation_workflow(dct_args)

@@ -1,1 +1,171 @@
-IyBQQ05Db3VudGVyIOmprOmTg+iWr+WtouWbiue6v+iZq+ajgOa1i+W3peWFtw0KDQojIyDmpoLov7ANCg0KUENOQ291bnRlciAoUG90YXRvIEN5c3QgTmVtYXRvZGUgQ291bnRlcikg5piv5LiA5qy+5LiT5Li66ams6ZOD6Jav5a2i5ZuK57q/6Jmr5qOA5rWL6K6+6K6h55qE5bel5YW377yM6ZuG5oiQ5LqG55uu5qCH5qOA5rWL44CB5omL5Yqo57yW6L6R5ZKM55uu5qCH5YiG5Ymy5LiJ5aSn5Yqf6IO944CC6L2v5Lu26YeH55SoIFlPTE92NSDnm67moIfmo4DmtYvmqKHlnovjgIFPcGVuQ1Yg5Zu+5YOP5aSE55CG5bqT5ZKMIFNBTSAoU2VnbWVudCBBbnl0aGluZyBNb2RlbCkg5YiG5Ymy5qih5Z6L44CCDQoNCiMjIOezu+e7n+imgeaxgg0KDQp8IOmhueebriB8IOacgOS9juimgeaxgiB8IOaOqOiNkOmFjee9riB8DQp8LS0tLS0tfC0tLS0tLS0tLXwtLS0tLS0tLS18DQp8IOaTjeS9nOezu+e7nyB8IFdpbmRvd3MgMTAgLyBMaW51eCAvIG1hY09TIHwgV2luZG93cyAxMSB8DQp8IFB5dGhvbiB8IDMuMTArIHwgMy4xMCDmiJYgMy4xMSB8DQp8IOWGheWtmCB8IDggR0IgfCAxNiBHQiDmiJbku6XkuIogfA0KfCDmmL7ljaEgfCDml6DopoHmsYIgfCBOVklESUEgQ1VEQSDmlK/mjIHnmoRHUFUgfA0KfCDlrZjlgqjnqbrpl7QgfCA1IEdCIHwgMTAgR0Ig5oiW5Lul5LiKIHwNCg0KIyMg5a6J6KOF5oyH5Y2XDQoNCiMjIyBXaW5kb3dzIOezu+e7nw0KDQoxLiAqKuS4i+i9veW5tuWuieijhSBQeXRob24qKg0KICAgLSDorr/pl64gaHR0cHM6Ly93d3cucHl0aG9uLm9yZy9kb3dubG9hZHMvd2luZG93cy8NCiAgIC0g5LiL6L29IFdpbmRvd3MgaW5zdGFsbGVyICh4NjQpDQogICAtICoq6YeN6KaBKio6IOWuieijheaXtuWLvumAiSAiQWRkIFB5dGhvbiB0byBQQVRIIg0KDQoyLiAqKuS4i+i9veW5tuWuieijhSBBbmFjb25kYSoqDQogICAtIOiuv+mXriBodHRwczovL3d3dy5hbmFjb25kYS5jb20vcHJvZHVjdHMvaW5kaXZpZHVhbA0KICAgLSDkuIvovb3lubblronoo4UgQW5hY29uZGENCg0KMy4gKirkuIvovb3pobnnm67mlofku7YqKg0KICAgYGBgYmFzaA0KICAgIyDku45HaXRIdWLlhYvpmobmiJbkuIvovb3pobnnm64NCiAgICMg5bCG6aG555uu5pS+5Zyo5qGM6Z2i5oiW5pa55L6/6K6/6Zeu55qE5L2N572uDQogICBgYGANCg0KNC4gKirkuIvovb3mqKHlnovmlofku7YqKg0KICAgLSBTQU3liIblibLmqKHlnos6IGh0dHBzOi8vaWFzdGF0ZS5ib3guY29tL3MvYWtwcWwwamx2YmQ1bW13MjZlMmxneWE0dWw5aDF4dWENCiAgIC0g5qOA5rWL5qih5Z6LOiBodHRwczovL2lhc3RhdGUuYm94LmNvbS9zL2U5a2Zwa2prcmZweWUwd2dqZTIwNTAyM3hwY21jZ3ZzDQogICAtIOWwhuS4i+i9veeahCBgLnB0aGAg5ZKMIGAucHRgIOaWh+S7tuaUvuWFpSBgbW9kZWxzL2Ag5paH5Lu25aS5DQoNCjUuICoq5Yib5bu6Q29uZGHnjq/looMqKg0KICAgYGBgYmFzaA0KICAgY29uZGEgY3JlYXRlIC1uIFBDTkNvdW50ZXIgcHl0aG9uPTMuMTANCiAgIGNvbmRhIGFjdGl2YXRlIFBDTkNvdW50ZXINCiAgIGBgYA0KDQo2LiAqKuWuieijheS+nei1lioqDQogICBgYGBiYXNoDQogICBjZCBDOlxVc2Vyc1zkvaDnmoTnlKjmiLflkI1cRGVza3RvcFxQQ05Db3VudGVyDQogICBwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHNfd2luZG93cy50eHQNCiAgIGBgYA0KDQojIyMgTGludXgg57O757ufDQoNCjEuICoq5a6J6KOFIFB5dGhvbiDlkowgY29uZGEqKg0KICAgYGBgYmFzaA0KICAgIyDkvb/nlKhjb25kYeWIm+W7uueOr+Wigw0KICAgY29uZGEgY3JlYXRlIC1uIFBDTkNvdW50ZXIgcHl0aG9uPTMuMTANCiAgIGNvbmRhIGFjdGl2YXRlIFBDTkNvdW50ZXINCiAgIGBgYA0KDQoyLiAqKuS4i+i9veaooeWei+aWh+S7tioq77yI5ZCMV2luZG93c++8iQ0KDQozLiAqKuWuieijheS+nei1lioqDQogICBgYGBiYXNoDQogICBwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHNfbGludXgudHh0DQogICBgYGANCg0KIyMg6L+Q6KGM6L2v5Lu2DQoNCuavj+asoeS9v+eUqOi9r+S7tuaXtu+8jOaMieS7peS4i+atpemqpOaTjeS9nO+8mg0KDQpgYGBiYXNoDQojIDEuIOaJk+W8gEFuYWNvbmRhIFByb21wdA0KIyAyLiDmv4DmtLvnjq/looMNCmNvbmRhIGFjdGl2YXRlIFBDTkNvdW50ZXINCg0KIyAzLiDov5vlhaXpobnnm67nm67lvZUNCmNkIEM6XFVzZXJzXOS9oOeahOeUqOaIt+WQjVxEZXNrdG9wXFBDTkNvdW50ZXINCg0KIyA0LiDov5DooYxHVUkNCnB5dGhvbiBOZW1hY291bnRlcl9ndWkucHkNCmBgYA0KDQojIyDkvb/nlKjmlZnnqIsNCg0KIyMjIOeVjOmdouW4g+WxgA0KDQrova/ku7bnlYzpnaLliIbkuLrvvJoNCi0gKirlt6bkvqfovrnmoI8qKjog56Gs5Lu26K6+572u44CB5aSW6KeC6K6+572u44CB5qih5Z6L6YCJ5oupDQotICoq5Li75Yy65Z+fKio6IOS4ieS4quWKn+iDveagh+etvumhte+8iOebruagh+ajgOa1i+OAgeaJi+WKqOe8lui+keOAgeebruagh+WIhuWJsu+8iQ0KDQojIyMg55uu5qCH5qOA5rWLDQoNCueUqOS6juiHquWKqOajgOa1i+WbvuWDj+S4reeahOmprOmTg+iWr+WtouWbiue6v+iZq+OAgg0KDQoqKuaTjeS9nOatpemqpO+8mioqDQoxLiDovpPlhaXpobnnm67lkI3np7ANCjIuIOeCueWHuyLpgInmi6ki5oyJ6ZKu6YCJ5oup5YyF5ZCr5b6F5qOA5rWL5Zu+5YOP55qE5paH5Lu25aS5DQozLiDngrnlh7si6YCJ5oupIuaMiemSrumAieaLqee7k+aenOS/neWtmOebruW9lQ0KNC4g6LCD5pW05qOA5rWL5Y+C5pWw77yaDQogICAtICoq572u5L+h5bqm6ZiI5YC8Kio6IOaOp+WItuajgOa1i+eBteaVj+W6pu+8iDAuMC0xLjDvvIkNCiAgIC0gKirph43lj6DpmIjlgLwqKjog5o6n5Yi25qGG6YeN5Y+g6L+H5ruk77yIMC4wLTEuMO+8iQ0KNS4g5aaC6ZyA5L+d5a2Y5bim5qOA5rWL5qGG55qE5Zu+5YOP77yM5byA5ZCvIuS/neWtmOajgOa1i+e7k+aenOWbvuWDjyINCjYuIOeCueWHuyLlvIDlp4vmo4DmtYsi5oyJ6ZKuDQoNCioq6L6T5Ye65paH5Lu277yaKioNCi0gYGdsb2JpbmZvX+mhueebruWQjS5jc3ZgOiDmo4DmtYvnu5PmnpzmlbDmja4NCi0gYGltYWdlc193aXRoX2JveGVzL2A6IOW4puajgOa1i+ahhueahOWbvuWDj++8iOWmguaenOW8gOWQr++8iQ0KDQojIyMg5omL5Yqo57yW6L6RDQoNCuWvueajgOa1i+e7k+aenOi/m+ihjOS6uuW3peagoeato+OAgg0KDQoqKuaTjeS9nOatpemqpO+8mioqDQoxLiDovpPlhaXpobnnm67lkI3np7ANCjIuIOmAieaLqeebruagh+ajgOa1i+mYtuauteeUn+aIkOeahCBgZ2xvYmluZm9f6aG555uu5ZCNLmNzdmAg5paH5Lu2DQozLiDpgInmi6novpPlh7rnm67lvZUNCjQuIOeCueWHuyLlvIDlp4vnvJbovpEi5ZCv5Yqo57yW6L6R5bel5YW3DQoNCioq57yW6L6R5Yqf6IO977yaKioNCi0g5bem6ZSu54K55Ye7OiDmt7vliqDmlrDmo4DmtYvnm67moIcNCi0g5Y+z6ZSu54K55Ye7OiDliKDpmaTmo4DmtYvnm67moIcNCi0g5oyJ5L2P5ouW5YqoOiDosIPmlbTovrnnlYzmoYbkvY3nva4NCi0g5oyJ5L2P6KeS54K55ouW5YqoOiDosIPmlbTovrnnlYzmoYblpKflsI8NCg0KIyMjIOebruagh+WIhuWJsg0KDQrlr7nmo4DmtYvliLDnmoTnm67moIfov5vooYznsr7nu4bliIblibLjgIINCg0KKirmk43kvZzmraXpqqTvvJoqKg0KMS4g6YCJ5oupIGdsb2JpbmZvLmNzdiDmlofku7bvvIjmnaXoh6rnm67moIfmo4DmtYvmiJbmiYvliqjnvJbovpHvvIkNCjIuIOWmgumcgOS/neWtmOWIhuWJsue7k+aenOWbvuWDj++8jOW8gOWQryLkv53lrZjliIblibLnu5Pmnpzlm77lg48iDQozLiDngrnlh7si5byA5aeL5YiG5YmyIuaMiemSrg0KNC4g562J5b6F6L+b5bqm5p2h5a6M5oiQDQoNCioq6L6T5Ye65paH5Lu277yaKioNCi0g5YiG5Ymy5o6p56CB5Zu+5YOPDQotIOW9qeiJsuWIhuWJsue7k+aenO+8iOWmguaenOW8gOWQr+S/neWtmOmAiemhue+8iQ0KDQojIyDlj4LmlbDor7TmmI4NCg0KfCDlj4LmlbAgfCDpu5jorqTlgLwgfCDor7TmmI4gfA0KfC0tLS0tLXwtLS0tLS0tLXwtLS0tLS18DQp8IOe9ruS/oeW6pumYiOWAvCB8IDAuNSB8IOWPquS/neeVmeamgueOh+Wkp+S6juatpOWAvOeahOajgOa1i+e7k+aenCB8DQp8IOmHjeWPoOmYiOWAvCB8IDAuMyB8IOi/h+a7pOmHjeWPoOW6pui2hei/h+atpOWAvOeahOmHjeWkjeajgOa1i+ahhiB8DQp8IOacgOWkp0NQVeaguOW/g+aVsCB8IC0xIHwgLTHooajnpLrkvb/nlKjmiYDmnInlj6/nlKjmoLjlv4MgfA0KDQojIyDluLjop4Hpl67popgNCg0KKipROiDmo4DmtYvnu5PmnpzkuLrnqbrmgI7kuYjlip7vvJ8qKg0KLSDpmY3kvY7nva7kv6HluqbpmIjlgLwNCi0g5qOA5p+l5Zu+5YOP6LSo6YeP5ZKM5qC85byPDQotIOehruiupOaooeWei+aWh+S7tuato+ehruaUvue9rg0KDQoqKlE6IEdQVeS4jeWPr+eUqO+8nyoqDQotIOehruiupOWuieijheS6hk5WSURJQempseWKqA0KLSDnoa7orqTlronoo4XkuoZDVURB5ZKMY3VETk4NCi0g5qOA5p+lUHlUb3JjaOaYr+WQpuaUr+aMgUNVREENCg0KKipROiDlpoLkvZXmt7vliqDoh6rlrprkuYnmqKHlnovvvJ8qKg0KLSDlsIbmlrDnmoQgYC5wdGAg5qih5Z6L5paH5Lu25pS+5YWlIGBtb2RlbHMvYCDnm67lvZUNCi0g6YeN5ZCv6L2v5Lu25ZCO5Y+v5Zyo5LiL5ouJ6I+c5Y2V5Lit6YCJ5oupDQoNCiMjIOaKgOacr+aUr+aMgQ0KDQrlpoLmnInpl67popjmiJblu7rorq7vvIzor7fogZTns7vlvIDlj5Hlm6LpmJ/jgIINCg0KIyMg6K645Y+v6K+BDQoNCuacrOi9r+S7tuS7heS+m+eglOeptuS9v+eUqOOAgg0K
+# PCNCounter 马铃薯孢囊线虫检测工具
+
+## 概述
+
+PCNCounter (Potato Cyst Nematode Counter) 是一款专为马铃薯孢囊线虫检测设计的工具，集成了目标检测、手动编辑和目标分割三大功能。软件采用 YOLOv5 目标检测模型、OpenCV 图像处理库和 SAM (Segment Anything Model) 分割模型。
+
+## 系统要求
+
+| 项目 | 最低要求 | 推荐配置 |
+|------|---------|---------|
+| 操作系统 | Windows 10 / Linux / macOS | Windows 11 |
+| Python | 3.10+ | 3.10 或 3.11 |
+| 内存 | 8 GB | 16 GB 或以上 |
+| 显卡 | 无要求 | NVIDIA CUDA 支持的GPU |
+| 存储空间 | 5 GB | 10 GB 或以上 |
+
+## 安装指南
+
+### Windows 系统
+
+1. **下载并安装 Python**
+   - 访问 https://www.python.org/downloads/windows/
+   - 下载 Windows installer (x64)
+   - **重要**: 安装时勾选 "Add Python to PATH"
+
+2. **下载并安装 Anaconda**
+   - 访问 https://www.anaconda.com/products/individual
+   - 下载并安装 Anaconda
+
+3. **下载项目文件**
+   ```bash
+   # 从GitHub克隆或下载项目
+   # 将项目放在桌面或方便访问的位置
+   ```
+
+4. **下载模型文件**
+   - SAM分割模型: https://iastate.box.com/s/akpql0jlvbd5mmw26e2lgya4ul9h1xua
+   - 检测模型: https://iastate.box.com/s/e9kfpkjkrfpye0wgje205023xpcmcgvs
+   - 将下载的 `.pth` 和 `.pt` 文件放入 `models/` 文件夹
+
+5. **创建Conda环境**
+   ```bash
+   conda create -n PCNCounter python=3.10
+   conda activate PCNCounter
+   ```
+
+6. **安装依赖**
+   ```bash
+   cd C:\Users\你的用户名\Desktop\PCNCounter
+   pip install -r requirements_windows.txt
+   ```
+
+### Linux 系统
+
+1. **安装 Python 和 conda**
+   ```bash
+   # 使用conda创建环境
+   conda create -n PCNCounter python=3.10
+   conda activate PCNCounter
+   ```
+
+2. **下载模型文件**（同Windows）
+
+3. **安装依赖**
+   ```bash
+   pip install -r requirements_linux.txt
+   ```
+
+## 运行软件
+
+每次使用软件时，按以下步骤操作：
+
+```bash
+# 1. 打开Anaconda Prompt
+# 2. 激活环境
+conda activate PCNCounter
+
+# 3. 进入项目目录
+cd C:\Users\你的用户名\Desktop\PCNCounter
+
+# 4. 运行GUI
+python Nemacounter_gui.py
+```
+
+## 使用教程
+
+### 界面布局
+
+软件界面分为：
+- **左侧边栏**: 硬件设置、外观设置、模型选择
+- **主区域**: 三个功能标签页（目标检测、手动编辑、目标分割）
+
+### 目标检测
+
+用于自动检测图像中的马铃薯孢囊线虫。
+
+**操作步骤：**
+1. 输入项目名称
+2. 点击"选择"按钮选择包含待检测图像的文件夹
+3. 点击"选择"按钮选择结果保存目录
+4. 调整检测参数：
+   - **置信度阈值**: 控制检测灵敏度（0.0-1.0）
+   - **重叠阈值**: 控制框重叠过滤（0.0-1.0）
+5. 如需保存带检测框的图像，开启"保存检测结果图像"
+6. 点击"开始检测"按钮
+
+**输出文件：**
+- `globinfo_项目名.csv`: 检测结果数据
+- `images_with_boxes/`: 带检测框的图像（如果开启）
+
+### 手动编辑
+
+对检测结果进行人工校正。
+
+**操作步骤：**
+1. 输入项目名称
+2. 选择目标检测阶段生成的 `globinfo_项目名.csv` 文件
+3. 选择输出目录
+4. 点击"开始编辑"启动编辑工具
+
+**编辑功能：**
+- 左键点击: 添加新检测目标
+- 右键点击: 删除检测目标
+- 按住拖动: 调整边界框位置
+- 按住角点拖动: 调整边界框大小
+
+### 目标分割
+
+对检测到的目标进行精细分割。
+
+**操作步骤：**
+1. 选择 globinfo.csv 文件（来自目标检测或手动编辑）
+2. 如需保存分割结果图像，开启"保存分割结果图像"
+3. 点击"开始分割"按钮
+4. 等待进度条完成
+
+**输出文件：**
+- 分割掩码图像
+- 彩色分割结果（如果开启保存选项）
+
+## 参数说明
+
+| 参数 | 默认值 | 说明 |
+|------|--------|------|
+| 置信度阈值 | 0.5 | 只保留概率大于此值的检测结果 |
+| 重叠阈值 | 0.3 | 过滤重叠度超过此值的重复检测框 |
+| 最大CPU核心数 | -1 | -1表示使用所有可用核心 |
+
+## 常见问题
+
+**Q: 检测结果为空怎么办？**
+- 降低置信度阈值
+- 检查图像质量和格式
+- 确认模型文件正确放置
+
+**Q: GPU不可用？**
+- 确认安装了NVIDIA驱动
+- 确认安装了CUDA和cuDNN
+- 检查PyTorch是否支持CUDA
+
+**Q: 如何添加自定义模型？**
+- 将新的 `.pt` 模型文件放入 `models/` 目录
+- 重启软件后可在下拉菜单中选择
+
+## 技术支持
+
+如有问题或建议，请联系开发团队。
+
+## 许可证
+
+本软件仅供研究使用。

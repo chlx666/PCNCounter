@@ -1,1 +1,260 @@
-IiIiCuS7juOAjOeUu+S6huahhueahOWbvueJh+OAjeWPjeWQkeeUn+aIkCBZT0xPIOiuree7g+aVsOaNrumbhuOAggoK5qGG6Imy57qm5a6a77yI5LiO5qOA5rWLL+WGjeiuree7g+aooeWdl+S4gOiHtO+8ie+8mgogICAg57u/5qGGICgwLDI1NSwwKSAtPiBjbGFzcyAwIOa0u+WtouWbigogICAg57qi5qGGICgwLDAsMjU1KSAtPiBjbGFzcyAxIOatu+WtouWbigoK5Yqf6IO977yaCiAgICAxLiDpgJDlvKDlm77niYfmj5Dlj5bnu78v57qi55+p5b2i5qGG77yM55Sf5oiQ5ZCM5ZCN55qEIC50eHQg5qCH562+77yI5LiO5Y6f5Zu+5ZCM55uu5b2V77yJCiAgICAyLiDlnKjmupDnm67lvZXkuIvlu7rnq4vmoIflh4YgWU9MTyDnu5PmnoTvvJoKICAgICAgICAgaW1hZ2VzL3RyYWluLCBpbWFnZXMvdmFsLCBsYWJlbHMvdHJhaW4sIGxhYmVscy92YWwKICAgIDMuIOaMieavlOS+i++8iOm7mOiupCAyMCUg6aqM6K+B6ZuG77yM5Zu65a6a6ZqP5py656eN5a2Q77yJ5oqK5Zu+54mH5LiO5qCH562+5YiG5YiwIHRyYWluL3ZhbAogICAgNC4g55Sf5oiQIGRhdGFzZXQueWFtbO+8jOS9v+ivpeebruW9leWPr+ebtOaOpeeUqOS6jiBZT0xPdjUg6K6t57uDCiIiIgoKaW1wb3J0IGN2MgppbXBvcnQgbnVtcHkgYXMgbnAKaW1wb3J0IG9zCmltcG9ydCByYW5kb20KaW1wb3J0IHNodXRpbApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQoKaW1wb3J0IG5lbWFjb3VudGVyLmNvbW1vbiBhcyBjb21tb24KCk1JTl9MRU4gPSAxMCAgICAgICAjIOe7hOaIkOS4gOadoei+ueeahOacgOefrei/nue7reWDj+e0oOaVsApTSURFX01JTiA9IDAuMzUgICAgIyDlgJnpgInmoYblm5vovrnopobnm5bnjofkuIvpmZDvvIjov4fmu6TkuqTlj4nphY3lr7nkuqfnlJ/nmoTlgYfmoYbvvIkKCklNQUdFX0VYVFMgPSB7Jy5qcGcnLCAnLmpwZWcnLCAnLnBuZycsICcuYm1wJywgJy50aWYnLCAnLnRpZmYnLCAnLndlYnAnfQoKCmRlZiBfcnVuc18xZChsaW5lLCBtaW5fbGVuKToKICAgICIiIuS4gOe7tOW4g+WwlOaVsOe7hOS4reaJgOaciSA+PSBtaW5fbGVuIOeahOi/nue7reautSBbKHN0YXJ0LCBlbmRfZXhjbHVzaXZlKV0iIiIKICAgIG91dCwgbiwgaSA9IFtdLCBsZW4obGluZSksIDAKICAgIHdoaWxlIGkgPCBuOgogICAgICAgIGlmIG5vdCBsaW5lW2ldOgogICAgICAgICAgICBpICs9IDEKICAgICAgICAgICAgY29udGludWUKICAgICAgICBqID0gaQogICAgICAgIHdoaWxlIGogPCBuIGFuZCBsaW5lW2pdOgogICAgICAgICAgICBqICs9IDEKICAgICAgICBpZiBqIC0gaSA+PSBtaW5fbGVuOgogICAgICAgICAgICBvdXQuYXBwZW5kKChpLCBqKSkKICAgICAgICBpID0gagogICAgcmV0dXJuIG91dAoKCmRlZiBfc2Nhbl9saW5lcyhtYXNrKToKICAgICIiIuaJq+aPj+aJgOacieawtOW5sy/lnoLnm7TpopzoibLnur/mrrXvvIzlubbmiorpgrvov5HnmoTph43lpI3ooYwv5YiX5ZCI5bm25Li65LiA5p2h57q/IiIiCiAgICBiaW5hcnkgPSBtYXNrID4gMAogICAgaCwgdyA9IGJpbmFyeS5zaGFwZQogICAgcmF3X2ggPSBbKHgxLCB4MiwgeSkgZm9yIHkgaW4gcmFuZ2UoaCkgZm9yIHgxLCB4MiBpbiBfcnVuc18xZChiaW5hcnlbeV0sIE1JTl9MRU4pXQogICAgcmF3X3YgPSBbKHkxLCB5MiwgeCkgZm9yIHggaW4gcmFuZ2UodykgZm9yIHkxLCB5MiBpbiBfcnVuc18xZChiaW5hcnlbOiwgeF0sIE1JTl9MRU4pXQoKICAgIGRlZiBtZXJnZShyYXcpOgogICAgICAgIHJhdy5zb3J0KGtleT1sYW1iZGEgdDogKHRbMl0sIHRbMF0sIHRbMV0pKQogICAgICAgIGNsdXN0ZXJzID0gW10KICAgICAgICBmb3IgcyBpbiByYXc6CiAgICAgICAgICAgIGZvciBjbCBpbiBjbHVzdGVyczoKICAgICAgICAgICAgICAgIGEgPSBjbFstMV0KICAgICAgICAgICAgICAgIGlmIGFicyhzWzJdIC0gYVsyXSkgPD0gMyBhbmQgYWJzKHNbMF0gLSBhWzBdKSA8PSA1IGFuZCBhYnMoc1sxXSAtIGFbMV0pIDw9IDU6CiAgICAgICAgICAgICAgICAgICAgY2wuYXBwZW5kKHMpCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGNsdXN0ZXJzLmFwcGVuZChbc10pCiAgICAgICAgcmV0dXJuIFsoZmxvYXQobnAubWVhbihbY1swXSBmb3IgYyBpbiBjbF0pKSwKICAgICAgICAgICAgICAgICBmbG9hdChucC5tZWFuKFtjWzFdIGZvciBjIGluIGNsXSkpLAogICAgICAgICAgICAgICAgIGZsb2F0KG5wLm1lYW4oW2NbMl0gZm9yIGMgaW4gY2xdKSkpIGZvciBjbCBpbiBjbHVzdGVyc10KCiAgICByZXR1cm4gbWVyZ2UocmF3X2gpLCBtZXJnZShyYXdfdikKCgpkZWYgX3NpZGVfY292ZXJhZ2UobWFzaywgeDEsIHkxLCB4MiwgeTIpOgogICAgIiIi5qGG5Zub5p2h6L656ZmE6L+R55qE6aKc6Imy5YOP57Sg5Y2g5q+UIiIiCiAgICBoLCB3ID0gbWFzay5zaGFwZQogICAgdG9wID0gZmxvYXQobnAubWVhbihtYXNrW21heCgwLCB5MS0yKTptaW4oaCwgeTErMyksIG1heCgwLCB4MSk6bWluKHcsIHgyKzEpXSA+IDApKQogICAgYm90ID0gZmxvYXQobnAubWVhbihtYXNrW21heCgwLCB5Mi0yKTptaW4oaCwgeTIrMyksIG1heCgwLCB4MSk6bWluKHcsIHgyKzEpXSA+IDApKQogICAgbGVmdCA9IGZsb2F0KG5wLm1lYW4obWFza1ttYXgoMCwgeTEpOm1pbihoLCB5MisxKSwgbWF4KDAsIHgxLTIpOm1pbih3LCB4MSszKV0gPiAwKSkKICAgIHJpZ2h0ID0gZmxvYXQobnAubWVhbihtYXNrW21heCgwLCB5MSk6bWluKGgsIHkyKzEpLCBtYXgoMCwgeDItMik6bWluKHcsIHgyKzMpXSA+IDApKQogICAgcmV0dXJuIHRvcCwgYm90LCBsZWZ0LCByaWdodAoKCmRlZiBleHRyYWN0X2JveGVzX2Zyb21faW1hZ2UoaW1nX2Jncik6CiAgICAiIiIKICAgIOS7jiBCR1Ig5Zu+54mH5Lit5o+Q5Y+W5qGG44CCCiAgICBSZXR1cm5zOiAoZ3JlZW5fYm94ZXMsIHJlZF9ib3hlcynvvIzmr4/kuKrmoYbkuLogKHhtaW4sIHltaW4sIHhtYXgsIHltYXgpCiAgICAiIiIKICAgIGlmIGltZ19iZ3IgaXMgTm9uZToKICAgICAgICByZXR1cm4gW10sIFtdCiAgICBiLCBnLCByID0gY3YyLnNwbGl0KGltZ19iZ3IpCiAgICBtYXNrcyA9ICgKICAgICAgICAoKGcgPiAxNTApICYgKGIgPCAxMDApICYgKHIgPCAxMDApKS5hc3R5cGUobnAudWludDgpICogMjU1LAogICAgICAgICgociA+IDE1MCkgJiAoZyA8IDEwMCkgJiAoYiA8IDEwMCkpLmFzdHlwZShucC51aW50OCkgKiAyNTUsCiAgICApCiAgICByZXN1bHQgPSBbXQogICAgZm9yIG1hc2sgaW4gbWFza3M6CiAgICAgICAgaGxpbmVzLCB2bGluZXMgPSBfc2Nhbl9saW5lcyhtYXNrKQogICAgICAgIGNhbmRpZGF0ZXMgPSBzZXQoKQogICAgICAgIGZvciBheDEsIGF4MiwgYXkgaW4gaGxpbmVzOgogICAgICAgICAgICBmb3IgYngxLCBieDIsIGJ5IGluIGhsaW5lczoKICAgICAgICAgICAgICAgIGlmIGJ5IC0gYXkgPCBNSU5fTEVOIG9yIGFicyhheDEgLSBieDEpID4gOCBvciBhYnMoYXgyIC0gYngyKSA+IDg6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIHgxLCB4MiA9IGludChyb3VuZCgoYXgxICsgYngxKSAvIDIpKSwgaW50KHJvdW5kKChheDIgKyBieDIpIC8gMikpCiAgICAgICAgICAgICAgICB5MSwgeTIgPSBpbnQocm91bmQoYXkpKSwgaW50KHJvdW5kKGJ5KSkKICAgICAgICAgICAgICAgIGx2ID0gYW55KGFicyh2eCAtIHgxKSA8PSA4IGFuZCB2eTEgPD0geTIgKyA4IGFuZCB2eTIgPj0geTEgLSA4CiAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgdnkxLCB2eTIsIHZ4IGluIHZsaW5lcykKICAgICAgICAgICAgICAgIHJ2ID0gYW55KGFicyh2eCAtIHgyKSA8PSA4IGFuZCB2eTEgPD0geTIgKyA4IGFuZCB2eTIgPj0geTEgLSA4CiAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgdnkxLCB2eTIsIHZ4IGluIHZsaW5lcykKICAgICAgICAgICAgICAgIGlmIGx2IGFuZCBydjoKICAgICAgICAgICAgICAgICAgICBjYW5kaWRhdGVzLmFkZCgoeDEsIHkxLCB4MiwgeTIpKQogICAgICAgIGdvb2QgPSBbXQogICAgICAgIGZvciBib3ggaW4gc29ydGVkKGNhbmRpZGF0ZXMsIGtleT1sYW1iZGEgdDogKHRbMF0sIHRbMV0pKToKICAgICAgICAgICAgaWYgbWluKF9zaWRlX2NvdmVyYWdlKG1hc2ssICpib3gpKSA8IFNJREVfTUlOOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgYW55KGFsbChhYnMoYm94W2ldIC0gb1tpXSkgPD0gNSBmb3IgaSBpbiByYW5nZSg0KSkgZm9yIG8gaW4gZ29vZCk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBnb29kLmFwcGVuZChib3gpCiAgICAgICAgcmVzdWx0LmFwcGVuZChnb29kKQogICAgcmV0dXJuIHJlc3VsdFswXSwgcmVzdWx0WzFdCgoKZGVmIGJveGVzX3RvX3lvbG9fbGluZXMoZ3JlZW5fYm94ZXMsIHJlZF9ib3hlcywgd2lkdGgsIGhlaWdodCk6CiAgICAiIiLnu53lr7nlnZDmoIfmoYYgLT4gWU9MTyDlvZLkuIDljJbmlofmnKzooYwiIiIKICAgIGxpbmVzID0gW10KICAgIGZvciBjbHMsIGJveGVzIGluICgoMCwgZ3JlZW5fYm94ZXMpLCAoMSwgcmVkX2JveGVzKSk6CiAgICAgICAgZm9yIHgxLCB5MSwgeDIsIHkyIGluIGJveGVzOgogICAgICAgICAgICB4YyA9ICgoeDEgKyB4MikgLyAyLjApIC8gd2lkdGgKICAgICAgICAgICAgeWMgPSAoKHkxICsgeTIpIC8gMi4wKSAvIGhlaWdodAogICAgICAgICAgICBidyA9ICh4MiAtIHgxKSAvIGZsb2F0KHdpZHRoKQogICAgICAgICAgICBiaCA9ICh5MiAtIHkxKSAvIGZsb2F0KGhlaWdodCkKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYie2Nsc30ge3hjOi42Zn0ge3ljOi42Zn0ge2J3Oi42Zn0ge2JoOi42Zn0iKQogICAgcmV0dXJuIGxpbmVzCgoKZGVmIF9saXN0X3RvcF9sZXZlbF9pbWFnZXMoZm9sZGVyKToKICAgICIiIuWPquaemuS4vua6kOebruW9lemhtuWxgueahOWbvueJh++8jOmBv+WFjeaKiuW3sueUn+aIkOeahCBpbWFnZXMvIOWtkOebruW9lemHjeWkjeivu+WFpSIiIgogICAgZmlsZXMgPSBbXQogICAgZm9yIG5hbWUgaW4gc29ydGVkKG9zLmxpc3RkaXIoZm9sZGVyKSk6CiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihmb2xkZXIsIG5hbWUpCiAgICAgICAgaWYgbm90IG9zLnBhdGguaXNmaWxlKHBhdGgpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIG9zLnBhdGguc3BsaXRleHQobmFtZSlbMV0ubG93ZXIoKSBpbiBJTUFHRV9FWFRTOgogICAgICAgICAgICBmaWxlcy5hcHBlbmQocGF0aCkKICAgIHJldHVybiBmaWxlcwoKCmRlZiBfcmVzZXRfZGlyKHBhdGgpOgogICAgIiIi5riF56m65bm26YeN5bu655uu5b2V77yM6YG/5YWN5LiK5qyh6L+Q6KGM5q6L55WZ5paH5Lu25re35YWl5pWw5o2u6ZuGIiIiCiAgICBpZiBvcy5wYXRoLmlzZGlyKHBhdGgpOgogICAgICAgIHNodXRpbC5ybXRyZWUocGF0aCkKICAgIG9zLm1ha2VkaXJzKHBhdGgsIGV4aXN0X29rPVRydWUpCgoKZGVmIGJ1aWxkX2RhdGFzZXRfZnJvbV9mb2xkZXIoZm9sZGVyLCB2YWxfcmF0aW89MC4yLCBzZWVkPTQyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9ncmVzc19jYWxsYmFjaz1Ob25lLCBsb2dfY2FsbGJhY2s9Tm9uZSk6CiAgICAiIiIKICAgIOaKiuWMheWQq+OAjOeUu+ahhuWbvueJh+OAjeeahOaWh+S7tuWkuei9rOaIkOWPr+ebtOaOpeiuree7g+eahCBZT0xPIOaVsOaNrumbhuOAggoKICAgIFJldHVybnM6IChzdWNjZXNzLCBzdGF0cywgbWVzc2FnZSkKICAgICIiIgogICAgZGVmIGxvZyhtc2csIGtpbmQ9ImluZm8iKToKICAgICAgICBpZiBsb2dfY2FsbGJhY2s6CiAgICAgICAgICAgIGxvZ19jYWxsYmFjayhtc2csIGtpbmQpCgogICAgaWYgbm90IG9zLnBhdGguaXNkaXIoZm9sZGVyKToKICAgICAgICByZXR1cm4gRmFsc2UsIHt9LCAi55uu5b2V5LiN5a2Y5ZyoOiAiICsgc3RyKGZvbGRlcikKCiAgICBpbWFnZXMgPSBfbGlzdF90b3BfbGV2ZWxfaW1hZ2VzKGZvbGRlcikKICAgIGlmIG5vdCBpbWFnZXM6CiAgICAgICAgcmV0dXJuIEZhbHNlLCB7fSwgIuebruW9leS4reayoeacieaJvuWIsOWbvueJh+aWh+S7tiIKCiAgICBzdGF0cyA9IHsKICAgICAgICAndG90YWxfaW1hZ2VzJzogbGVuKGltYWdlcyksCiAgICAgICAgJ29rX2ltYWdlcyc6IDAsCiAgICAgICAgJ2ZhaWxlZF9pbWFnZXMnOiAwLAogICAgICAgICd0b3RhbF9ib3hlcyc6IDAsCiAgICAgICAgJ2NsYXNzXzAnOiAwLAogICAgICAgICdjbGFzc18xJzogMCwKICAgICAgICAndHJhaW5faW1hZ2VzJzogMCwKICAgICAgICAndmFsX2ltYWdlcyc6IDAsCiAgICAgICAgJ2RhdGFzZXRfZGlyJzogZm9sZGVyLAogICAgICAgICdzdGFydGVkX2F0JzogZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoJyVZLSVtLSVkICVIOiVNOiVTJyksCiAgICB9CgogICAgIyAtLS0tIDEuIOmAkOWbvueUn+aIkOWQjOWQjSAudHh0IC0tLS0KICAgIHBhaXJzID0gW10gICAjIChpbWFnZV9wYXRoLCBsYWJlbF9wYXRoKQogICAgZm9yIGlkeCwgaW1nX3BhdGggaW4gZW51bWVyYXRlKGltYWdlcyk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBpZiBwcm9ncmVzc19jYWxsYmFjazoKICAgICAgICAgICAgICAgIHByb2dyZXNzX2NhbGxiYWNrKGlkeCArIDEsIGxlbihpbWFnZXMpKQoKICAgICAgICAgICAgaW1nID0gY29tbW9uLmltcmVhZF91bmljb2RlKGltZ19wYXRoKQogICAgICAgICAgICBpZiBpbWcgaXMgTm9uZToKICAgICAgICAgICAgICAgIHN0YXRzWydmYWlsZWRfaW1hZ2VzJ10gKz0gMQogICAgICAgICAgICAgICAgbG9nKGYi5peg5rOV6K+75Y+W5Zu+54mH77yM6Lez6L+HOiB7b3MucGF0aC5iYXNlbmFtZShpbWdfcGF0aCl9IiwgIndhcm5pbmciKQogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIGdyZWVuLCByZWQgPSBleHRyYWN0X2JveGVzX2Zyb21faW1hZ2UoaW1nKQogICAgICAgICAgICBoLCB3ID0gaW1nLnNoYXBlWzoyXQogICAgICAgICAgICBsaW5lcyA9IGJveGVzX3RvX3lvbG9fbGluZXMoZ3JlZW4sIHJlZCwgdywgaCkKICAgICAgICAgICAgbGFiZWxfcGF0aCA9IG9zLnBhdGguc3BsaXRleHQoaW1nX3BhdGgpWzBdICsgIi50eHQiCiAgICAgICAgICAgIHdpdGggb3BlbihsYWJlbF9wYXRoLCAndycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgICAgICAgICBpZiBsaW5lczoKICAgICAgICAgICAgICAgICAgICBmLndyaXRlKCdcbicuam9pbihsaW5lcykgKyAnXG4nKQoKICAgICAgICAgICAgc3RhdHNbJ29rX2ltYWdlcyddICs9IDEKICAgICAgICAgICAgc3RhdHNbJ3RvdGFsX2JveGVzJ10gKz0gbGVuKGdyZWVuKSArIGxlbihyZWQpCiAgICAgICAgICAgIHN0YXRzWydjbGFzc18wJ10gKz0gbGVuKGdyZWVuKQogICAgICAgICAgICBzdGF0c1snY2xhc3NfMSddICs9IGxlbihyZWQpCiAgICAgICAgICAgIHBhaXJzLmFwcGVuZCgoaW1nX3BhdGgsIGxhYmVsX3BhdGgpKQogICAgICAgICAgICBsb2coZiLmj5Dlj5blrozmiJAgKHtpZHgrMX0ve2xlbihpbWFnZXMpfSk6IHtvcy5wYXRoLmJhc2VuYW1lKGltZ19wYXRoKX0gIgogICAgICAgICAgICAgICAgZiLigJQg5rS7e2xlbihncmVlbil9IOatu3tsZW4ocmVkKX0iLCAiaW5mbyIpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBzdGF0c1snZmFpbGVkX2ltYWdlcyddICs9IDEKICAgICAgICAgICAgbG9nKGYi5aSE55CG5aSx6LSlIHtvcy5wYXRoLmJhc2VuYW1lKGltZ19wYXRoKX06IHtlfSIsICJlcnJvciIpCgogICAgaWYgbm90IHBhaXJzOgogICAgICAgIHJldHVybiBGYWxzZSwgc3RhdHMsICLmsqHmnInmiJDlip/mj5Dlj5blh7rku7vkvZXmoIfnrb4iCgogICAgIyAtLS0tIDIuIOW7uueri+agh+WHhuebruW9leW5tuWIkuWIhiB0cmFpbi92YWwgLS0tLQogICAgZm9yIHN1YiBpbiAoJ2ltYWdlcy90cmFpbicsICdpbWFnZXMvdmFsJywgJ2xhYmVscy90cmFpbicsICdsYWJlbHMvdmFsJyk6CiAgICAgICAgX3Jlc2V0X2Rpcihvcy5wYXRoLmpvaW4oZm9sZGVyLCAqc3ViLnNwbGl0KCcvJykpKQoKICAgIHNodWZmbGVkID0gbGlzdChwYWlycykKICAgIHJhbmRvbS5SYW5kb20oc2VlZCkuc2h1ZmZsZShzaHVmZmxlZCkKICAgIG5fdmFsID0gbWF4KDEsIGludChsZW4oc2h1ZmZsZWQpICogdmFsX3JhdGlvKSkgaWYgbGVuKHNodWZmbGVkKSA+PSAyIGVsc2UgMAogICAgdmFsX3NldCA9IHNodWZmbGVkWzpuX3ZhbF0KICAgIHRyYWluX3NldCA9IHNodWZmbGVkW25fdmFsOl0KCiAgICBmb3Igc3BsaXQsIGl0ZW1zIGluICgoJ3RyYWluJywgdHJhaW5fc2V0KSwgKCd2YWwnLCB2YWxfc2V0KSk6CiAgICAgICAgZm9yIGltZ19wYXRoLCBsYWJlbF9wYXRoIGluIGl0ZW1zOgogICAgICAgICAgICBpbWdfbmFtZSA9IG9zLnBhdGguYmFzZW5hbWUoaW1nX3BhdGgpCiAgICAgICAgICAgIGxhYmVsX25hbWUgPSBvcy5wYXRoLmJhc2VuYW1lKGxhYmVsX3BhdGgpCiAgICAgICAgICAgIHNodXRpbC5jb3B5MihpbWdfcGF0aCwgb3MucGF0aC5qb2luKGZvbGRlciwgJ2ltYWdlcycsIHNwbGl0LCBpbWdfbmFtZSkpCiAgICAgICAgICAgIHNodXRpbC5jb3B5MihsYWJlbF9wYXRoLCBvcy5wYXRoLmpvaW4oZm9sZGVyLCAnbGFiZWxzJywgc3BsaXQsIGxhYmVsX25hbWUpKQogICAgc3RhdHNbJ3RyYWluX2ltYWdlcyddID0gbGVuKHRyYWluX3NldCkKICAgIHN0YXRzWyd2YWxfaW1hZ2VzJ10gPSBsZW4odmFsX3NldCkKCiAgICAjIC0tLS0gMy4gZGF0YXNldC55YW1sIC0tLS0KICAgIHlhbWxfcGF0aCA9IG9zLnBhdGguam9pbihmb2xkZXIsICdkYXRhc2V0LnlhbWwnKQogICAgcGF0aF90ZXh0ID0gb3MucGF0aC5hYnNwYXRoKGZvbGRlcikucmVwbGFjZSgnXFwnLCAnLycpCiAgICB5YW1sX2NvbnRlbnQgPSAoCiAgICAgICAgIiMgWU9MT3Y1IOiuree7g+aVsOaNrumbhumFjee9rlxuIgogICAgICAgICIjIOeUsSBQQ05Db3VudGVy44CM5LuO55S75qGG5Zu+54mH55Sf5oiQ6K6t57uD5pWw5o2u6ZuG44CN6Ieq5Yqo55Sf5oiQXG4iCiAgICAgICAgZiIjIOeUn+aIkOaXtumXtDoge3N0YXRzWydzdGFydGVkX2F0J119XG4iCiAgICAgICAgZiJwYXRoOiB7cGF0aF90ZXh0fVxuIgogICAgICAgICJ0cmFpbjogaW1hZ2VzL3RyYWluXG4iCiAgICAgICAgInZhbDogaW1hZ2VzL3ZhbFxuIgogICAgICAgICJuYzogMlxuIgogICAgICAgICJuYW1lczpcbiIKICAgICAgICAiICAwOiBsaXZlX2N5c3RcbiIKICAgICAgICAiICAxOiBkZWFkX2N5c3RcbiIKICAgICkKICAgIHdpdGggb3Blbih5YW1sX3BhdGgsICd3JywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZjoKICAgICAgICBmLndyaXRlKHlhbWxfY29udGVudCkKCiAgICBsb2coZiLmlbDmja7pm4bmnoTlu7rlrozmiJA6IHtzdGF0c1snb2tfaW1hZ2VzJ119IOW8oOWbvueJhyAvICIKICAgICAgICBmIntzdGF0c1sndG90YWxfYm94ZXMnXX0g5Liq5qGGICjmtLt7c3RhdHNbJ2NsYXNzXzAnXX0sIOatu3tzdGF0c1snY2xhc3NfMSddfSkiLCAic3VjY2VzcyIpCiAgICBsb2coZiLorq3nu4Ppm4Yge3N0YXRzWyd0cmFpbl9pbWFnZXMnXX0g5bygLCDpqozor4Hpm4Yge3N0YXRzWyd2YWxfaW1hZ2VzJ119IOW8oCIsICJzdWNjZXNzIikKICAgIGxvZyhmIuaVsOaNrumbhuebruW9lToge2ZvbGRlcn0iLCAic3VjY2VzcyIpCiAgICByZXR1cm4gVHJ1ZSwgc3RhdHMsICIiCg==
+"""
+从「画了框的图片」反向生成 YOLO 训练数据集。
+
+框色约定（与检测/再训练模块一致）：
+    绿框 (0,255,0) -> class 0 活孢囊
+    红框 (0,0,255) -> class 1 死孢囊
+
+功能：
+    1. 逐张图片提取绿/红矩形框，生成同名的 .txt 标签（与原图同目录）
+    2. 在源目录下建立标准 YOLO 结构：
+         images/train, images/val, labels/train, labels/val
+    3. 按比例（默认 20% 验证集，固定随机种子）把图片与标签分到 train/val
+    4. 生成 dataset.yaml，使该目录可直接用于 YOLOv5 训练
+"""
+
+import cv2
+import numpy as np
+import os
+import random
+import shutil
+from datetime import datetime
+
+import nemacounter.common as common
+
+MIN_LEN = 10       # 组成一条边的最短连续像素数
+SIDE_MIN = 0.35    # 候选框四边覆盖率下限（过滤交叉配对产生的假框）
+
+IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.bmp', '.tif', '.tiff', '.webp'}
+
+
+def _runs_1d(line, min_len):
+    """一维布尔数组中所有 >= min_len 的连续段 [(start, end_exclusive)]"""
+    out, n, i = [], len(line), 0
+    while i < n:
+        if not line[i]:
+            i += 1
+            continue
+        j = i
+        while j < n and line[j]:
+            j += 1
+        if j - i >= min_len:
+            out.append((i, j))
+        i = j
+    return out
+
+
+def _scan_lines(mask):
+    """扫描所有水平/垂直颜色线段，并把邻近的重复行/列合并为一条线"""
+    binary = mask > 0
+    h, w = binary.shape
+    raw_h = [(x1, x2, y) for y in range(h) for x1, x2 in _runs_1d(binary[y], MIN_LEN)]
+    raw_v = [(y1, y2, x) for x in range(w) for y1, y2 in _runs_1d(binary[:, x], MIN_LEN)]
+
+    def merge(raw):
+        raw.sort(key=lambda t: (t[2], t[0], t[1]))
+        clusters = []
+        for s in raw:
+            for cl in clusters:
+                a = cl[-1]
+                if abs(s[2] - a[2]) <= 3 and abs(s[0] - a[0]) <= 5 and abs(s[1] - a[1]) <= 5:
+                    cl.append(s)
+                    break
+            else:
+                clusters.append([s])
+        return [(float(np.mean([c[0] for c in cl])),
+                 float(np.mean([c[1] for c in cl])),
+                 float(np.mean([c[2] for c in cl]))) for cl in clusters]
+
+    return merge(raw_h), merge(raw_v)
+
+
+def _side_coverage(mask, x1, y1, x2, y2):
+    """框四条边附近的颜色像素占比"""
+    h, w = mask.shape
+    top = float(np.mean(mask[max(0, y1-2):min(h, y1+3), max(0, x1):min(w, x2+1)] > 0))
+    bot = float(np.mean(mask[max(0, y2-2):min(h, y2+3), max(0, x1):min(w, x2+1)] > 0))
+    left = float(np.mean(mask[max(0, y1):min(h, y2+1), max(0, x1-2):min(w, x1+3)] > 0))
+    right = float(np.mean(mask[max(0, y1):min(h, y2+1), max(0, x2-2):min(w, x2+3)] > 0))
+    return top, bot, left, right
+
+
+def extract_boxes_from_image(img_bgr):
+    """
+    从 BGR 图片中提取框。
+    Returns: (green_boxes, red_boxes)，每个框为 (xmin, ymin, xmax, ymax)
+    """
+    if img_bgr is None:
+        return [], []
+    b, g, r = cv2.split(img_bgr)
+    masks = (
+        ((g > 150) & (b < 100) & (r < 100)).astype(np.uint8) * 255,
+        ((r > 150) & (g < 100) & (b < 100)).astype(np.uint8) * 255,
+    )
+    result = []
+    for mask in masks:
+        hlines, vlines = _scan_lines(mask)
+        candidates = set()
+        for ax1, ax2, ay in hlines:
+            for bx1, bx2, by in hlines:
+                if by - ay < MIN_LEN or abs(ax1 - bx1) > 8 or abs(ax2 - bx2) > 8:
+                    continue
+                x1, x2 = int(round((ax1 + bx1) / 2)), int(round((ax2 + bx2) / 2))
+                y1, y2 = int(round(ay)), int(round(by))
+                lv = any(abs(vx - x1) <= 8 and vy1 <= y2 + 8 and vy2 >= y1 - 8
+                         for vy1, vy2, vx in vlines)
+                rv = any(abs(vx - x2) <= 8 and vy1 <= y2 + 8 and vy2 >= y1 - 8
+                         for vy1, vy2, vx in vlines)
+                if lv and rv:
+                    candidates.add((x1, y1, x2, y2))
+        good = []
+        for box in sorted(candidates, key=lambda t: (t[0], t[1])):
+            if min(_side_coverage(mask, *box)) < SIDE_MIN:
+                continue
+            if any(all(abs(box[i] - o[i]) <= 5 for i in range(4)) for o in good):
+                continue
+            good.append(box)
+        result.append(good)
+    return result[0], result[1]
+
+
+def boxes_to_yolo_lines(green_boxes, red_boxes, width, height):
+    """绝对坐标框 -> YOLO 归一化文本行"""
+    lines = []
+    for cls, boxes in ((0, green_boxes), (1, red_boxes)):
+        for x1, y1, x2, y2 in boxes:
+            xc = ((x1 + x2) / 2.0) / width
+            yc = ((y1 + y2) / 2.0) / height
+            bw = (x2 - x1) / float(width)
+            bh = (y2 - y1) / float(height)
+            lines.append(f"{cls} {xc:.6f} {yc:.6f} {bw:.6f} {bh:.6f}")
+    return lines
+
+
+def _list_top_level_images(folder):
+    """只枚举源目录顶层的图片，避免把已生成的 images/ 子目录重复读入"""
+    files = []
+    for name in sorted(os.listdir(folder)):
+        path = os.path.join(folder, name)
+        if not os.path.isfile(path):
+            continue
+        if os.path.splitext(name)[1].lower() in IMAGE_EXTS:
+            files.append(path)
+    return files
+
+
+def _reset_dir(path):
+    """清空并重建目录，避免上次运行残留文件混入数据集"""
+    if os.path.isdir(path):
+        shutil.rmtree(path)
+    os.makedirs(path, exist_ok=True)
+
+
+def build_dataset_from_folder(folder, val_ratio=0.2, seed=42,
+                              progress_callback=None, log_callback=None):
+    """
+    把包含「画框图片」的文件夹转成可直接训练的 YOLO 数据集。
+
+    Returns: (success, stats, message)
+    """
+    def log(msg, kind="info"):
+        if log_callback:
+            log_callback(msg, kind)
+
+    if not os.path.isdir(folder):
+        return False, {}, "目录不存在: " + str(folder)
+
+    images = _list_top_level_images(folder)
+    if not images:
+        return False, {}, "目录中没有找到图片文件"
+
+    stats = {
+        'total_images': len(images),
+        'ok_images': 0,
+        'failed_images': 0,
+        'total_boxes': 0,
+        'class_0': 0,
+        'class_1': 0,
+        'train_images': 0,
+        'val_images': 0,
+        'dataset_dir': folder,
+        'started_at': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+    }
+
+    # ---- 1. 逐图生成同名 .txt ----
+    pairs = []   # (image_path, label_path)
+    for idx, img_path in enumerate(images):
+        try:
+            if progress_callback:
+                progress_callback(idx + 1, len(images))
+
+            img = common.imread_unicode(img_path)
+            if img is None:
+                stats['failed_images'] += 1
+                log(f"无法读取图片，跳过: {os.path.basename(img_path)}", "warning")
+                continue
+
+            green, red = extract_boxes_from_image(img)
+            h, w = img.shape[:2]
+            lines = boxes_to_yolo_lines(green, red, w, h)
+            label_path = os.path.splitext(img_path)[0] + ".txt"
+            with open(label_path, 'w', encoding='utf-8') as f:
+                if lines:
+                    f.write('\n'.join(lines) + '\n')
+
+            stats['ok_images'] += 1
+            stats['total_boxes'] += len(green) + len(red)
+            stats['class_0'] += len(green)
+            stats['class_1'] += len(red)
+            pairs.append((img_path, label_path))
+            log(f"提取完成 ({idx+1}/{len(images)}): {os.path.basename(img_path)} "
+                f"— 活{len(green)} 死{len(red)}", "info")
+        except Exception as e:
+            stats['failed_images'] += 1
+            log(f"处理失败 {os.path.basename(img_path)}: {e}", "error")
+
+    if not pairs:
+        return False, stats, "没有成功提取出任何标签"
+
+    # ---- 2. 建立标准目录并划分 train/val ----
+    for sub in ('images/train', 'images/val', 'labels/train', 'labels/val'):
+        _reset_dir(os.path.join(folder, *sub.split('/')))
+
+    shuffled = list(pairs)
+    random.Random(seed).shuffle(shuffled)
+    n_val = max(1, int(len(shuffled) * val_ratio)) if len(shuffled) >= 2 else 0
+    val_set = shuffled[:n_val]
+    train_set = shuffled[n_val:]
+
+    for split, items in (('train', train_set), ('val', val_set)):
+        for img_path, label_path in items:
+            img_name = os.path.basename(img_path)
+            label_name = os.path.basename(label_path)
+            shutil.copy2(img_path, os.path.join(folder, 'images', split, img_name))
+            shutil.copy2(label_path, os.path.join(folder, 'labels', split, label_name))
+    stats['train_images'] = len(train_set)
+    stats['val_images'] = len(val_set)
+
+    # ---- 3. dataset.yaml ----
+    yaml_path = os.path.join(folder, 'dataset.yaml')
+    path_text = os.path.abspath(folder).replace('\\', '/')
+    yaml_content = (
+        "# YOLOv5 训练数据集配置\n"
+        "# 由 PCNCounter「从画框图片生成训练数据集」自动生成\n"
+        f"# 生成时间: {stats['started_at']}\n"
+        f"path: {path_text}\n"
+        "train: images/train\n"
+        "val: images/val\n"
+        "nc: 2\n"
+        "names:\n"
+        "  0: live_cyst\n"
+        "  1: dead_cyst\n"
+    )
+    with open(yaml_path, 'w', encoding='utf-8') as f:
+        f.write(yaml_content)
+
+    log(f"数据集构建完成: {stats['ok_images']} 张图片 / "
+        f"{stats['total_boxes']} 个框 (活{stats['class_0']}, 死{stats['class_1']})", "success")
+    log(f"训练集 {stats['train_images']} 张, 验证集 {stats['val_images']} 张", "success")
+    log(f"数据集目录: {folder}", "success")
+    return True, stats, ""

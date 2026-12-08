@@ -1,1 +1,47 @@
-IyA9PT09PSBHaXQgLyBPUyA9PT09PQouZ2l0LwpUaHVtYnMuZGIKRGVza3RvcC5pbmkKLkRTX1N0b3JlCiouWm9uZS5JZGVudGlmaWVyCgojID09PT09IFB5dGhvbiA9PT09PQpfX3B5Y2FjaGVfXy8KKi5weVtjb2RdCiouZWdnLWluZm8vCi5weXRlc3RfY2FjaGUvCi5teXB5X2NhY2hlLwoudmVudi8KdmVudi8KZW52LwoKIyA9PT09PSBCdWlsZCAmIHBhY2thZ2UgYXJ0aWZhY3RzID09PT09CmJ1aWxkLwpkaXN0LwoqLmxvZwoqLnNwZWMuYmFrCgojID09PT09IE1vZGVsIHdlaWdodHMgKGRvd25sb2FkIHNlcGFyYXRlbHksIHNlZSBSRUFETUUpID09PT09Cm1vZGVscy8qLnB0Cm1vZGVscy8qLnB0aAptb2RlbHMvKi5vbm54Cm1vZGVscy8qLnB0LioKCiMgPT09PT0gUnVudGltZSBkYXRhICYgbG9jYWwgc2V0dGluZ3MgPT09PT0KcHJvamVjdC8KdG1wLwpjb25mL2d1aV9zZXR0aW5ncy5pbmkKY29uZi8qLmluaS5iYWsKCiMgPT09PT0gR2VuZXJhdGVkIGRvY3VtZW50IHRvb2xpbmcgPT09PT0KZG9jL25vZGVfbW9kdWxlcy8KZG9jL3BhY2thZ2UuanNvbgpkb2MvcGFja2FnZS1sb2NrLmpzb24KCiMgPT09PT0gT2ZmaWNlIGxvY2svdGVtcCBmaWxlcyAmIHVucmVsYXRlZCBpbnRlcm5hbCBmb3JtcyA9PT09PQp+JCoK6L2v5Lu257O757uf5L+h5oGv6YeH6ZuG6KGoKi5kb2N4CgojID09PT09IElERSA9PT09PQouaWRlYS8KLnZzY29kZS8K
+# ===== Git / OS =====
+.git/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.Zone.Identifier
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# ===== Build & package artifacts =====
+build/
+dist/
+*.log
+*.spec.bak
+
+# ===== Model weights (download separately, see README) =====
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.pt.*
+
+# ===== Runtime data & local settings =====
+project/
+tmp/
+conf/gui_settings.ini
+conf/*.ini.bak
+
+# ===== Generated document tooling =====
+doc/node_modules/
+doc/package.json
+doc/package-lock.json
+
+# ===== Office lock/temp files & unrelated internal forms =====
+~$*
+软件系统信息采集表*.docx
+
+# ===== IDE =====
+.idea/
+.vscode/

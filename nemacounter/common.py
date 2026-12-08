@@ -1,1 +1,144 @@
-DQppbXBvcnQgY3YyDQppbXBvcnQgbnVtcHkgYXMgbnANCmltcG9ydCBwYW5kYXMgYXMgcGQNCmZyb20gZnVuY3Rvb2xzIGltcG9ydCByZWR1Y2UNCmltcG9ydCBjb25maWdwYXJzZXINCmltcG9ydCBvcw0KDQoNCg0KDQpkZWYgaW1yZWFkX3VuaWNvZGUocGF0aCwgZmxhZ3M9Y3YyLklNUkVBRF9DT0xPUik6DQogICAgIiIi5YW85a655Lit5paHL+mdniBBU0NJSSDot6/lvoTnmoTlm77niYfor7vlj5bvvIhXaW5kb3dzIOS4iyBjdjIuaW1yZWFkIOS8muWksei0pe+8iSIiIg0KICAgIHRyeToNCiAgICAgICAgZGF0YSA9IG5wLmZyb21maWxlKHBhdGgsIGR0eXBlPW5wLnVpbnQ4KQ0KICAgICAgICBpZiBkYXRhLnNpemUgPT0gMDoNCiAgICAgICAgICAgIHJldHVybiBOb25lDQogICAgICAgIHJldHVybiBjdjIuaW1kZWNvZGUoZGF0YSwgZmxhZ3MpDQogICAgZXhjZXB0IEV4Y2VwdGlvbjoNCiAgICAgICAgcmV0dXJuIE5vbmUNCg0KDQpkZWYgaW13cml0ZV91bmljb2RlKHBhdGgsIGltZywgcGFyYW1zPU5vbmUpOg0KICAgICIiIuWFvOWuueS4reaWhy/pnZ4gQVNDSUkg6Lev5b6E55qE5Zu+54mH5L+d5a2YIiIiDQogICAgZXh0ID0gb3MucGF0aC5zcGxpdGV4dChwYXRoKVsxXQ0KICAgIGlmIG5vdCBleHQ6DQogICAgICAgIHJldHVybiBGYWxzZQ0KICAgIHRyeToNCiAgICAgICAgb2ssIGJ1ZiA9IGN2Mi5pbWVuY29kZShleHQsIGltZywgcGFyYW1zKSBpZiBwYXJhbXMgZWxzZSBjdjIuaW1lbmNvZGUoZXh0LCBpbWcpDQogICAgICAgIGlmIG5vdCBvazoNCiAgICAgICAgICAgIHJldHVybiBGYWxzZQ0KICAgICAgICB3aXRoIG9wZW4ocGF0aCwgJ3diJykgYXMgZjoNCiAgICAgICAgICAgIGYud3JpdGUoYnVmLnRvYnl0ZXMoKSkNCiAgICAgICAgcmV0dXJuIFRydWUNCiAgICBleGNlcHQgRXhjZXB0aW9uOg0KICAgICAgICByZXR1cm4gRmFsc2UNCg0KDQpkZWYgcmVhZF9pbWFnZShpbWdfcGF0aCk6DQogICAgaW1hZ2VfYmdyID0gaW1yZWFkX3VuaWNvZGUoaW1nX3BhdGgpDQogICAgaW1hZ2VfcmdiID0gY3YyLmN2dENvbG9yKGltYWdlX2JnciwgY3YyLkNPTE9SX0JHUjJSR0IpDQogICAgcmV0dXJuIGltYWdlX3JnYg0KDQpkZWYgY3JlYXRlX2JveGVzKGRmKToNCiAgICByZXR1cm4gZGZbWyd4bWluJywgJ3ltaW4nLCAneG1heCcsICd5bWF4J11dLnZhbHVlcy50b2xpc3QoKQ0KDQpkZWYgY3JlYXRlX2dsb2JhbF90YWJsZShsc3RfZGYsIHByb2plY3RfaWQpOg0KICAgIGRmID0gcGQuY29uY2F0KGxzdF9kZikucmVzZXRfaW5kZXgoZHJvcD1UcnVlKQ0KICAgICMgICBhZGQgaW5mbyANCiAgICBkZlsncHJvamVjdF9pZCddID0gcHJvamVjdF9pZA0KICAgICMgICDkv53nlZnnsbvliKvkv6Hmga/vvIzlj6rliKDpmaTkuI3pnIDopoHnmoTliJcNCiAgICBjb2xzX3RvX2tlZXAgPSBbJ3Byb2plY3RfaWQnLCAnaW1nX2lkJywgJ29iamVjdF9pZCcsICd4bWluJywgJ3ltaW4nLCAneG1heCcsICd5bWF4JywgJ2NvbmZpZGVuY2UnLCAnY2xhc3MnLCAnY2xhc3NfbmFtZSddDQogICAgY29sc190b19kcm9wID0gW2MgZm9yIGMgaW4gZGYuY29sdW1ucyBpZiBjIG5vdCBpbiBjb2xzX3RvX2tlZXBdDQogICAgaWYgY29sc190b19kcm9wOg0KICAgICAgICBkZi5kcm9wKGNvbHVtbnM9Y29sc190b19kcm9wLCBpbnBsYWNlPVRydWUpDQogICAgIyAgIHJlLW9yZGVyIHRoZSBjb2x1bW5zDQogICAgZGYgPSBkZltbJ3Byb2plY3RfaWQnLCAnaW1nX2lkJywgJ29iamVjdF9pZCcsICdjbGFzcycsICdjbGFzc19uYW1lJywgJ3htaW4nLCAneW1pbicsICd4bWF4JywgJ3ltYXgnLCAnY29uZmlkZW5jZSddXQ0KICAgIHJldHVybiBkZg0KDQpkZWYgY2FsY3VsYXRpb25fcGVyX2dyb3VwKGdyb3VwZWRfZGYsIGNvbG5hbWUsIG1lYXN1cmVtZW50cz1bJ21lYW4nLCAnc3RkJ10sIHJuZD0zKToNCiAgICAiIiINCiAgICBDb21wdXRlIG1lYXN1cmVzIHBlciBncm91cCBmb3IgYSBnaXZlbiBjb2x1bW4NCiAgICAiIiINCiAgICAjIGNhbGN1bGF0ZSB0aGUgbWVhc3VyZW1lbnRzDQogICAgZGYgPSBncm91cGVkX2RmLmFnZyh7Y29sbmFtZTogbWVhc3VyZW1lbnRzfSkNCiAgICAjIHJlbmFtZSB0aGUgY29sdW1uIGJ5IGpvaW5pbmcgdGhlIG9yaWdpbmFsIGNvbHVtbiBuYW1lIGFuZCB0aGUgbWVhc3VyZW1lbnQNCiAgICBkZi5jb2x1bW5zID0gW2Yne2NvbG5hbWV9X3ttfScgZm9yIG0gaW4gbWVhc3VyZW1lbnRzXQ0KICAgICMgcm91bmQgdGhlIHZhbHVlcyANCiAgICBkZiA9IG5wLnJvdW5kKGRmLCBybmQpDQogICAgIyByZXNldCB0aGUgaW5kZXggKGltYWdlIGlkKS4gV2lsbCBiZSBoZWxwZnVsIHRvIG1lcmdlIHRoZSBkaWZmZXJlbiBkZg0KICAgIGRmID0gZGYucmVzZXRfaW5kZXgoKQ0KICAgIHJldHVybiBkZg0KDQpkZWYgbWVyZ2VfbXVsdGlwbGVfZGF0YWZyYW1lcyhsc3RfZGYsIGxzdF9rLCBob3c9J2lubmVyJyk6DQogICAgIiIiDQogICAgTWVyZ2UgbXVsdGlwbGUgZGF0YWZyYW1lcyBjb250YWluZWQgaW4gYSBsaXN0IChvbiBhIGNvbW1vbiBsaXN0IG9mIGtleXMpDQogICAgDQogICAgbHN0X2sgOiBsaXN0IG9mIGtleSB0byB1c2UgZm9yIHRoZSBqb2luLiBDYW4gYmUgYSBzaW5nbGUgZWxlbWVudCBsaXN0DQogICAgaG93IDogdHlwZSBvZiBtZXJnZSB0byBiZSBwZXJmb3JtZWQNCiAgICAiIiINCiAgICBkZl9tZXJnZWQgPSByZWR1Y2UobGFtYmRhICBsZWZ0LHJpZ2h0OiBwZC5tZXJnZShsZWZ0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJpZ2h0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uPWxzdF9rLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvdz1ob3cpLCANCiAgICAgICAgICAgICAgICAgICAgICAgbHN0X2RmKQ0KICAgIHJldHVybiBkZl9tZXJnZWQNCiAgICANCg0KZGVmIGNyZWF0ZV9zdW1tYXJ5X3RhYmxlKGRmLCBwcm9qZWN0X2lkKToNCiAgICAjIENyZWF0ZXMgZ3JvdXBzIHBlciBpbWFnZQ0KICAgIGdyb3VwZWRfZGYgPSBkZi5ncm91cGJ5KCdpbWdfaWQnKQ0KICAgICMgQ3JlYXRlcyBhbiBlbXB0eSBsaXN0IHdlcmUgZGYgd2lsbCBiZSBzdG9yZWQNCiAgICBsc3RfZGYgPSBbXQ0KICAgICMgQ291bnQgdGhlIG51bWJlciBvZiBvYmplY3RzIGRldGVjdGVkIGFuZCBzdG9yZSB0aGUgaW5mbyBpbiBhIHNlcGFyYXRlZCBkZg0KICAgIGxzdF9kZi5hcHBlbmQoZ3JvdXBlZF9kZi5zaXplKCkucmVzZXRfaW5kZXgobmFtZT0nZGV0ZWN0aW9uX2NvdW50JykpDQogICAgIyBDb21wdXRlIHRoZSBtZWFuIGNvbmZpZGVuY2UgdmFsdWUgYW5kIGl0cyBzdGQgcGVyIGltYWdlDQogICAgbHN0X2RmLmFwcGVuZChjYWxjdWxhdGlvbl9wZXJfZ3JvdXAoZ3JvdXBlZF9kZiwgJ2NvbmZpZGVuY2UnKSkNCiAgICAjIFRlc3QgaWYgdGhlIHN1cmZhY2UgY29sdW1uIGV4aXN0cyBhbmQgaWYgc28sIGNvbXB1dGUgbWVhbiBhbmQgc3RkIHZhbHVlcyBwZXIgaW1hZ2UNCiAgICBpZiAnc3VyZmFjZScgaW4gZGY6DQogICAgICAgIGxzdF9kZi5hcHBlbmQoY2FsY3VsYXRpb25fcGVyX2dyb3VwKGdyb3VwZWRfZGYsICdzdXJmYWNlJykpDQogICAgIyDmjInnsbvliKvnu5/orqHvvIjlpoLmnpzlrZjlnKjnsbvliKvkv6Hmga/vvIkNCiAgICBpZiAnY2xhc3MnIGluIGRmLmNvbHVtbnM6DQogICAgICAgICMg57uf6K6h5q+P5Liq57G75Yir55qE5pWw6YePDQogICAgICAgIGNsYXNzX2NvdW50cyA9IGRmLmdyb3VwYnkoWydpbWdfaWQnLCAnY2xhc3MnXSkuc2l6ZSgpLnVuc3RhY2soZmlsbF92YWx1ZT0wKQ0KICAgICAgICBjbGFzc19jb3VudHMgPSBjbGFzc19jb3VudHMucmVzZXRfaW5kZXgoKQ0KICAgICAgICBjbGFzc19jb3VudHMuY29sdW1ucyA9IFsnaW1nX2lkJ10gKyBbZidjbGFzc197Y31fY291bnQnIGZvciBjIGluIGNsYXNzX2NvdW50cy5jb2x1bW5zWzE6XV0NCiAgICAgICAgbHN0X2RmLmFwcGVuZChjbGFzc19jb3VudHMpDQogICAgIyBDcmVhdGVzIHRoZSBzdW1tYXJ5IGRhdGFmcmFtZSBmcm9tIHRoZSBsaXN0IG9mIGRmDQogICAgZGZfc3VtbWFyeSA9IG1lcmdlX211bHRpcGxlX2RhdGFmcmFtZXMobHN0X2RmLCBbJ2ltZ19pZCddKQ0KICAgICMgQWRkIHRoZSBzZXNzaW9uIElEIGluZm8gKGFzIHRoZSBmaXJzdCBjb2x1bW4pDQogICAgZGZfc3VtbWFyeS5pbnNlcnQobG9jPTAsIGNvbHVtbj0ncHJvamVjdF9pZCcsIHZhbHVlPXByb2plY3RfaWQpDQogICAgcmV0dXJuIGRmX3N1bW1hcnkNCg0KDQpkZWYgZ2V0X2NvbmZpZ19pbmZvKGZwYXRoKToNCiAgICB0cnk6DQogICAgICAgIGNvbmZpZyA9IGNvbmZpZ3BhcnNlci5Db25maWdQYXJzZXIoKQ0KICAgICAgICBjb25maWcucmVhZChmcGF0aCkNCiAgICAgICAgcmV0dXJuIGNvbmZpZw0KICAgIGV4Y2VwdDoNCiAgICAgICAgcmFpc2UgRmlsZU5vdEZvdW5kRXJyb3IoZiJUaGUgY29uZmlnIGZpbGUge2ZwYXRofSBkb2VzIG5vdCBleGlzdHMiKSAgICAgICAgDQogICAgDQogICAgDQogICAgDQpkZWYgdHV0dShhKToNCiAgICBpZiBhID09ICcxJzoNCiAgICAgICAgcmFpc2UgRmlsZU5vdEZvdW5kRXJyb3IoJ2ZhaXQgY2hpZXInKQ0KICAgICAgICBwcmludCgibWVzY291aWxsZXMiKQ0KICAgIGVsc2U6DQogICAgICAgIHByaW50KCdvaycpDQogICAgDQoNCg0KIyBkZWYgY3JlYXRlX3Byb2plY3RfZGlyc19zdHJ1Y3R1cmUoZHBhdGhfb3V0ZGlyLCBwcm9qZWN0X2lkLCBkaXNwbGF5X2JveGVzPUZhbHNlLCBkaXNwbGF5X3NlZ21lbnRhdGlvbj1GYWxzZSk6DQojICAgICBkcGF0aF9wcm9qZWN0ID0gb3MucGF0aC5qb2luKGRwYXRoX291dGRpciwgcHJvamVjdF9pZCkNCiMgICAgIGlmIG9zLnBhdGguaXNkaXIoZHBhdGhfcHJvamVjdCk6DQojICAgICAgICAgcHJpbnQoJ091dHB1dCBkaXJlY3RvcnkgYWxyZWFkeSBleGlzdHMsIHByb2dyYW0gd2lsbCBzdG9wLicpDQojICAgICAgICAgc3lzLmV4aXQoKQ0KIyAgICAgZWxzZToNCiMgICAgICAgICBvcy5tYWtlZGlycyhkcGF0aF9wcm9qZWN0LCBtb2RlPTBvNzU1KQ0KIyAgICAgICAgIGlmIGRpc3BsYXlfYm94ZXM6DQojICAgICAgICAgICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguam9pbihkcGF0aF9wcm9qZWN0LCAnaW1nJywgJ2JvdW5kaW5nX2JveGVzJyksIG1vZGU9MG83NTUpDQojICAgICAgICAgaWYgZGlzcGxheV9zZWdtZW50YXRpb246DQojICAgICAgICAgICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguam9pbihkcGF0aF9wcm9qZWN0LCAnaW1nJywgJ3NlZ21lbnRhdGlvbicpLCBtb2RlPTBvNzU1KQ==
+
+import cv2
+import numpy as np
+import pandas as pd
+from functools import reduce
+import configparser
+import os
+
+
+
+
+def imread_unicode(path, flags=cv2.IMREAD_COLOR):
+    """兼容中文/非 ASCII 路径的图片读取（Windows 下 cv2.imread 会失败）"""
+    try:
+        data = np.fromfile(path, dtype=np.uint8)
+        if data.size == 0:
+            return None
+        return cv2.imdecode(data, flags)
+    except Exception:
+        return None
+
+
+def imwrite_unicode(path, img, params=None):
+    """兼容中文/非 ASCII 路径的图片保存"""
+    ext = os.path.splitext(path)[1]
+    if not ext:
+        return False
+    try:
+        ok, buf = cv2.imencode(ext, img, params) if params else cv2.imencode(ext, img)
+        if not ok:
+            return False
+        with open(path, 'wb') as f:
+            f.write(buf.tobytes())
+        return True
+    except Exception:
+        return False
+
+
+def read_image(img_path):
+    image_bgr = imread_unicode(img_path)
+    image_rgb = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2RGB)
+    return image_rgb
+
+def create_boxes(df):
+    return df[['xmin', 'ymin', 'xmax', 'ymax']].values.tolist()
+
+def create_global_table(lst_df, project_id):
+    df = pd.concat(lst_df).reset_index(drop=True)
+    #   add info 
+    df['project_id'] = project_id
+    #   保留类别信息，只删除不需要的列
+    cols_to_keep = ['project_id', 'img_id', 'object_id', 'xmin', 'ymin', 'xmax', 'ymax', 'confidence', 'class', 'class_name']
+    cols_to_drop = [c for c in df.columns if c not in cols_to_keep]
+    if cols_to_drop:
+        df.drop(columns=cols_to_drop, inplace=True)
+    #   re-order the columns
+    df = df[['project_id', 'img_id', 'object_id', 'class', 'class_name', 'xmin', 'ymin', 'xmax', 'ymax', 'confidence']]
+    return df
+
+def calculation_per_group(grouped_df, colname, measurements=['mean', 'std'], rnd=3):
+    """
+    Compute measures per group for a given column
+    """
+    # calculate the measurements
+    df = grouped_df.agg({colname: measurements})
+    # rename the column by joining the original column name and the measurement
+    df.columns = [f'{colname}_{m}' for m in measurements]
+    # round the values 
+    df = np.round(df, rnd)
+    # reset the index (image id). Will be helpful to merge the differen df
+    df = df.reset_index()
+    return df
+
+def merge_multiple_dataframes(lst_df, lst_k, how='inner'):
+    """
+    Merge multiple dataframes contained in a list (on a common list of keys)
+    
+    lst_k : list of key to use for the join. Can be a single element list
+    how : type of merge to be performed
+    """
+    df_merged = reduce(lambda  left,right: pd.merge(left,
+                                                    right,
+                                                    on=lst_k,
+                                                    how=how), 
+                       lst_df)
+    return df_merged
+    
+
+def create_summary_table(df, project_id):
+    # Creates groups per image
+    grouped_df = df.groupby('img_id')
+    # Creates an empty list were df will be stored
+    lst_df = []
+    # Count the number of objects detected and store the info in a separated df
+    lst_df.append(grouped_df.size().reset_index(name='detection_count'))
+    # Compute the mean confidence value and its std per image
+    lst_df.append(calculation_per_group(grouped_df, 'confidence'))
+    # Test if the surface column exists and if so, compute mean and std values per image
+    if 'surface' in df:
+        lst_df.append(calculation_per_group(grouped_df, 'surface'))
+    # 按类别统计（如果存在类别信息）
+    if 'class' in df.columns:
+        # 统计每个类别的数量
+        class_counts = df.groupby(['img_id', 'class']).size().unstack(fill_value=0)
+        class_counts = class_counts.reset_index()
+        class_counts.columns = ['img_id'] + [f'class_{c}_count' for c in class_counts.columns[1:]]
+        lst_df.append(class_counts)
+    # Creates the summary dataframe from the list of df
+    df_summary = merge_multiple_dataframes(lst_df, ['img_id'])
+    # Add the session ID info (as the first column)
+    df_summary.insert(loc=0, column='project_id', value=project_id)
+    return df_summary
+
+
+def get_config_info(fpath):
+    try:
+        config = configparser.ConfigParser()
+        config.read(fpath)
+        return config
+    except:
+        raise FileNotFoundError(f"The config file {fpath} does not exists")        
+    
+    
+    
+def tutu(a):
+    if a == '1':
+        raise FileNotFoundError('fait chier')
+        print("mescouilles")
+    else:
+        print('ok')
+    
+
+
+# def create_project_dirs_structure(dpath_outdir, project_id, display_boxes=False, display_segmentation=False):
+#     dpath_project = os.path.join(dpath_outdir, project_id)
+#     if os.path.isdir(dpath_project):
+#         print('Output directory already exists, program will stop.')
+#         sys.exit()
+#     else:
+#         os.makedirs(dpath_project, mode=0o755)
+#         if display_boxes:
+#             os.makedirs(os.path.join(dpath_project, 'img', 'bounding_boxes'), mode=0o755)
+#         if display_segmentation:
+#             os.makedirs(os.path.join(dpath_project, 'img', 'segmentation'), mode=0o755)

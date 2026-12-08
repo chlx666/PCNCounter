@@ -1,1 +1,10 @@
-ZnJvbSBuZW1hY291bnRlci5hcmdzcGFyc2VycyBpbXBvcnQgZGV0ZWN0aW9uX2FyZ3VtZW50X3BhcnNlcg0KZnJvbSBuZW1hY291bnRlci5kZXRlY3Rpb24gaW1wb3J0IGRldGVjdGlvbl93b3JrZmxvdw0KDQoNCmlmIF9fbmFtZV9fPT0iX19tYWluX18iOg0KICAgIGFyZ3MgPSBkZXRlY3Rpb25fYXJndW1lbnRfcGFyc2VyKCkNCiAgICAjIFRyYW5zZm9ybSB0aGUgYXJncGFyc2Ugb3V0cHV0IHRvIGEgZGljdGlvbmFyeSB3aGljaCBjb250YWlucyANCiAgICAjIHRoZSBhcmd1bWVudHMgYW5kIHRoZWlyIHZhbHVlcw0KICAgIGRjdF9hcmdzID0gdmFycyhhcmdzKQ0KICAgIGRldGVjdGlvbl93b3JrZmxvdyhkY3RfYXJncywgZ3VpPUZhbHNlKQ0K
+from nemacounter.argsparsers import detection_argument_parser
+from nemacounter.detection import detection_workflow
+
+
+if __name__=="__main__":
+    args = detection_argument_parser()
+    # Transform the argparse output to a dictionary which contains 
+    # the arguments and their values
+    dct_args = vars(args)
+    detection_workflow(dct_args, gui=False)

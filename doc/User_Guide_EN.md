@@ -1,1 +1,119 @@
-IyBQQ05Db3VudGVyIFVzZXIgR3VpZGUNCg0KIyMgT3ZlcnZpZXcNCg0KUENOQ291bnRlciAoUG90YXRvIEN5c3QgTmVtYXRvZGUgQ291bnRlcikgaXMgYSB2ZXJzYXRpbGUgdG9vbCBkZXNpZ25lZCBmb3IgcG90YXRvIGN5c3QgbmVtYXRvZGUgZGV0ZWN0aW9uLCBtYW51YWwgZWRpdGlvbiwgYW5kIG9iamVjdCBzZWdtZW50YXRpb24gdXNpbmcgc2VxdWVudGlhbGx5IFlPTE92NSBPYmplY3QgRGV0ZWN0aW9uLCBPcGVuQ1YgbGlicmFyeSBhbmQgU2VnbWVudCBBbnl0aGluZyBNb2RlbC4NCg0KIyMgRmVhdHVyZXMNCg0KfCBNb2R1bGUgfCBEZXNjcmlwdGlvbiB8DQp8LS0tLS0tLS18LS0tLS0tLS0tLS0tLXwNCnwg8J+OryAqKk9iamVjdCBEZXRlY3Rpb24qKiB8IEF1dG8tZGV0ZWN0IHBvdGF0byBjeXN0IG5lbWF0b2RlcyB1c2luZyBZT0xPdjUgfA0KfCDinI/vuI8gKipNYW51YWwgRWRpdGlvbioqIHwgTWFudWFsbHkgY29ycmVjdCBkZXRlY3Rpb24gcmVzdWx0cyB8DQp8IOKcgu+4jyAqKk9iamVjdCBTZWdtZW50YXRpb24qKiB8IFByZWNpc2Ugc2VnbWVudGF0aW9uIHVzaW5nIFNBTSBtb2RlbCB8DQoNCiMjIEluc3RhbGxhdGlvbg0KDQojIyMgV2luZG93cw0KDQoxLiAqKkRvd25sb2FkIGFuZCBJbnN0YWxsIFB5dGhvbioqDQogICAtIERvd25sb2FkIGZyb20gaHR0cHM6Ly93d3cucHl0aG9uLm9yZy9kb3dubG9hZHMvd2luZG93cy8NCiAgIC0gRG9uJ3QgZm9yZ2V0IHRvICJBZGQgUHl0aG9uIHRvIFBBVEgiDQoNCjIuICoqRG93bmxvYWQgYW5kIEluc3RhbGwgQW5hY29uZGEqKg0KICAgLSBEb3dubG9hZCBmcm9tIGh0dHBzOi8vd3d3LmFuYWNvbmRhLmNvbS9wcm9kdWN0cy9pbmRpdmlkdWFsDQoNCjMuICoqQ2xvbmUgdGhlIHByb2plY3QgZm9sZGVyKioNCiAgIC0gRG93bmxvYWQgZnJvbSBHaXRIdWINCg0KNC4gKipEb3dubG9hZCBNb2RlbCBGaWxlcyoqDQogICAtIFNBTSBtb2RlbDogaHR0cHM6Ly9pYXN0YXRlLmJveC5jb20vcy9ha3BxbDBqbHZiZDVtbXcyNmUybGd5YTR1bDloMXh1YQ0KICAgLSBEZXRlY3Rpb24gbW9kZWw6IGh0dHBzOi8vaWFzdGF0ZS5ib3guY29tL3MvZTlrZnBramtyZnB5ZTB3Z2plMjA1MDIzeHBjbWNndnMNCiAgIC0gUGxhY2UgZmlsZXMgaW4gYG1vZGVscy9gIGZvbGRlcg0KDQo1LiAqKkNyZWF0ZSBhbmQgQWN0aXZhdGUgRW52aXJvbm1lbnQqKg0KICAgYGBgYmFzaA0KICAgY29uZGEgY3JlYXRlIC1uIFBDTkNvdW50ZXIgcHl0aG9uPTMuMTANCiAgIGNvbmRhIGFjdGl2YXRlIFBDTkNvdW50ZXINCiAgIHBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50c193aW5kb3dzLnR4dA0KICAgYGBgDQoNCiMjIyBMaW51eA0KDQpgYGBiYXNoDQpjb25kYSBjcmVhdGUgLW4gUENOQ291bnRlciBweXRob249My4xMA0KY29uZGEgYWN0aXZhdGUgUENOQ291bnRlcg0KcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzX2xpbnV4LnR4dA0KYGBgDQoNCiMjIFJ1bm5pbmcgdGhlIFNvZnR3YXJlDQoNCmBgYGJhc2gNCnB5dGhvbiBOZW1hY291bnRlcl9ndWkucHkNCmBgYA0KDQojIyBHVUkgVXNhZ2UNCg0KIyMjIExlZnQgU2lkZWJhciBTZXR0aW5ncw0KDQp8IFNldHRpbmcgfCBEZXNjcmlwdGlvbiB8DQp8LS0tLS0tLS0tfC0tLS0tLS0tLS0tLS18DQp8IFVzZSBHUFUgfCBUb2dnbGUgR1BVIHVzYWdlIHwNCnwgTWF4IENQVSB8IFNldCBDUFUgY29yZXMgZm9yIHByb2Nlc3NpbmcgfA0KfCBBcHBlYXJhbmNlIHwgTGlnaHQvRGFyay9TeXN0ZW0gbW9kZSB8DQp8IFVJIFNjYWxpbmcgfCBBZGp1c3QgVUkgc2NhbGUgfA0KfCBZT0xPIE1vZGVsIHwgU2VsZWN0IGRldGVjdGlvbiBtb2RlbCB8DQoNCiMjIyBPYmplY3QgRGV0ZWN0aW9uIFRhYg0KDQoxLiBFbnRlciBwcm9qZWN0IG5hbWUNCjIuIFNlbGVjdCBpbnB1dCBpbWFnZSBkaXJlY3RvcnkNCjMuIFNlbGVjdCBvdXRwdXQgZGlyZWN0b3J5DQo0LiBBZGp1c3QgY29uZmlkZW5jZSB0aHJlc2hvbGQgKGRlZmF1bHQ6IDAuNSkNCjUuIEFkanVzdCBvdmVybGFwIHRocmVzaG9sZCAoZGVmYXVsdDogMC4zKQ0KNi4gVG9nZ2xlIG92ZXJsYXkgaW1hZ2Ugc2F2aW5nDQo3LiBDbGljayAiU3RhcnQgRGV0ZWN0aW9uIg0KDQojIyMgTWFudWFsIEVkaXRpb24gVGFiDQoNCjEuIEVudGVyIHByb2plY3QgbmFtZQ0KMi4gU2VsZWN0IGdsb2JpbmZvLmNzdiBmaWxlDQozLiBTZWxlY3Qgb3V0cHV0IGRpcmVjdG9yeQ0KNC4gQ2xpY2sgIlN0YXJ0IEVkaXRpb24iDQoNCioqQ29udHJvbHM6KioNCi0gTGVmdCBjbGljazogQWRkIG5ldyBkZXRlY3Rpb24NCi0gUmlnaHQgY2xpY2s6IERlbGV0ZSBkZXRlY3Rpb24NCi0gRHJhZzogTW92ZSBib3VuZGluZyBib3gNCi0gRHJhZyBjb3JuZXI6IFJlc2l6ZSBib3VuZGluZyBib3gNCg0KIyMjIE9iamVjdCBTZWdtZW50YXRpb24gVGFiDQoNCjEuIFNlbGVjdCBnbG9iaW5mby5jc3YgZmlsZQ0KMi4gVG9nZ2xlIG92ZXJsYXkgc2F2aW5nDQozLiBDbGljayAiU3RhcnQgU2VnbWVudGF0aW9uIg0KDQojIyBTeXN0ZW0gUmVxdWlyZW1lbnRzDQoNCnwgQ29tcG9uZW50IHwgTWluaW11bSB8IFJlY29tbWVuZGVkIHwNCnwtLS0tLS0tLS0tLXwtLS0tLS0tLS18LS0tLS0tLS0tLS0tLXwNCnwgT1MgfCBXaW5kb3dzIDEwIC8gTGludXggfCBXaW5kb3dzIDExIHwNCnwgUHl0aG9uIHwgMy4xMCsgfCAzLjEwLzMuMTEgfA0KfCBSQU0gfCA4IEdCIHwgMTYgR0IrIHwNCnwgR1BVIHwgT3B0aW9uYWwgfCBOVklESUEgQ1VEQSB8DQoNCiMjIFRyb3VibGVzaG9vdGluZw0KDQoqKlE6IE5vIGRldGVjdGlvbiByZXN1bHRzPyoqDQotIExvd2VyIGNvbmZpZGVuY2UgdGhyZXNob2xkDQotIENoZWNrIGltYWdlIHF1YWxpdHkNCi0gVmVyaWZ5IG1vZGVsIGZpbGVzDQoNCioqUTogR1BVIG5vdCBhdmFpbGFibGU/KioNCi0gSW5zdGFsbCBOVklESUEgZHJpdmVycw0KLSBJbnN0YWxsIENVREEgYW5kIGN1RE5ODQotIFZlcmlmeSBQeVRvcmNoIENVREEgc3VwcG9ydA0KDQojIyBMaWNlbnNlDQoNCkZvciByZXNlYXJjaCB1c2Ugb25seS4NCg==
+# PCNCounter User Guide
+
+## Overview
+
+PCNCounter (Potato Cyst Nematode Counter) is a versatile tool designed for potato cyst nematode detection, manual edition, and object segmentation using sequentially YOLOv5 Object Detection, OpenCV library and Segment Anything Model.
+
+## Features
+
+| Module | Description |
+|--------|-------------|
+| 🎯 **Object Detection** | Auto-detect potato cyst nematodes using YOLOv5 |
+| ✏️ **Manual Edition** | Manually correct detection results |
+| ✂️ **Object Segmentation** | Precise segmentation using SAM model |
+
+## Installation
+
+### Windows
+
+1. **Download and Install Python**
+   - Download from https://www.python.org/downloads/windows/
+   - Don't forget to "Add Python to PATH"
+
+2. **Download and Install Anaconda**
+   - Download from https://www.anaconda.com/products/individual
+
+3. **Clone the project folder**
+   - Download from GitHub
+
+4. **Download Model Files**
+   - SAM model: https://iastate.box.com/s/akpql0jlvbd5mmw26e2lgya4ul9h1xua
+   - Detection model: https://iastate.box.com/s/e9kfpkjkrfpye0wgje205023xpcmcgvs
+   - Place files in `models/` folder
+
+5. **Create and Activate Environment**
+   ```bash
+   conda create -n PCNCounter python=3.10
+   conda activate PCNCounter
+   pip install -r requirements_windows.txt
+   ```
+
+### Linux
+
+```bash
+conda create -n PCNCounter python=3.10
+conda activate PCNCounter
+pip install -r requirements_linux.txt
+```
+
+## Running the Software
+
+```bash
+python Nemacounter_gui.py
+```
+
+## GUI Usage
+
+### Left Sidebar Settings
+
+| Setting | Description |
+|---------|-------------|
+| Use GPU | Toggle GPU usage |
+| Max CPU | Set CPU cores for processing |
+| Appearance | Light/Dark/System mode |
+| UI Scaling | Adjust UI scale |
+| YOLO Model | Select detection model |
+
+### Object Detection Tab
+
+1. Enter project name
+2. Select input image directory
+3. Select output directory
+4. Adjust confidence threshold (default: 0.5)
+5. Adjust overlap threshold (default: 0.3)
+6. Toggle overlay image saving
+7. Click "Start Detection"
+
+### Manual Edition Tab
+
+1. Enter project name
+2. Select globinfo.csv file
+3. Select output directory
+4. Click "Start Edition"
+
+**Controls:**
+- Left click: Add new detection
+- Right click: Delete detection
+- Drag: Move bounding box
+- Drag corner: Resize bounding box
+
+### Object Segmentation Tab
+
+1. Select globinfo.csv file
+2. Toggle overlay saving
+3. Click "Start Segmentation"
+
+## System Requirements
+
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| OS | Windows 10 / Linux | Windows 11 |
+| Python | 3.10+ | 3.10/3.11 |
+| RAM | 8 GB | 16 GB+ |
+| GPU | Optional | NVIDIA CUDA |
+
+## Troubleshooting
+
+**Q: No detection results?**
+- Lower confidence threshold
+- Check image quality
+- Verify model files
+
+**Q: GPU not available?**
+- Install NVIDIA drivers
+- Install CUDA and cuDNN
+- Verify PyTorch CUDA support
+
+## License
+
+For research use only.

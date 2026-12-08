@@ -1,1 +1,154 @@
-IyBQQ05Db3VudGVyIOaetuaehOS4juaooeWdl+ivtOaYjgoK5pys5paH5qGj6Z2i5ZCR5byA5Y+R6ICF77yM6K+05piO5Luj56CB5YiG5bGC44CB5qih5Z2X6IGM6LSj44CB5YWz6ZSu5pWw5o2u5rWB5ZKM5omp5bGV54K544CC6Z2i5ZCR5pON5L2c5Lq65ZGY55qE5L2/55So6K+05piO6K+35Y+C6KeBIFvkuK3mlofnlKjmiLfmjIfljZddKFVzZXJfR3VpZGVfQ04ubWQp44CCCgotLS0KCiMjIDEuIOaAu+S9k+aetuaehAoKYGBgCuKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkArilIIgICAgICAgICAgICAgICAgICAgICBHVUkg5bGCIChOZW1hY291bnRlcl9ndWkucHkpICAgICAgICAgICAgICDilIIK4pSCICDkuLvnqpflj6MgLyDkvqfovrnmoI/orr7nva4gLyDmoIfnrb7pobUo5qOA5rWLwrfnvJbovpHCt+WGjeiuree7g8K35YiG5Ymywrfnu5PmnpzCt+aWh+ahoykg4pSCCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUrOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmAogICAgICAgICAgICAgICAgICAgICAgICAgICDilIIg5Zue6LCD77yacHJvZ3Jlc3NfY2FsbGJhY2sgLyBsb2dfY2FsbGJhY2sK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pa84pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiAgICAgICAgICAgICAgICAgICAgICDkuJrliqHlsYIgKG5lbWFjb3VudGVyLykgICAgICAgICAgICAgICAgICAg4pSCCuKUgiAgZGV0ZWN0aW9uIOKUgiBlZGl0aW9uIOKUgiByZXRyYWluIOKUgiBzZWdtZW50YXRpb24g4pSCIGRlZHVwbGljYXRpb27ilIIK4pSCICBldmFsdWF0aW9uIOKUgiBvdmVybGF5X2xhYmVscyDilIIgcHJvamVjdF93ZWIgICAgICAgICAgICAgICAgICAg4pSCCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUrOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmAogICAgICAgICAgICAgICAgICAgICAgICAgICDilIIK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pa84pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiAgICAgICAgICAgICAgICAgICAgICDlt6XlhbflsYIgKG5lbWFjb3VudGVyLykgICAgICAgICAgICAgICAgICAg4pSCCuKUgiAgY29tbW9uIChJL0/Ct+axh+aAu+ihqCkg4pSCIHV0aWxzICjmnprkuL7Ct0NQVSkg4pSCIGFyZ3NwYXJzZXJzIChDTEkpICAg4pSCCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUrOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmAogICAgICAgICAgICAgICAgICAgICAgICAgICDilIIK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pa84pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiAgICAgICAgICAgICAg5aSW6YOo5L6d6LWW77yaWU9MT3Y1IMK3IFNBTSDCtyBPcGVuQ1YgwrcgcGFuZGFzICAgICAgICDilIIK4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCmBgYAoKKirorr7orqHljp/liJkqKgoKLSBHVUkg5Y+q6LSf6LSj5Lqk5LqS5LiO5bGV56S677yM5LiN55u05o6l5a6e546w5qOA5rWLL+iuree7g+eul+azle+8m+aJgOacieiAl+aXtuaTjeS9nOS4i+ayieWIsCBgbmVtYWNvdW50ZXJgIOaooeWdl++8jOW5tumAmui/h+Wbnuiwg+aKiui/m+W6puWSjOaXpeW/l+WbnuS8oOe7meeVjOmdouOAggotIOaJgOaciea1geeoi+e7n+S4gOS9v+eUqCBgZ2V0X2Jhc2VfcGF0aCgpYCAvIGByZXNvdXJjZV9wYXRoKClgIOWumuS9jei1hOa6kO+8jOWFvOWuuea6kOeggei/kOihjOWSjCBQeUluc3RhbGxlciDmiZPljIXlkI7nmoQgYF9pbnRlcm5hbGAg55uu5b2V44CCCi0g5qOA5rWL57uT5p6c57uf5LiA6JC95Zyo56iL5bqP5qC555uu5b2V5LiL55qEIGBwcm9qZWN0L2DvvIznlLEgYHByb2plY3Rfd2ViLnB5YCDotJ/otKPnlJ/miJDlj6/mtY/op4jnmoQgSFRNTCDmsYfmgLvjgIIKCi0tLQoKIyMgMi4g5qih5Z2X6IGM6LSjCgp8IOaooeWdlyB8IOS4u+imgeiBjOi0oyB8IOWFs+mUruWFpeWPoyB8CnwtLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLS0tfAp8IGBOZW1hY291bnRlcl9ndWkucHlgIHwg5Li756qX5Y+j44CB5qCH562+6aG144CB6K6+572u5oyB5LmF5YyW44CB5oyJ6ZKu5Zue6LCDIHwgYFBDTkNvdW50ZXJHVUlg44CBYGxvYWRfZ3VpX3NldHRpbmdzKClg44CBYHNhdmVfZ3VpX3NldHRpbmdzKClg44CBYHJlc291cmNlX3BhdGgoKWAgfAp8IGBuZW1hY291bnRlci9kZXRlY3Rpb24ucHlgIHwgWU9MT3Y1IOaOqOeQhuOAgeWQjuWkhOeQhu+8iE5NUy/moaXmjqXmoYbmipHliLYv5bC65a+46L+H5rukL+W9oueKtuWFiOmqjO+8ieOAgee7k+aenOiQveebmCB8IGBkZXRlY3Rpb25fd29ya2Zsb3coKWDjgIFgUENOQ291bnRlckRldGVjdGlvbmDjgIFgc3VwcHJlc3Nfb3ZlcmxhcHBpbmdfY3lzdHMoKWAgfAp8IGBuZW1hY291bnRlci9kZWR1cGxpY2F0aW9uLnB5YCB8IFNJRlQgKyDljZXlupTnn6npmLXlr7npvZDot6jop4bph47lm77lg4/vvIzljrvph43ph43lpI3lraLlm4ogfCBgcnVuX2RlZHVwbGljYXRpb24oKWDjgIFgY29tcHV0ZV9ob21vZ3JhcGh5KClgIHwKfCBgbmVtYWNvdW50ZXIvZWRpdGlvbi5weWAgfCBPcGVuQ1Yg5Lqk5LqS5byP55S75qGG57yW6L6R44CB5qCh5q2j57uT5p6c5a+85Ye6IHwgYGVkaXRpb25fd29ya2Zsb3coKWDjgIFgcnVuX21hbnVhbF9hbm5vdGF0aW9uKClgIHwKfCBgbmVtYWNvdW50ZXIvcmV0cmFpbi5weWAgfCDlho3orq3nu4PmoIfms6jjgIHmlq3ngrnnu63moIfjgIFZT0xPIOaVsOaNrumbhuWvvOWHuuOAgeaJueasoeaKpeWRiuS4juWHhuehrueOh+ivhOWIhiB8IGByZXRyYWluX3dvcmtmbG93KClg44CBYGV4cG9ydF95b2xvX2RhdGFzZXQoKWDjgIFgcmVnaXN0ZXJfcmV0cmFpbl9zZXNzaW9uKClgIHwKfCBgbmVtYWNvdW50ZXIvc2VnbWVudGF0aW9uLnB5YCB8IOWKoOi9vSBTQU0g5bm25a+55qOA5Ye655uu5qCH55Sf5oiQ5o6p6IacIHwgYFBDTkNvdW50ZXJTZWdtZW50YXRpb25g44CBYHNlZ21lbnRhdGlvbl93b3JrZmxvdygpYCB8CnwgYG5lbWFjb3VudGVyL2V2YWx1YXRpb24ucHlgIHwg5oyJ6Z2i56ev5YiG5qG26K6h566X5qOA5rWL5YeG56Gu546HIHwgYGV2YWx1YXRlX2dsb2JpbmZvKClgIHwKfCBgbmVtYWNvdW50ZXIvb3ZlcmxheV9sYWJlbHMucHlgIHwg5LuO5bim6aKc6Imy55S75qGG55qE5Zu+54mH5Y+N5o6oIFlPTE8g5qCH562+5bm25YiS5YiG5pWw5o2u6ZuGIHwgYGJ1aWxkX2RhdGFzZXRfZnJvbV9mb2xkZXIoKWDjgIFgZXh0cmFjdF9ib3hlc19mcm9tX2ltYWdlKClgIHwKfCBgbmVtYWNvdW50ZXIvcHJvamVjdF93ZWIucHlgIHwg5Lu75Yqh57Si5byV44CB6K+m5oOF6aG144CB5qCH5rOo6aKE6KeI5Zu+44CBZmF2aWNvbiDnlJ/miJDkuI7ml6fmlbDmja7kv67lpI0gfCBgcmVnaXN0ZXJfZGV0ZWN0aW9uX3Rhc2soKWDjgIFgb3Blbl9pbmRleCgpYOOAgWBfcmVwYWlyX2VtcHR5X3Rhc2tzKClgIHwKfCBgbmVtYWNvdW50ZXIvY29tbW9uLnB5YCB8IOS4reaWh+i3r+W+hOWuieWFqOeahOWbvuWDj+ivu+WGmeOAgWBnbG9iaW5mb2AgLyBgc3VtbWFyeWAg5rGH5oC76KGo5p6E5bu6IHwgYGltcmVhZF91bmljb2RlKClg44CBYGNyZWF0ZV9zdW1tYXJ5X3RhYmxlKClgIHwKfCBgbmVtYWNvdW50ZXIvdXRpbHMucHlgIHwg5Zu+54mH5p6a5Li+44CBQ1BVIOmZkOWItuetiemAmueUqOW3peWFtyB8IGBsaXN0X2ltYWdlX2ZpbGVzKClg44CBYHNldF9jcHVfdXNhZ2UoKWAgfAp8IGBuZW1hY291bnRlci9hcmdzcGFyc2Vycy5weWAgfCDkuInkuKrlkb3ku6TooYzlhaXlj6PnmoTlj4LmlbDlrprkuYkgfCBgZGV0ZWN0aW9uX2FyZ3VtZW50X3BhcnNlcigpYCDnrYkgfAp8IGBidWlsZC5weWAgfCDlm77moIfop4TojIPljJbkuI4gUHlJbnN0YWxsZXIg5omT5YyFIHwgYGVuc3VyZV9hcHBfaWNvbigpYOOAgWBidWlsZF9leGUoKWAgfAoKLS0tCgojIyAzLiDlhbPplK7mlbDmja7mtYEKCiMjIyAzLjEg5qOA5rWL5rWB56iLCgpgYGAK5Zu+5YOP55uu5b2VCiAg4oaSIGRldGVjdGlvbl93b3JrZmxvdygpCiAgICDihpIgUENOQ291bnRlckRldGVjdGlvbiDliqDovb0gWU9MT3Y1IOaooeWeiwogICAg4oaSIOmAkOWbvuaOqOeQhiDihpIg5ZCO5aSE55CG77yI6YeN5Y+g5oqR5Yi2IC8g5qGl5o6l5qGGIC8g5bC65a+4IC8g5b2i54q25YWI6aqM77yJCiAgICDihpIg5q+P5Zu+5YaZ5YWlICpfZ2xvYmluZm8uY3N277yM5rGH5oC75YaZ5YWlICpfc3VtbWFyeS5jc3YKICAgIOKGkiDlj6/pgInvvJrnu5jliLYgYm91bmRpbmdfYm94ZXMg5Y+v6KeG5YyW5Zu+CiAg4oaSIHJlZ2lzdGVyX2RldGVjdGlvbl90YXNrKCkKICAgIOKGkiDor7vlj5YgZ2xvYmluZm/vvIjnvLrlpLHml7bku44gc3VtbWFyeSDlhZzlupXvvIkKICAgIOKGkiDnlJ/miJAgd2ViL2Fubm90YXRpb25zIOmihOiniOWbvgogICAg4oaSIOabtOaWsCB3ZWIvdGFza3MuanNvbu+8jOmHjeaOkiBpbmRleC5odG1sIOS4juivpuaDhemhtQpgYGAKCuW3peS9nOaooeW8j++8muaZrumAmuajgOa1i+OAgee7n+iuoeaooeW8j++8iOWkmuWtkOebruW9leWQiOW5tu+8ieOAgeWOu+mHjeWQjue7n+iuoeOAgue7n+iuoeaooeW8j+S8mOWFiOivu+WPliBgX2RlZHVwLmNzdmDjgIIKCiMjIyAzLjIg5YaN6K6t57uD5rWB56iLCgpgYGAK5qOA5rWL57uT5p6cIC8g5qCH5rOo55uu5b2VCiAg4oaSIHJldHJhaW5fd29ya2Zsb3coKQogICAg4oaSIGFubm90YXRlX3NpbmdsZV9pbWFnZSgpIOmAkOWbvuS6uuW3peagoeatowogICAg4oaSIOi/m+W6puWGmeWFpSAlQVBQREFUQSUvUENOQ291bnRlcu+8iOaUr+aMgeaWreeCuee7reagh++8iQogICAg4oaSIGV4cG9ydF95b2xvX2RhdGFzZXQoKSDovpPlh7ogWU9MTyDmoLzlvI/mlbDmja7pm4YKICAgIOKGkiBfZ2VuZXJhdGVfYmF0Y2hfcmVwb3J0KCkgLyBnZW5lcmF0ZV9hY2N1cmFjeV9zY29yZV9zaGVldCgpIOeUn+aIkOaKpeWRigogIOKGkiByZWdpc3Rlcl9yZXRyYWluX3Rhc2soKSDlhpnlhaXpobnnm67msYfmgLvnvZHpobUKYGBgCgojIyMgMy4zIOmhueebruaxh+aAu+e9kemhtQoKYHByb2plY3Rfd2ViLnB5YCDnlJ/miJDpnZnmgIHpobXpnaLvvIzkuI3kvp3otZYgV2ViIOacjeWKoeWZqO+8mgoKLSBgcHJvamVjdC9pbmRleC5odG1sYO+8muS7u+WKoeWIl+ihqO+8jOaYvuekuumhueebruWQjeOAgeaXtumXtOOAgeS7u+WKoeexu+Wei+OAgeWbvueJh+aVsOOAgea0uy/mrbvlraLlm4rmlbDjgIIKLSBgcHJvamVjdC93ZWIvdGFza3MuanNvbmDvvJrku7vliqHntKLlvJXvvIjllK/kuIDmlbDmja7mupDvvInjgIIKLSBgcHJvamVjdC93ZWIvdGFza188aWQ+Lmh0bWxg77ya5Lu75Yqh6K+m5oOF77yM6YCQ5Zu+5YiX5Ye65qOA5rWL5qGG5bm26ZO+5o6l5Yiw5qCH5rOo6aKE6KeI5Zu+44CCCi0gYHByb2plY3Qvd2ViL2Zhdmljb24ucG5nYO+8mueUsSBgY29uZi9gIOS4i+eahOWbvuagh+i1hOa6kOeUn+aIkOOAggoK5Lik5Liq5YGl5aOu5oCn5py65Yi277yaCgotIGBfcmVwYWlyX2VtcHR5X3Rhc2tzKClg77ya5omT5byA5rGH5oC76aG15pe26K+G5Yir5pen6K6w5b2V5Lit6YeN5aSN55qEIGBwcm9qZWN0L3Byb2plY3RgIOi3r+W+hO+8jOmHjeaWsOS7juWunumZhee7k+aenOebruW9leeUn+aIkOadoeebruOAggotIGBfcmVuZGVyX2RldGFpbCgpYCDkvb/nlKggYG9zLnBhdGgucmVscGF0aCgpYCDmjInor6bmg4XpobXmiYDlnKjnm67lvZXorqHnrpfpooTop4jlm77pk77mjqXvvIzpgb/lhY3lh7rnjrAgYHdlYi93ZWIvYW5ub3RhdGlvbnNg44CCCgotLS0KCiMjIDQuIOaWh+S7tuS4juaVsOaNrue6puWumgoKIyMjIDQuMSDnu5Pmnpznm67lvZUKCmBgYApwcm9qZWN0LwrilJzilIDilIAgaW5kZXguaHRtbArilJzilIDilIAgd2ViL3t0YXNrcy5qc29uLCBmYXZpY29uLnBuZywgdGFza18qLmh0bWwsIGFubm90YXRpb25zL30K4pSU4pSA4pSAIDzpobnnm67lkI0+LwogICAg4pSc4pSA4pSAIDzpobnnm67lkI0+X2dsb2JpbmZvLmNzdgogICAg4pSc4pSA4pSAIDzpobnnm67lkI0+X2dsb2JpbmZvX2RlZHVwLmNzdgogICAg4pSc4pSA4pSAIDzpobnnm67lkI0+X3N1bW1hcnkuY3N2CiAgICDilJTilIDilIAgaW1nL2JvdW5kaW5nX2JveGVzLwpgYGAKCiMjIyA0LjIgQ1NWIOWIlwoKYGdsb2JpbmZvLmNzdmDvvJpgaW1nX2lkLCB4bWluLCB5bWluLCB4bWF4LCB5bWF4LCBjbGFzcywgY29uZmlkZW5jZWAKCuWFtuS4rSBgY2xhc3NgIOS4uiBgMGDvvIjmtLvlraLlm4rvvIkvIGAxYO+8iOatu+WtouWbiu+8ieOAggoKYHN1bW1hcnkuY3N2YO+8muaMiSBgaW1nX2lkYCDmsYfmgLvvvIzljIXlkKsgYGRldGVjdGlvbl9jb3VudGDjgIFgY2xhc3NfMF9jb3VudGDjgIFgY2xhc3NfMV9jb3VudGDjgIFgY29uZmlkZW5jZV9tZWFuYCDnrYnliJfjgIIKCiMjIyA0LjMg6Lev5b6E6Kej5p6QCgotIGBnZXRfYmFzZV9wYXRoKClg77ya5rqQ56CB6L+Q6KGM5pe26L+U5Zue5LuT5bqT5qC555uu5b2V77yb5omT5YyF5ZCO6L+U5ZueIGV4ZSDmiYDlnKjnm67lvZXjgIIKLSBgcmVzb3VyY2VfcGF0aChyZWxhdGl2ZV9wYXRoKWDvvJroh6rliqjpgILphY0gYGNvbmYvYCDnrYnotYTmupDlnKggYF9pbnRlcm5hbC9gIOS4reeahOS9jee9ruOAggotIGBwcm9qZWN0X3Jvb3QoYmFzZV9wYXRoKWDvvJrov5Tlm54gYDxiYXNlX3BhdGg+L3Byb2plY3Rg77yM5omA5pyJ5rGH5oC75pWw5o2u6ZuG5Lit5LqO5q2k44CCCgotLS0KCiMjIDUuIOaJqeWxleeCuQoKfCDmg7PlgZrnmoTkuosgfCDmjqjojZDkvY3nva4gfAp8LS0tLS0tLS0tLXwtLS0tLS0tLS0tfAp8IOabtOaNouajgOa1i+aooeWei+aIluaWsOWinuexu+WIqyB8IGBjb25mL2NvbmZpZy5pbmlg44CBYGRldGVjdGlvbi5weWAg5Lit57G75Yir5pig5bCEIHwKfCDlop7liqDlkI7lpITnkIbop4TliJkgfCBgZGV0ZWN0aW9uLnB5YCDnmoQgYHN1cHByZXNzXypgIC8gYGZpbHRlcl9ib3hlc19ieV9zaXplYCAvIGBhcHBseV9zaGFwZV9wcmlvcmAgfAp8IOaUuei/m+WOu+mHjeeul+azlSB8IGBkZWR1cGxpY2F0aW9uLnB5YCDnmoQgYGNvbXB1dGVfaG9tb2dyYXBoeSgpYCDkuI4gYHJ1bl9kZWR1cGxpY2F0aW9uKClgIHwKfCDmlrDlop7msYfmgLvpobXpnaLlrZfmrrUgfCBgcHJvamVjdF93ZWIucHlgIOeahCBgX3JlbmRlcl9pbmRleCgpYCAvIGBfcmVuZGVyX2RldGFpbCgpYCDkuI4gYGJ1aWxkX2VudHJpZXNfKmAgfAp8IOWinuWKoCBHVUkg5qCH562+6aG1IHwgYE5lbWFjb3VudGVyX2d1aS5weWAg55qEIGBQQ05Db3VudGVyR1VJYCDmoIfnrb7pobXmnoTlu7rmlrnms5UgfAp8IOaUr+aMgeaWsOWbvuWDj+agvOW8jyB8IGBuZW1hY291bnRlci91dGlscy5weWAg55qEIGBsaXN0X2ltYWdlX2ZpbGVzKClgIHwKCi0tLQoKIyMgNi4g5bey55+l6ZmQ5Yi2CgotIFNBTSDmqKHlnovmnYPph43nuqYgMi40R0LvvIzkuI3pmo/ku5PlupPliIblj5HvvJvpnIDmjIkgUkVBRE1FIOiHquihjOS4i+i9veOAggotIOaooeWei+adg+mHjeeahOiuuOWPr+adoeasvueUseWQhOiHquWPkeW4g+aWueWGs+Wumu+8jOacrOS7k+W6k+iuuOWPr+ivgeS4jeimhuebluadg+mHjeaWh+S7tuOAggotIOmhueebruaxh+aAu+mhteaYr+e6r+mdmeaAgSBIVE1M77yM5Lu75Yqh6YeP5aSn5pe2IGB0YXNrcy5qc29uYCDkvJrnur/mgKflop7plb/vvJvlvZPliY3pnaLlkJHlrp7pqozlrqTmibnph4/op4TmqKHorr7orqHjgIIK
+# PCNCounter 架构与模块说明
+
+本文档面向开发者，说明代码分层、模块职责、关键数据流和扩展点。面向操作人员的使用说明请参见 [中文用户指南](User_Guide_CN.md)。
+
+---
+
+## 1. 总体架构
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     GUI 层 (Nemacounter_gui.py)              │
+│  主窗口 / 侧边栏设置 / 标签页(检测·编辑·再训练·分割·结果·文档) │
+└──────────────────────────┬──────────────────────────────────┘
+                           │ 回调：progress_callback / log_callback
+┌──────────────────────────▼──────────────────────────────────┐
+│                      业务层 (nemacounter/)                   │
+│  detection │ edition │ retrain │ segmentation │ deduplication│
+│  evaluation │ overlay_labels │ project_web                   │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+┌──────────────────────────▼──────────────────────────────────┐
+│                      工具层 (nemacounter/)                   │
+│  common (I/O·汇总表) │ utils (枚举·CPU) │ argsparsers (CLI)   │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+┌──────────────────────────▼──────────────────────────────────┐
+│              外部依赖：YOLOv5 · SAM · OpenCV · pandas        │
+└─────────────────────────────────────────────────────────────┘
+```
+
+**设计原则**
+
+- GUI 只负责交互与展示，不直接实现检测/训练算法；所有耗时操作下沉到 `nemacounter` 模块，并通过回调把进度和日志回传给界面。
+- 所有流程统一使用 `get_base_path()` / `resource_path()` 定位资源，兼容源码运行和 PyInstaller 打包后的 `_internal` 目录。
+- 检测结果统一落在程序根目录下的 `project/`，由 `project_web.py` 负责生成可浏览的 HTML 汇总。
+
+---
+
+## 2. 模块职责
+
+| 模块 | 主要职责 | 关键入口 |
+|------|----------|----------|
+| `Nemacounter_gui.py` | 主窗口、标签页、设置持久化、按钮回调 | `PCNCounterGUI`、`load_gui_settings()`、`save_gui_settings()`、`resource_path()` |
+| `nemacounter/detection.py` | YOLOv5 推理、后处理（NMS/桥接框抑制/尺寸过滤/形状先验）、结果落盘 | `detection_workflow()`、`PCNCounterDetection`、`suppress_overlapping_cysts()` |
+| `nemacounter/deduplication.py` | SIFT + 单应矩阵对齐跨视野图像，去重重复孢囊 | `run_deduplication()`、`compute_homography()` |
+| `nemacounter/edition.py` | OpenCV 交互式画框编辑、校正结果导出 | `edition_workflow()`、`run_manual_annotation()` |
+| `nemacounter/retrain.py` | 再训练标注、断点续标、YOLO 数据集导出、批次报告与准确率评分 | `retrain_workflow()`、`export_yolo_dataset()`、`register_retrain_session()` |
+| `nemacounter/segmentation.py` | 加载 SAM 并对检出目标生成掩膜 | `PCNCounterSegmentation`、`segmentation_workflow()` |
+| `nemacounter/evaluation.py` | 按面积分桶计算检测准确率 | `evaluate_globinfo()` |
+| `nemacounter/overlay_labels.py` | 从带颜色画框的图片反推 YOLO 标签并划分数据集 | `build_dataset_from_folder()`、`extract_boxes_from_image()` |
+| `nemacounter/project_web.py` | 任务索引、详情页、标注预览图、favicon 生成与旧数据修复 | `register_detection_task()`、`open_index()`、`_repair_empty_tasks()` |
+| `nemacounter/common.py` | 中文路径安全的图像读写、`globinfo` / `summary` 汇总表构建 | `imread_unicode()`、`create_summary_table()` |
+| `nemacounter/utils.py` | 图片枚举、CPU 限制等通用工具 | `list_image_files()`、`set_cpu_usage()` |
+| `nemacounter/argsparsers.py` | 三个命令行入口的参数定义 | `detection_argument_parser()` 等 |
+| `build.py` | 图标规范化与 PyInstaller 打包 | `ensure_app_icon()`、`build_exe()` |
+
+---
+
+## 3. 关键数据流
+
+### 3.1 检测流程
+
+```
+图像目录
+  → detection_workflow()
+    → PCNCounterDetection 加载 YOLOv5 模型
+    → 逐图推理 → 后处理（重叠抑制 / 桥接框 / 尺寸 / 形状先验）
+    → 每图写入 *_globinfo.csv，汇总写入 *_summary.csv
+    → 可选：绘制 bounding_boxes 可视化图
+  → register_detection_task()
+    → 读取 globinfo（缺失时从 summary 兜底）
+    → 生成 web/annotations 预览图
+    → 更新 web/tasks.json，重排 index.html 与详情页
+```
+
+工作模式：普通检测、统计模式（多子目录合并）、去重后统计。统计模式优先读取 `_dedup.csv`。
+
+### 3.2 再训练流程
+
+```
+检测结果 / 标注目录
+  → retrain_workflow()
+    → annotate_single_image() 逐图人工校正
+    → 进度写入 %APPDATA%/PCNCounter（支持断点续标）
+    → export_yolo_dataset() 输出 YOLO 格式数据集
+    → _generate_batch_report() / generate_accuracy_score_sheet() 生成报告
+  → register_retrain_task() 写入项目汇总网页
+```
+
+### 3.3 项目汇总网页
+
+`project_web.py` 生成静态页面，不依赖 Web 服务器：
+
+- `project/index.html`：任务列表，显示项目名、时间、任务类型、图片数、活/死孢囊数。
+- `project/web/tasks.json`：任务索引（唯一数据源）。
+- `project/web/task_<id>.html`：任务详情，逐图列出检测框并链接到标注预览图。
+- `project/web/favicon.png`：由 `conf/` 下的图标资源生成。
+
+两个健壮性机制：
+
+- `_repair_empty_tasks()`：打开汇总页时识别旧记录中重复的 `project/project` 路径，重新从实际结果目录生成条目。
+- `_render_detail()` 使用 `os.path.relpath()` 按详情页所在目录计算预览图链接，避免出现 `web/web/annotations`。
+
+---
+
+## 4. 文件与数据约定
+
+### 4.1 结果目录
+
+```
+project/
+├── index.html
+├── web/{tasks.json, favicon.png, task_*.html, annotations/}
+└── <项目名>/
+    ├── <项目名>_globinfo.csv
+    ├── <项目名>_globinfo_dedup.csv
+    ├── <项目名>_summary.csv
+    └── img/bounding_boxes/
+```
+
+### 4.2 CSV 列
+
+`globinfo.csv`：`img_id, xmin, ymin, xmax, ymax, class, confidence`
+
+其中 `class` 为 `0`（活孢囊）/ `1`（死孢囊）。
+
+`summary.csv`：按 `img_id` 汇总，包含 `detection_count`、`class_0_count`、`class_1_count`、`confidence_mean` 等列。
+
+### 4.3 路径解析
+
+- `get_base_path()`：源码运行时返回仓库根目录；打包后返回 exe 所在目录。
+- `resource_path(relative_path)`：自动适配 `conf/` 等资源在 `_internal/` 中的位置。
+- `project_root(base_path)`：返回 `<base_path>/project`，所有汇总数据集中于此。
+
+---
+
+## 5. 扩展点
+
+| 想做的事 | 推荐位置 |
+|----------|----------|
+| 更换检测模型或新增类别 | `conf/config.ini`、`detection.py` 中类别映射 |
+| 增加后处理规则 | `detection.py` 的 `suppress_*` / `filter_boxes_by_size` / `apply_shape_prior` |
+| 改进去重算法 | `deduplication.py` 的 `compute_homography()` 与 `run_deduplication()` |
+| 新增汇总页面字段 | `project_web.py` 的 `_render_index()` / `_render_detail()` 与 `build_entries_*` |
+| 增加 GUI 标签页 | `Nemacounter_gui.py` 的 `PCNCounterGUI` 标签页构建方法 |
+| 支持新图像格式 | `nemacounter/utils.py` 的 `list_image_files()` |
+
+---
+
+## 6. 已知限制
+
+- SAM 模型权重约 2.4GB，不随仓库分发；需按 README 自行下载。
+- 模型权重的许可条款由各自发布方决定，本仓库许可证不覆盖权重文件。
+- 项目汇总页是纯静态 HTML，任务量大时 `tasks.json` 会线性增长；当前面向实验室批量规模设计。

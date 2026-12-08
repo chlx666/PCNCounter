@@ -1,1 +1,174 @@
-IiIiDQrmo4DmtYvnu5Pmnpzor4TkvLDmqKHlnZcNCg0K55So44CM5L+u5pS55YaN6K6t57uD44CN5Lq65bel5qCh5q2j5a+85Ye655qE6aqM6K+B6ZuG55yf5YC877yIdmFsaWRhdGlvbl9ndC5jc3bvvInvvIwNCuWvueajgOa1i+e7k+aenCAqX2dsb2JpbmZvLmNzdiDorqHnrpcgUHJlY2lzaW9uIC8gUmVjYWxsIC8gRjHvvIwNCuW5tuaMieWMheWbiuahhumdouenr+WIhuahtue7meWHuiBSZWNhbGzvvIzkvr/kuo7lrprkvY3jgIzlpKfljIXlm4rmvI/mo4DjgI3nrYnpl67popjjgIINCiIiIg0KDQppbXBvcnQgb3MNCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lDQoNCmltcG9ydCBwYW5kYXMgYXMgcGQNCg0KUkVRVUlSRUQgPSBbJ3htaW4nLCAneW1pbicsICd4bWF4JywgJ3ltYXgnXQ0KDQoNCmRlZiBfaW91KGEsIGIpOg0KICAgICIiIuS4pOS4quahhueahCBJb1XvvIhhL2Ig5Li65bimIHhtaW4seW1pbix4bWF4LHltYXgg55qEIFNlcmllcyDmiJYgZGljdO+8iSIiIg0KICAgIGl4MSA9IG1heChhWyd4bWluJ10sIGJbJ3htaW4nXSkNCiAgICBpeTEgPSBtYXgoYVsneW1pbiddLCBiWyd5bWluJ10pDQogICAgaXgyID0gbWluKGFbJ3htYXgnXSwgYlsneG1heCddKQ0KICAgIGl5MiA9IG1pbihhWyd5bWF4J10sIGJbJ3ltYXgnXSkNCiAgICBpdywgaWggPSBtYXgoMC4wLCBpeDIgLSBpeDEpLCBtYXgoMC4wLCBpeTIgLSBpeTEpDQogICAgaW50ZXIgPSBpdyAqIGloDQogICAgaWYgaW50ZXIgPD0gMDoNCiAgICAgICAgcmV0dXJuIDAuMA0KICAgIGFyZWFfYSA9IG1heCgwLjAsIGFbJ3htYXgnXSAtIGFbJ3htaW4nXSkgKiBtYXgoMC4wLCBhWyd5bWF4J10gLSBhWyd5bWluJ10pDQogICAgYXJlYV9iID0gbWF4KDAuMCwgYlsneG1heCddIC0gYlsneG1pbiddKSAqIG1heCgwLjAsIGJbJ3ltYXgnXSAtIGJbJ3ltaW4nXSkNCiAgICB1bmlvbiA9IGFyZWFfYSArIGFyZWFfYiAtIGludGVyDQogICAgcmV0dXJuIGludGVyIC8gdW5pb24gaWYgdW5pb24gPiAwIGVsc2UgMC4wDQoNCg0KZGVmIF9idWNrZXQoYXJlYSk6DQogICAgaWYgYXJlYSA8IDMyICogMzI6DQogICAgICAgIHJldHVybiAnc21hbGwgKDwzMngzMiknDQogICAgaWYgYXJlYSA8IDk2ICogOTY6DQogICAgICAgIHJldHVybiAnbWVkaXVtICgzMngzMn45Nng5NiknDQogICAgcmV0dXJuICdsYXJnZSAoPjk2eDk2KScNCg0KDQpkZWYgX25vcm1hbGlzZShkZiwgbmFtZV9jb2wpOg0KICAgIGRmID0gZGYuY29weSgpDQogICAgZm9yIGNvbCBpbiBSRVFVSVJFRCArIFsnY29uZmlkZW5jZSddOg0KICAgICAgICBpZiBjb2wgaW4gZGYuY29sdW1uczoNCiAgICAgICAgICAgIGRmW2NvbF0gPSBwZC50b19udW1lcmljKGRmW2NvbF0sIGVycm9ycz0nY29lcmNlJykNCiAgICBkZiA9IGRmLmRyb3BuYShzdWJzZXQ9UkVRVUlSRUQpDQogICAgIyDmo4DmtYvnu5Pmnpzph4wgaW1nX2lkIOW4uOaYr+e7neWvuei3r+W+hO+8jOecn+WAvOmHjOaYr+aWh+S7tuWQje+8jOe7n+S4gOaMieaWh+S7tuWQjeWMuemFjQ0KICAgIGRmWydfaW1nJ10gPSBkZltuYW1lX2NvbF0uYXN0eXBlKHN0cikubWFwKGxhbWJkYSBwOiBvcy5wYXRoLmJhc2VuYW1lKHAucmVwbGFjZSgnXFwnLCAnLycpKSkNCiAgICByZXR1cm4gZGYNCg0KDQpkZWYgd3JpdGVfdmFsaWRhdGlvbl9ndChyb3dzLCBwYXRoKToNCiAgICAiIiLmiorpqozor4Hpm4bnnJ/lgLzvvIjnu53lr7nlnZDmoIfvvInlhpnmiJAgQ1NWIiIiDQogICAgY29scyA9IFsnaW1nX25hbWUnLCAneG1pbicsICd5bWluJywgJ3htYXgnLCAneW1heCcsICdjbGFzcyddDQogICAgcGQuRGF0YUZyYW1lKHJvd3MsIGNvbHVtbnM9Y29scykudG9fY3N2KHBhdGgsIGluZGV4PUZhbHNlKQ0KICAgIHJldHVybiBwYXRoDQoNCg0KZGVmIGV2YWx1YXRlX2dsb2JpbmZvKGdsb2JpbmZvX2NzdiwgZ3RfY3N2LCBpb3VfdGhyZXNoPTAuNSwgb3V0X2Rpcj1Ob25lKToNCiAgICAiIiINCiAgICDor4TkvLDmo4DmtYvnu5PmnpzvvIzov5Tlm54gKHN0YXRzX2RpY3QsIHJlcG9ydF9wYXRoKeOAgg0KDQogICAgZ2xvYmluZm9fY3N2OiDmo4DmtYvnu5PmnpwgKl9nbG9iaW5mby5jc3YNCiAgICBndF9jc3Y6ICAgICAgIOS6uuW3peagoeato+ecn+WAvCB2YWxpZGF0aW9uX2d0LmNzdu+8iOWIlyBpbWdfbmFtZSx4bWluLHltaW4seG1heCx5bWF4LGNsYXNz77yJDQogICAgIiIiDQogICAgZGV0ID0gX25vcm1hbGlzZShwZC5yZWFkX2NzdihnbG9iaW5mb19jc3YpLCAnaW1nX2lkJykNCiAgICBndCA9IF9ub3JtYWxpc2UocGQucmVhZF9jc3YoZ3RfY3N2KSwgJ2ltZ19uYW1lJykNCg0KICAgIGRldF9nID0gZGljdChsaXN0KGRldC5ncm91cGJ5KCdfaW1nJykpKQ0KICAgIGd0X2cgPSBkaWN0KGxpc3QoZ3QuZ3JvdXBieSgnX2ltZycpKSkNCiAgICBjb21tb25faW1ncyA9IHNvcnRlZChzZXQoZ3RfZykgJiBzZXQoZGV0X2cpKQ0KICAgIG1pc3NpbmdfaW1ncyA9IHNvcnRlZChzZXQoZ3RfZykgLSBzZXQoZGV0X2cpKQ0KDQogICAgdHAgPSBmcCA9IGZuID0gMA0KICAgIHBlcl9pbWFnZSA9IFtdDQogICAgYnVja2V0X3RvdGFsID0ge30NCiAgICBidWNrZXRfaGl0ID0ge30NCg0KICAgIGRlZiBfY291bnRfZ3QoZ3JvdywgaGl0PUZhbHNlKToNCiAgICAgICAgYXJlYSA9IChncm93Wyd4bWF4J10gLSBncm93Wyd4bWluJ10pICogKGdyb3dbJ3ltYXgnXSAtIGdyb3dbJ3ltaW4nXSkNCiAgICAgICAgYiA9IF9idWNrZXQoYXJlYSkNCiAgICAgICAgYnVja2V0X3RvdGFsW2JdID0gYnVja2V0X3RvdGFsLmdldChiLCAwKSArIDENCiAgICAgICAgaWYgaGl0Og0KICAgICAgICAgICAgYnVja2V0X2hpdFtiXSA9IGJ1Y2tldF9oaXQuZ2V0KGIsIDApICsgMQ0KDQogICAgZm9yIGltZyBpbiBjb21tb25faW1nczoNCiAgICAgICAgZCA9IGRldF9nW2ltZ10NCiAgICAgICAgaWYgJ2NvbmZpZGVuY2UnIGluIGQuY29sdW1uczoNCiAgICAgICAgICAgIGQgPSBkLnNvcnRfdmFsdWVzKCdjb25maWRlbmNlJywgYXNjZW5kaW5nPUZhbHNlKQ0KICAgICAgICBnID0gZ3RfZ1tpbWddDQogICAgICAgIHVzZWQgPSBzZXQoKQ0KICAgICAgICBpbWdfdHAgPSAwDQogICAgICAgIGZvciBfLCByb3cgaW4gZC5pdGVycm93cygpOg0KICAgICAgICAgICAgYmVzdF9pLCBiZXN0X2lvdSA9IC0xLCAwLjANCiAgICAgICAgICAgIGZvciBnaSwgZ3JvdyBpbiBnLml0ZXJyb3dzKCk6DQogICAgICAgICAgICAgICAgaWYgZ2kgaW4gdXNlZDoNCiAgICAgICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgICAgICB2ID0gX2lvdShyb3csIGdyb3cpDQogICAgICAgICAgICAgICAgaWYgdiA+IGJlc3RfaW91Og0KICAgICAgICAgICAgICAgICAgICBiZXN0X2lvdSwgYmVzdF9pID0gdiwgZ2kNCiAgICAgICAgICAgIGlmIGJlc3RfaW91ID49IGlvdV90aHJlc2g6DQogICAgICAgICAgICAgICAgdHAgKz0gMQ0KICAgICAgICAgICAgICAgIGltZ190cCArPSAxDQogICAgICAgICAgICAgICAgdXNlZC5hZGQoYmVzdF9pKQ0KICAgICAgICAgICAgICAgIF9jb3VudF9ndChnLmxvY1tiZXN0X2ldLCBoaXQ9VHJ1ZSkNCiAgICAgICAgICAgIGVsc2U6DQogICAgICAgICAgICAgICAgZnAgKz0gMQ0KICAgICAgICBpbWdfZm4gPSBsZW4oZykgLSBsZW4odXNlZCkNCiAgICAgICAgZm4gKz0gaW1nX2ZuDQogICAgICAgIGZvciBnaSwgZ3JvdyBpbiBnLml0ZXJyb3dzKCk6DQogICAgICAgICAgICBpZiBnaSBub3QgaW4gdXNlZDoNCiAgICAgICAgICAgICAgICBfY291bnRfZ3QoZ3JvdykNCiAgICAgICAgcGVyX2ltYWdlLmFwcGVuZCgoaW1nLCBpbWdfdHAsIGxlbihkKSAtIGltZ190cCwgaW1nX2ZuKSkNCg0KICAgICMg5a6M5YWo5rKh5pyJ5qOA5rWL57uT5p6c55qE6aqM6K+B5Zu+54mH77yM5YW255yf5YC85YWo6YOo6K6h5Li65ryP5qOADQogICAgZm9yIGltZyBpbiBtaXNzaW5nX2ltZ3M6DQogICAgICAgIGcgPSBndF9nW2ltZ10NCiAgICAgICAgZm4gKz0gbGVuKGcpDQogICAgICAgIGZvciBfLCBncm93IGluIGcuaXRlcnJvd3MoKToNCiAgICAgICAgICAgIF9jb3VudF9ndChncm93KQ0KICAgICAgICBwZXJfaW1hZ2UuYXBwZW5kKChpbWcsIDAsIDAsIGxlbihnKSkpDQoNCiAgICBwcmVjaXNpb24gPSB0cCAvICh0cCArIGZwKSBpZiAodHAgKyBmcCkgZWxzZSAwLjANCiAgICByZWNhbGwgPSB0cCAvICh0cCArIGZuKSBpZiAodHAgKyBmbikgZWxzZSAwLjANCiAgICBmMSA9IDIgKiBwcmVjaXNpb24gKiByZWNhbGwgLyAocHJlY2lzaW9uICsgcmVjYWxsKSBpZiAocHJlY2lzaW9uICsgcmVjYWxsKSBlbHNlIDAuMA0KDQogICAgYnVja2V0cyA9IHt9DQogICAgZm9yIGIsIHRvdGFsIGluIHNvcnRlZChidWNrZXRfdG90YWwuaXRlbXMoKSk6DQogICAgICAgIGhpdCA9IGJ1Y2tldF9oaXQuZ2V0KGIsIDApDQogICAgICAgIGJ1Y2tldHNbYl0gPSB7J2d0JzogdG90YWwsICd0cCc6IGhpdCwgJ3JlY2FsbCc6IGhpdCAvIHRvdGFsIGlmIHRvdGFsIGVsc2UgMC4wfQ0KDQogICAgc3RhdHMgPSB7DQogICAgICAgICd0cCc6IHRwLCAnZnAnOiBmcCwgJ2ZuJzogZm4sDQogICAgICAgICdwcmVjaXNpb24nOiBwcmVjaXNpb24sICdyZWNhbGwnOiByZWNhbGwsICdmMSc6IGYxLA0KICAgICAgICAnaW1hZ2VzJzogbGVuKGNvbW1vbl9pbWdzKSArIGxlbihtaXNzaW5nX2ltZ3MpLA0KICAgICAgICAnbWlzc2luZ19pbWFnZXMnOiBtaXNzaW5nX2ltZ3MsDQogICAgICAgICdidWNrZXRzJzogYnVja2V0cywNCiAgICAgICAgJ2lvdV90aHJlc2gnOiBpb3VfdGhyZXNoLA0KICAgIH0NCg0KICAgIG91dF9kaXIgPSBvdXRfZGlyIG9yIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoZ2xvYmluZm9fY3N2KSkNCiAgICBvcy5tYWtlZGlycyhvdXRfZGlyLCBleGlzdF9vaz1UcnVlKQ0KICAgIHJlcG9ydF9wYXRoID0gb3MucGF0aC5qb2luKG91dF9kaXIsICdldmFsdWF0aW9uX3JlcG9ydC50eHQnKQ0KDQogICAgbGluZXMgPSBbDQogICAgICAgICc9JyAqIDYyLA0KICAgICAgICAnIFBDTkNvdW50ZXIg6aqM6K+B6ZuG6K+E5Lyw5oql5ZGKJywNCiAgICAgICAgJz0nICogNjIsDQogICAgICAgIGYn55Sf5oiQ5pe26Ze0OiAgICAge2RhdGV0aW1lLm5vdygpLnN0cmZ0aW1lKCIlWS0lbS0lZCAlSDolTTolUyIpfScsDQogICAgICAgIGYn5qOA5rWL57uT5p6cOiAgICAge2dsb2JpbmZvX2Nzdn0nLA0KICAgICAgICBmJ+mqjOivgembhuecn+WAvDogICB7Z3RfY3N2fScsDQogICAgICAgIGYn5Yy56YWNIElvVSDpmIjlgLw6IHtpb3VfdGhyZXNofScsDQogICAgICAgIGYn5Y+C5LiO6K+E5Lyw5Zu+54mHOiB7bGVuKGNvbW1vbl9pbWdzKSArIGxlbihtaXNzaW5nX2ltZ3MpfSDlvKAnDQogICAgICAgIGYn77yI5YW25LitIHtsZW4obWlzc2luZ19pbWdzKX0g5byg5peg5Lu75L2V5qOA5rWL57uT5p6c77yJJywNCiAgICAgICAgJycsDQogICAgICAgICfjgJDmgLvkvZPmjIfmoIfjgJEnLA0KICAgICAgICBmJyAgVFAgPSB7dHB9ICAgRlAgPSB7ZnB9ICAgRk4gPSB7Zm59JywNCiAgICAgICAgZicgIFByZWNpc2lvbiA9IHtwcmVjaXNpb24gKiAxMDA6LjJmfSUnLA0KICAgICAgICBmJyAgUmVjYWxsICAgID0ge3JlY2FsbCAqIDEwMDouMmZ9JSAgIDwtIOa8j+ajgOS4u+imgeeci+i/meS4gOmhuScsDQogICAgICAgIGYnICBGMSAgICAgICAgPSB7ZjEgKiAxMDA6LjJmfSUnLA0KICAgICAgICAnJywNCiAgICAgICAgJ+OAkOaMieWMheWbiuWwuuWvuOWIhuahtueahCBSZWNhbGzjgJEnLA0KICAgIF0NCiAgICBmb3IgYiwgdiBpbiBidWNrZXRzLml0ZW1zKCk6DQogICAgICAgIGxpbmVzLmFwcGVuZChmJyAge2I6PDI0fSB7dlsidHAiXX0ve3ZbImd0Il19ID0ge3ZbInJlY2FsbCJdICogMTAwOi4yZn0lJykNCiAgICBsaW5lcyArPSBbJycsICfjgJDpgJDlvKDlm77niYcgKFRQIC8gRlAgLyBGTinjgJEnXQ0KICAgIGZvciBpbWcsIGl0cCwgaWZwLCBpZm4gaW4gcGVyX2ltYWdlOg0KICAgICAgICBsaW5lcy5hcHBlbmQoZicgIHtpbWd9OiB7aXRwfSAvIHtpZnB9IC8ge2lmbn0nKQ0KICAgIGxpbmVzICs9IFsnJywgJz0nICogNjIsICcnXQ0KDQogICAgd2l0aCBvcGVuKHJlcG9ydF9wYXRoLCAndycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6DQogICAgICAgIGYud3JpdGUoJ1xuJy5qb2luKGxpbmVzKSkNCg0KICAgIHJldHVybiBzdGF0cywgcmVwb3J0X3BhdGgNCg==
+"""
+检测结果评估模块
+
+用「修改再训练」人工校正导出的验证集真值（validation_gt.csv），
+对检测结果 *_globinfo.csv 计算 Precision / Recall / F1，
+并按包囊框面积分桶给出 Recall，便于定位「大包囊漏检」等问题。
+"""
+
+import os
+from datetime import datetime
+
+import pandas as pd
+
+REQUIRED = ['xmin', 'ymin', 'xmax', 'ymax']
+
+
+def _iou(a, b):
+    """两个框的 IoU（a/b 为带 xmin,ymin,xmax,ymax 的 Series 或 dict）"""
+    ix1 = max(a['xmin'], b['xmin'])
+    iy1 = max(a['ymin'], b['ymin'])
+    ix2 = min(a['xmax'], b['xmax'])
+    iy2 = min(a['ymax'], b['ymax'])
+    iw, ih = max(0.0, ix2 - ix1), max(0.0, iy2 - iy1)
+    inter = iw * ih
+    if inter <= 0:
+        return 0.0
+    area_a = max(0.0, a['xmax'] - a['xmin']) * max(0.0, a['ymax'] - a['ymin'])
+    area_b = max(0.0, b['xmax'] - b['xmin']) * max(0.0, b['ymax'] - b['ymin'])
+    union = area_a + area_b - inter
+    return inter / union if union > 0 else 0.0
+
+
+def _bucket(area):
+    if area < 32 * 32:
+        return 'small (<32x32)'
+    if area < 96 * 96:
+        return 'medium (32x32~96x96)'
+    return 'large (>96x96)'
+
+
+def _normalise(df, name_col):
+    df = df.copy()
+    for col in REQUIRED + ['confidence']:
+        if col in df.columns:
+            df[col] = pd.to_numeric(df[col], errors='coerce')
+    df = df.dropna(subset=REQUIRED)
+    # 检测结果里 img_id 常是绝对路径，真值里是文件名，统一按文件名匹配
+    df['_img'] = df[name_col].astype(str).map(lambda p: os.path.basename(p.replace('\\', '/')))
+    return df
+
+
+def write_validation_gt(rows, path):
+    """把验证集真值（绝对坐标）写成 CSV"""
+    cols = ['img_name', 'xmin', 'ymin', 'xmax', 'ymax', 'class']
+    pd.DataFrame(rows, columns=cols).to_csv(path, index=False)
+    return path
+
+
+def evaluate_globinfo(globinfo_csv, gt_csv, iou_thresh=0.5, out_dir=None):
+    """
+    评估检测结果，返回 (stats_dict, report_path)。
+
+    globinfo_csv: 检测结果 *_globinfo.csv
+    gt_csv:       人工校正真值 validation_gt.csv（列 img_name,xmin,ymin,xmax,ymax,class）
+    """
+    det = _normalise(pd.read_csv(globinfo_csv), 'img_id')
+    gt = _normalise(pd.read_csv(gt_csv), 'img_name')
+
+    det_g = dict(list(det.groupby('_img')))
+    gt_g = dict(list(gt.groupby('_img')))
+    common_imgs = sorted(set(gt_g) & set(det_g))
+    missing_imgs = sorted(set(gt_g) - set(det_g))
+
+    tp = fp = fn = 0
+    per_image = []
+    bucket_total = {}
+    bucket_hit = {}
+
+    def _count_gt(grow, hit=False):
+        area = (grow['xmax'] - grow['xmin']) * (grow['ymax'] - grow['ymin'])
+        b = _bucket(area)
+        bucket_total[b] = bucket_total.get(b, 0) + 1
+        if hit:
+            bucket_hit[b] = bucket_hit.get(b, 0) + 1
+
+    for img in common_imgs:
+        d = det_g[img]
+        if 'confidence' in d.columns:
+            d = d.sort_values('confidence', ascending=False)
+        g = gt_g[img]
+        used = set()
+        img_tp = 0
+        for _, row in d.iterrows():
+            best_i, best_iou = -1, 0.0
+            for gi, grow in g.iterrows():
+                if gi in used:
+                    continue
+                v = _iou(row, grow)
+                if v > best_iou:
+                    best_iou, best_i = v, gi
+            if best_iou >= iou_thresh:
+                tp += 1
+                img_tp += 1
+                used.add(best_i)
+                _count_gt(g.loc[best_i], hit=True)
+            else:
+                fp += 1
+        img_fn = len(g) - len(used)
+        fn += img_fn
+        for gi, grow in g.iterrows():
+            if gi not in used:
+                _count_gt(grow)
+        per_image.append((img, img_tp, len(d) - img_tp, img_fn))
+
+    # 完全没有检测结果的验证图片，其真值全部计为漏检
+    for img in missing_imgs:
+        g = gt_g[img]
+        fn += len(g)
+        for _, grow in g.iterrows():
+            _count_gt(grow)
+        per_image.append((img, 0, 0, len(g)))
+
+    precision = tp / (tp + fp) if (tp + fp) else 0.0
+    recall = tp / (tp + fn) if (tp + fn) else 0.0
+    f1 = 2 * precision * recall / (precision + recall) if (precision + recall) else 0.0
+
+    buckets = {}
+    for b, total in sorted(bucket_total.items()):
+        hit = bucket_hit.get(b, 0)
+        buckets[b] = {'gt': total, 'tp': hit, 'recall': hit / total if total else 0.0}
+
+    stats = {
+        'tp': tp, 'fp': fp, 'fn': fn,
+        'precision': precision, 'recall': recall, 'f1': f1,
+        'images': len(common_imgs) + len(missing_imgs),
+        'missing_images': missing_imgs,
+        'buckets': buckets,
+        'iou_thresh': iou_thresh,
+    }
+
+    out_dir = out_dir or os.path.dirname(os.path.abspath(globinfo_csv))
+    os.makedirs(out_dir, exist_ok=True)
+    report_path = os.path.join(out_dir, 'evaluation_report.txt')
+
+    lines = [
+        '=' * 62,
+        ' PCNCounter 验证集评估报告',
+        '=' * 62,
+        f'生成时间:     {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}',
+        f'检测结果:     {globinfo_csv}',
+        f'验证集真值:   {gt_csv}',
+        f'匹配 IoU 阈值: {iou_thresh}',
+        f'参与评估图片: {len(common_imgs) + len(missing_imgs)} 张'
+        f'（其中 {len(missing_imgs)} 张无任何检测结果）',
+        '',
+        '【总体指标】',
+        f'  TP = {tp}   FP = {fp}   FN = {fn}',
+        f'  Precision = {precision * 100:.2f}%',
+        f'  Recall    = {recall * 100:.2f}%   <- 漏检主要看这一项',
+        f'  F1        = {f1 * 100:.2f}%',
+        '',
+        '【按包囊尺寸分桶的 Recall】',
+    ]
+    for b, v in buckets.items():
+        lines.append(f'  {b:<24} {v["tp"]}/{v["gt"]} = {v["recall"] * 100:.2f}%')
+    lines += ['', '【逐张图片 (TP / FP / FN)】']
+    for img, itp, ifp, ifn in per_image:
+        lines.append(f'  {img}: {itp} / {ifp} / {ifn}')
+    lines += ['', '=' * 62, '']
+
+    with open(report_path, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines))
+
+    return stats, report_path

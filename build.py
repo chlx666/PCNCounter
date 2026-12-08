@@ -1,1 +1,105 @@
-ciIiIg0KUENOQ291bnRlciDmiZPljIXohJrmnKwNCuS9v+eUqOaWueazle+8mnB5dGhvbiBidWlsZC5weQ0KIiIiDQoNCmltcG9ydCBvcw0KaW1wb3J0IHN5cw0KaW1wb3J0IHNodXRpbA0KaW1wb3J0IHN1YnByb2Nlc3MNCg0KIyDoh6rliqjkvb/nlKjlvZPliY3ov5DooYwgYnVpbGQucHkg55qEIFB5dGhvbiDop6Pph4rlmagNClBZVEhPTl9FWEUgPSBzeXMuZXhlY3V0YWJsZQ0KDQoNCmRlZiBlbnN1cmVfYXBwX2ljb24oKToNCiAgICAiIiLmioogY29uZiDkuIvnmoTlm77niYfop4TojIPmiJDnnJ/mraPnmoQgaWNvbi5pY2/vvIzkvpsgZXhlIOWSjOeql+WPo+WkjeeUqCIiIg0KICAgIHRhcmdldCA9IG9zLnBhdGguam9pbignY29uZicsICdpY29uLmljbycpDQogICAgc291cmNlcyA9ICgNCiAgICAgICAgb3MucGF0aC5qb2luKCdjb25mJywgJ2ljb25uZW1hY291bnRlciAuaWNvJyksDQogICAgICAgIG9zLnBhdGguam9pbignY29uZicsICdTbmlwYXN0ZV8yMDI2LTA1LTE5XzExLTA4LTIwLmpwZycpLA0KICAgICAgICB0YXJnZXQsDQogICAgKQ0KDQogICAgZGVmIHZhbGlkX2ljbyhwYXRoKToNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgZnJvbSBQSUwgaW1wb3J0IEltYWdlDQogICAgICAgICAgICB3aXRoIEltYWdlLm9wZW4ocGF0aCkgYXMgaW06DQogICAgICAgICAgICAgICAgcmV0dXJuIGltLmZvcm1hdCA9PSAnSUNPJw0KICAgICAgICBleGNlcHQgRXhjZXB0aW9uOg0KICAgICAgICAgICAgcmV0dXJuIEZhbHNlDQoNCiAgICBpZiB2YWxpZF9pY28odGFyZ2V0KToNCiAgICAgICAgcmV0dXJuIHRhcmdldA0KDQogICAgZm9yIHNyYyBpbiBzb3VyY2VzOg0KICAgICAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoc3JjKToNCiAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgIHRyeToNCiAgICAgICAgICAgIGZyb20gUElMIGltcG9ydCBJbWFnZQ0KICAgICAgICAgICAgd2l0aCBJbWFnZS5vcGVuKHNyYykgYXMgaW06DQogICAgICAgICAgICAgICAgaW1nID0gaW0uY29udmVydCgnUkdCQScpDQogICAgICAgICAgICBzaWRlID0gbWF4KGltZy5zaXplKQ0KICAgICAgICAgICAgY2FudmFzID0gSW1hZ2UubmV3KCdSR0JBJywgKHNpZGUsIHNpZGUpLCAoMCwgMCwgMCwgMCkpDQogICAgICAgICAgICBjYW52YXMucGFzdGUoaW1nLCAoKHNpZGUgLSBpbWcud2lkdGgpIC8vIDIsIChzaWRlIC0gaW1nLmhlaWdodCkgLy8gMikpDQogICAgICAgICAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmRpcm5hbWUodGFyZ2V0KSwgZXhpc3Rfb2s9VHJ1ZSkNCiAgICAgICAgICAgIGNhbnZhcy5zYXZlKHRhcmdldCwgZm9ybWF0PSdJQ08nLA0KICAgICAgICAgICAgICAgICAgICAgICAgc2l6ZXM9WygyNTYsIDI1NiksICgxMjgsIDEyOCksICg2NCwgNjQpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICg0OCwgNDgpLCAoMzIsIDMyKSwgKDE2LCAxNildKQ0KICAgICAgICAgICAgcmV0dXJuIHRhcmdldA0KICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6DQogICAgICAgICAgICBwcmludChmIui9rOaNouWbvuagh+Wksei0pSB7c3JjfToge2V9IikNCiAgICByZXR1cm4gTm9uZQ0KDQoNCmRlZiBjbGVhbl9idWlsZF9kaXJzKCk6DQogICAgIiIi5riF55CG5LmL5YmN55qE5p6E5bu655uu5b2VIiIiDQogICAgZGlyc190b19jbGVhbiA9IFsnYnVpbGQnLCAnZGlzdCddDQogICAgZm9yIGRpcl9uYW1lIGluIGRpcnNfdG9fY2xlYW46DQogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKGRpcl9uYW1lKToNCiAgICAgICAgICAgIHByaW50KGYi5q2j5Zyo5riF55CGIHtkaXJfbmFtZX0g55uu5b2VLi4uIikNCiAgICAgICAgICAgIHNodXRpbC5ybXRyZWUoZGlyX25hbWUpDQoNCmRlZiBidWlsZF9leGUoKToNCiAgICAiIiLkvb/nlKggUHlJbnN0YWxsZXIg5p6E5bu6IGV4ZSIiIg0KICAgIHByaW50KGYiUHl0aG9uIOino+mHiuWZqDoge1BZVEhPTl9FWEV9IikNCiAgICANCiAgICAjIOS9v+eUqCBjb25mIOS4i+eahOWbvueJh+eUn+aIkC/moKHpqowgZXhlIOWbvuaghw0KICAgIGljb25fcGF0aCA9IGVuc3VyZV9hcHBfaWNvbigpDQogICAgaWYgbm90IGljb25fcGF0aDoNCiAgICAgICAgcHJpbnQoIuitpuWRijogY29uZiDkuIvmnKrmib7liLDlj6/nlKjlm77moIfvvIzlsIbkvb/nlKjpu5jorqTlm77moIciKQ0KICAgIGVsc2U6DQogICAgICAgIHByaW50KGYi5L2/55So5Zu+5qCHOiB7aWNvbl9wYXRofSIpDQogICAgDQogICAgIyDmo4Dmn6UgUHlJbnN0YWxsZXIg5piv5ZCm5a6J6KOFDQogICAgdHJ5Og0KICAgICAgICBzdWJwcm9jZXNzLmNoZWNrX2NhbGwoW1BZVEhPTl9FWEUsICItbSIsICJQeUluc3RhbGxlciIsICItLXZlcnNpb24iXSwgDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGRvdXQ9c3VicHJvY2Vzcy5ERVZOVUxMLCBzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMKQ0KICAgIGV4Y2VwdCAoc3VicHJvY2Vzcy5DYWxsZWRQcm9jZXNzRXJyb3IsIEZpbGVOb3RGb3VuZEVycm9yKToNCiAgICAgICAgcHJpbnQoIuato+WcqOWuieijhSBQeUluc3RhbGxlci4uLiIpDQogICAgICAgIHN1YnByb2Nlc3MuY2hlY2tfY2FsbChbUFlUSE9OX0VYRSwgIi1tIiwgInBpcCIsICJpbnN0YWxsIiwgInB5aW5zdGFsbGVyIl0pDQogICAgDQogICAgIyDmiafooYzmiZPljIUgLSDkvb/nlKggTmVtYWNvdW50ZXIg546v5aKD55qEIFB5dGhvbg0KICAgIGNtZCA9IFtQWVRIT05fRVhFLCAiLW0iLCAiUHlJbnN0YWxsZXIiLCAiTmVtYWNvdW50ZXJfZ3VpLnNwZWMiLCAiLS1jbGVhbiJdDQogICAgcHJpbnQoZiLmiafooYzlkb3ku6Q6IHsnICcuam9pbihjbWQpfSIpDQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oY21kLCBjYXB0dXJlX291dHB1dD1GYWxzZSkNCiAgICANCiAgICBpZiByZXN1bHQucmV0dXJuY29kZSA9PSAwOg0KICAgICAgICBwcmludCgiXG7mnoTlu7rmiJDlip/vvIEiKQ0KICAgICAgICBwcmludCgiZXhlIOaWh+S7tuS9jee9rjogZGlzdC9QQ05Db3VudGVyL1BDTkNvdW50ZXIuZXhlIikNCiAgICBlbHNlOg0KICAgICAgICBwcmludCgiXG7mnoTlu7rlpLHotKXvvIzor7fmo4Dmn6XplJnor6/kv6Hmga8iKQ0KICAgICAgICBzeXMuZXhpdCgxKQ0KDQppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOg0KICAgIHByaW50KCI9IiAqIDUwKQ0KICAgIHByaW50KCJQQ05Db3VudGVyIOaJk+WMheW3peWFtyIpDQogICAgcHJpbnQoIj0iICogNTApDQogICAgDQogICAgIyDmuIXnkIbml6fmnoTlu7oNCiAgICBjbGVhbl9idWlsZF9kaXJzKCkNCiAgICANCiAgICAjIOaehOW7uiBleGUNCiAgICBidWlsZF9leGUoKQ0KICAgIA0KICAgIHByaW50KCJcbuaJk+WMheWujOaIkO+8gSIpDQo=
+r"""
+PCNCounter 打包脚本
+使用方法：python build.py
+"""
+
+import os
+import sys
+import shutil
+import subprocess
+
+# 自动使用当前运行 build.py 的 Python 解释器
+PYTHON_EXE = sys.executable
+
+
+def ensure_app_icon():
+    """把 conf 下的图片规范成真正的 icon.ico，供 exe 和窗口复用"""
+    target = os.path.join('conf', 'icon.ico')
+    sources = (
+        os.path.join('conf', 'iconnemacounter .ico'),
+        os.path.join('conf', 'Snipaste_2026-05-19_11-08-20.jpg'),
+        target,
+    )
+
+    def valid_ico(path):
+        try:
+            from PIL import Image
+            with Image.open(path) as im:
+                return im.format == 'ICO'
+        except Exception:
+            return False
+
+    if valid_ico(target):
+        return target
+
+    for src in sources:
+        if not os.path.exists(src):
+            continue
+        try:
+            from PIL import Image
+            with Image.open(src) as im:
+                img = im.convert('RGBA')
+            side = max(img.size)
+            canvas = Image.new('RGBA', (side, side), (0, 0, 0, 0))
+            canvas.paste(img, ((side - img.width) // 2, (side - img.height) // 2))
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            canvas.save(target, format='ICO',
+                        sizes=[(256, 256), (128, 128), (64, 64),
+                               (48, 48), (32, 32), (16, 16)])
+            return target
+        except Exception as e:
+            print(f"转换图标失败 {src}: {e}")
+    return None
+
+
+def clean_build_dirs():
+    """清理之前的构建目录"""
+    dirs_to_clean = ['build', 'dist']
+    for dir_name in dirs_to_clean:
+        if os.path.exists(dir_name):
+            print(f"正在清理 {dir_name} 目录...")
+            shutil.rmtree(dir_name)
+
+def build_exe():
+    """使用 PyInstaller 构建 exe"""
+    print(f"Python 解释器: {PYTHON_EXE}")
+    
+    # 使用 conf 下的图片生成/校验 exe 图标
+    icon_path = ensure_app_icon()
+    if not icon_path:
+        print("警告: conf 下未找到可用图标，将使用默认图标")
+    else:
+        print(f"使用图标: {icon_path}")
+    
+    # 检查 PyInstaller 是否安装
+    try:
+        subprocess.check_call([PYTHON_EXE, "-m", "PyInstaller", "--version"], 
+                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        print("正在安装 PyInstaller...")
+        subprocess.check_call([PYTHON_EXE, "-m", "pip", "install", "pyinstaller"])
+    
+    # 执行打包 - 使用 Nemacounter 环境的 Python
+    cmd = [PYTHON_EXE, "-m", "PyInstaller", "Nemacounter_gui.spec", "--clean"]
+    print(f"执行命令: {' '.join(cmd)}")
+    result = subprocess.run(cmd, capture_output=False)
+    
+    if result.returncode == 0:
+        print("\n构建成功！")
+        print("exe 文件位置: dist/PCNCounter/PCNCounter.exe")
+    else:
+        print("\n构建失败，请检查错误信息")
+        sys.exit(1)
+
+if __name__ == '__main__':
+    print("=" * 50)
+    print("PCNCounter 打包工具")
+    print("=" * 50)
+    
+    # 清理旧构建
+    clean_build_dirs()
+    
+    # 构建 exe
+    build_exe()
+    
+    print("\n打包完成！")

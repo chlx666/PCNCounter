@@ -1,1 +1,140 @@
-IyDlvIDlj5HkuI7otKHnjK7mjIfljZcKCuacrOaWh+aho+ivtOaYjuWmguS9leaQreW7uuW8gOWPkeeOr+Wig+OAgei/kOihjOa1i+ivleOAgeaJk+WMheWPkeW4g+S7peWPiuaPkOS6pOi0oeeMruOAguS9v+eUqOWJjeivt+WFiOmYheivuyBbUkVBRE1FXSguLi9SRUFETUUubWQpIOWSjCBb5p625p6E6K+05piOXShBUkNISVRFQ1RVUkUubWQp44CCCgotLS0KCiMjIDEuIOW8gOWPkeeOr+WigwoKIyMjIDEuMSDln7rnoYDnjq/looMKCmBgYGJhc2gKY29uZGEgY3JlYXRlIC1uIFBDTkNvdW50ZXIgcHl0aG9uPTMuMTAKY29uZGEgYWN0aXZhdGUgUENOQ291bnRlcgpwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHNfd2luZG93cy50eHQgICAjIFdpbmRvd3MKIyDmiJYgcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzX2xpbnV4LnR4dApgYGAKCuacrOmhueebruWunumZheS9v+eUqOeahCBDb25kYSDnjq/looPlkI3kuLogYE5lbWFjb3VudGVyYO+8jOS4juaWh+aho+S4reeahCBgUENOQ291bnRlcmAg5a6M5YWo562J5Lu377yM5LqM6ICF6YO95Y+q6KaB5rGCIFB5dGhvbiAzLjEw44CCCgojIyMgMS4yIOaooeWei+aWh+S7tgoK5byA5Y+R5ZKM6L+Q6KGM6YO96ZyA6KaB5qih5Z6L5p2D6YeN77yM5LiL6L295pa55byP6KeBIFJFQURNRSDnmoTigJzlh4blpIfmqKHlnovmnYPph43igJ3kuIDoioLjgILor7fli7/mioogYC5wdGAgLyBgLnB0aGAg5o+Q5Lqk5Yiw5LuT5bqT44CCCgojIyMgMS4zIOaOqOiNkOeahOe8lui+keWZqOiuvue9rgoKLSBVVEYtOCDnvJbnoIHvvIxMRiDmjaLooYzvvIjku5PlupPkuK3lt7LpgJrov4cgYC5naXRhdHRyaWJ1dGVzYCDnu5/kuIDvvIkKLSBQeXRob24gMy4xMCDop6Pph4rlmajmjIflkJHkuIrov7AgQ29uZGEg546v5aKDCi0g5LiN6KaB5Zyo5LuT5bqT5qC555uu5b2V6L+Q6KGMIEdVSSDmtYvor5Xml7bkv53lrZggYGNvbmYvZ3VpX3NldHRpbmdzLmluaWDvvIzor6Xmlofku7blt7Looqvlv73nlaUKCi0tLQoKIyMgMi4g5Luj56CB57uE57uH57qm5a6aCgotIOeul+azleS4juS4muWKoea1geeoi+aUvuWFpSBgbmVtYWNvdW50ZXIvYO+8jEdVSSDlhaXlj6Plj6rkv53nlZkgYE5lbWFjb3VudGVyX2d1aS5weWDjgIIKLSDogJfml7bmk43kvZzpgJrov4cgYHByb2dyZXNzX2NhbGxiYWNrYCAvIGBsb2dfY2FsbGJhY2tgIOWbnuS8oOi/m+W6pu+8jOmBv+WFjemYu+WhnueVjOmdouOAggotIOaWh+S7tui3r+W+hOe7n+S4gOi1sCBgY29tbW9uLmltcmVhZF91bmljb2RlKClgIC8gYGltd3JpdGVfdW5pY29kZSgpYCDku6XmlK/mjIHkuK3mlofot6/lvoTjgIIKLSDotYTmupDot6/lvoTnu5/kuIDotbAgYHJlc291cmNlX3BhdGgoKWDvvIzlhbzlrrnlvIDlj5Hnm67lvZXkuI7miZPljIXlkI7nmoQgYF9pbnRlcm5hbC9g44CCCi0g5paw5aKe57uT5p6c57G75Z6L5pe277yM5ZCM5q2l5ZyoIGBwcm9qZWN0X3dlYi5weWAg5rOo5YaM5Yiw5rGH5oC7572R6aG144CCCgotLS0KCiMjIDMuIOa1i+ivlQoKIyMjIDMuMSDor63ms5Xmo4Dmn6UKCmBgYGJhc2gKcHl0aG9uIC1tIHB5X2NvbXBpbGUgTmVtYWNvdW50ZXJfZ3VpLnB5IG5lbWFjb3VudGVyLyoucHkgYnVpbGQucHkKYGBgCgojIyMgMy4yIOaguOW/g+mAu+i+keWbnuW9kgoK5LuT5bqT5Lit55qE5rGH5oC7572R6aG16YC76L6R5Y+v55So5ZCI5oiQ5pWw5o2u6aqM6K+B77yM5LiN5L6d6LWW5qih5Z6L5p2D6YeN77yaCgpgYGBweXRob24KaW1wb3J0IG9zLCBzeXMsIHRlbXBmaWxlCmltcG9ydCBwYW5kYXMgYXMgcGQKc3lzLnBhdGguaW5zZXJ0KDAsIG9zLmdldGN3ZCgpKQppbXBvcnQgbmVtYWNvdW50ZXIucHJvamVjdF93ZWIgYXMgcHcKCmJhc2UgPSB0ZW1wZmlsZS5ta2R0ZW1wKHByZWZpeD0ncGNuX3Rlc3RfJykKZ2luZm8gPSBvcy5wYXRoLmpvaW4oYmFzZSwgJ2FfZ2xvYmluZm8uY3N2JykKcGQuRGF0YUZyYW1lKHsKICAgICdpbWdfaWQnOiBbb3MucGF0aC5qb2luKGJhc2UsICdhLmpwZycpXSwKICAgICd4bWluJzogWzEwXSwgJ3ltaW4nOiBbMTBdLCAneG1heCc6IFs1MF0sICd5bWF4JzogWzUwXSwKICAgICdjbGFzcyc6IFswXSwgJ2NvbmZpZGVuY2UnOiBbMC45XSwKfSkudG9fY3N2KGdpbmZvLCBpbmRleD1GYWxzZSwgZW5jb2Rpbmc9J3V0Zi04LXNpZycpCgpfLCBuYW1lLCBwcm9qZWN0X2RpciA9IHB3LnVuaXF1ZV9wcm9qZWN0X2RpcihiYXNlLCAn5rWL6K+V6aG555uuJykKaW5kZXggPSBwdy5yZWdpc3Rlcl9kZXRlY3Rpb25fdGFzayhiYXNlLCBuYW1lLCBbZ2luZm9dLCBwcm9qZWN0X2RpcikKYXNzZXJ0IG9zLnBhdGguZXhpc3RzKGluZGV4KQpgYGAKCiMjIyAzLjMgR1VJIOaJi+WKqOmqjOivgea4heWNlQoKLSDmo4DmtYvlj4LmlbDjgIHlt6XkvZzmqKHlvI/ljaHniYfpu5jorqTmipjlj6DvvIzngrnlh7vmoIfpopjlj6/lsZXlvIAv5pS26LW3Ci0g5L+u5pS55qOA5rWL5Y+C5pWw5ZCO4oCc5L+d5a2Y6K6+572u4oCd5oyJ6ZKu54K55Lqu77yM54K55Ye75ZCO5omN5YaZ5YWlIGBjb25mL2d1aV9zZXR0aW5ncy5pbmlgCi0g4oCc5p+l55yL6aG555uu5rGH5oC74oCd5Y+v55So6buY6K6k5rWP6KeI5Zmo5omT5byAIGBwcm9qZWN0L2luZGV4Lmh0bWxgCi0g6K+m5oOF6aG14oCc5omT5byA5qCH5rOo5Zu+4oCd6ZO+5o6l5Y+v5q2j5bi45omT5byA5Zu+54mHCi0g5ZCM5ZCN6aG555uu5LiN5Lya6KaG55uW5Y6G5Y+y5Lu75YqhCgotLS0KCiMjIDQuIOaJk+WMhQoKYGBgYmFzaApweXRob24gYnVpbGQucHkKYGBgCgotIGBidWlsZC5weWAg5Lya5YWI6LCD55SoIGBlbnN1cmVfYXBwX2ljb24oKWDvvIzku44gYGNvbmYvYCDkuIvnmoTlm77niYfph43lu7ogYGNvbmYvaWNvbi5pY29g44CCCi0gUHlJbnN0YWxsZXIg6YWN572u5ZyoIGBOZW1hY291bnRlcl9ndWkuc3BlY2DvvIzpgJrov4cgYGNvbGxlY3RfYWxsKCduZW1hY291bnRlcicpYCDoh6rliqjljIXlkKvmlrDmqKHlnZfjgIIKLSDkuqfnianlnKggYGRpc3QvUENOQ291bnRlci9g77yM6YOo572y5pe25b+F6aG75pW055uu5b2V5pu/5o2i44CCCgoqKuW4uOingemXrumimCoq77ya5aaC5p6cIFB5SW5zdGFsbGVyIOWcqCBgQ09MTEVDVGAg6Zi25q615Yig6Zmk5penIGBkaXN0L1BDTkNvdW50ZXJgIOWksei0pe+8iOS+i+WmgiBleGUg5LuN5Zyo6L+Q6KGM5oiW55uu5b2V6KKr5Y2g55So77yJ77yM5YWI5YWz6Zet56iL5bqP77yM5YaN5bCG5pen55uu5b2V5pS55ZCN5ZCO6YeN5paw5p6E5bu644CCCgotLS0KCiMjIDUuIOaVhemanOaOkuafpQoKfCDnjrDosaEgfCDmjpLmn6XmlrnlkJEgfAp8LS0tLS0tfC0tLS0tLS0tLS18Cnwg5rGH5oC76aG15Zu+54mH5pWwL+iuoeaVsOS4uiAwIHwg5p+l55yL5qOA5rWL5pel5b+X5Lit55qE4oCc572R6aG155m76K6w5p2l5rqQOiDigKYgTiDooYwgLyBNIOW8oOWbvueJh+KAne+8m+ehruiupCBgcHJvamVjdGAg6Lev5b6E5pyq6YeN5aSN5Li6IGBwcm9qZWN0L3Byb2plY3Rg77yb5omT5byA5rGH5oC76aG15Lya6Kem5Y+RIGBfcmVwYWlyX2VtcHR5X3Rhc2tzKClgIOiHquWKqOS/ruWkjSB8Cnwg6K+m5oOF6aG15Zu+54mH5omT5LiN5byAIHwg56Gu6K6k6ZO+5o6l5piv55u45a+56K+m5oOF6aG155uu5b2V6K6h566X55qEIGBhbm5vdGF0aW9ucy8uLi5g77yM5LiN5pivIGB3ZWIvYW5ub3RhdGlvbnMvLi4uYCB8Cnwg6buY6K6k5rWP6KeI5Zmo5Li6IEVkZ2Ug5pe26aG16Z2i5omT5LiN5byAIHwgYG9wZW5faW5kZXgoKWAg5L2/55SoIGBvcy5zdGFydGZpbGUoKWAg5oyJ57O757uf5YWz6IGU5omT5byA77yb6Z2eIFdpbmRvd3Mg5Zue6YCA5YiwIGB3ZWJicm93c2VyYCB8Cnwg5Lit5paH6Lev5b6E5Zu+54mH6K+75Y+W5aSx6LSlIHwg57uf5LiA5L2/55SoIGBjb21tb24uaW1yZWFkX3VuaWNvZGUoKWAgLyBgaW13cml0ZV91bmljb2RlKClgIHwKfCDmqKHlnovliqDovb3lpLHotKUgfCDmo4Dmn6UgYGNvbmYvY29uZmlnLmluaWAg6Lev5b6E77yM56Gu6K6k5p2D6YeN5bey5LiL6L295YiwIGBtb2RlbHMvYCB8CgotLS0KCiMjIDYuIOaPkOS6pOi0oeeMrgoKYGBgYmFzaApnaXQgY2xvbmUgPOS7k+W6k+WcsOWdgD4KY2QgTmVtYUNvdW50ZXItbWFzdGVyCmNvbmRhIGFjdGl2YXRlIFBDTkNvdW50ZXIKZ2l0IGNoZWNrb3V0IC1iIGZlYXR1cmUveW91ci1jaGFuZ2UKCiMg5L+u5pS55Luj56CB5LiO5paH5qGj5ZCOCnB5dGhvbiAtbSBweV9jb21waWxlIE5lbWFjb3VudGVyX2d1aS5weSBuZW1hY291bnRlci8qLnB5CmdpdCBhZGQgLgpnaXQgY29tbWl0IC1tICJmZWF0OiDnroDnn63mj4/ov7AiCmdpdCBwdXNoIG9yaWdpbiBmZWF0dXJlL3lvdXItY2hhbmdlCmBgYAoK54S25ZCO5ZyoIEdpdEh1YiDkuIrliJvlu7ogUHVsbCBSZXF1ZXN044CC5o+Q5Lqk5YmN6K+356Gu6K6k77yaCgoxLiDmsqHmnInmiormqKHlnovmnYPph43jgIFgZGlzdC9g44CBYGJ1aWxkL2DjgIHmnKzlnLDorr7nva7mlofku7bmj5DkuqTov5vmnaXjgIIKMi4g5pu05paw5LqG5Y+X5b2x5ZON55qE5paH5qGj77yIUkVBRE1FIC8g5p625p6E6K+05piOIC8g55So5oi35oyH5Y2X77yJ44CCCjMuIOaWsOWinuWKn+iDveacieWvueW6lOeahOa1i+ivleaIluaJi+WKqOmqjOivgeiusOW9leOAggoKLS0tCgojIyA3LiDmlofmoaPnu7TmiqQKCnwg5paH5qGjIHwg5L2V5pe25pu05pawIHwKfC0tLS0tLXwtLS0tLS0tLS0tfAp8IGBSRUFETUUubWRgIHwg5Yqf6IO944CB5a6J6KOF44CB55uu5b2V57uT5p6E5Y+Y5YyW5pe2IHwKfCBgZG9jL1VzZXJfR3VpZGVfQ04ubWRgIC8gYFVzZXJfR3VpZGVfRU4ubWRgIHwg5pON5L2c5rWB56iL5oiW55WM6Z2i5Y+Y5YyW5pe2IHwKfCBgZG9jL0FSQ0hJVEVDVFVSRS5tZGAgfCDmqKHlnZfogYzotKPjgIHmlbDmja7mtYHjgIHmlofku7bot6/lvoTlj5jljJbml7YgfAp8IGBkb2MvREVWRUxPUE1FTlQubWRgIHwg5byA5Y+R546v5aKD44CB5rWL6K+V44CB5omT5YyF5pa55byP5Y+Y5YyW5pe2IHwKfCBgZG9jL1BDTkNvdW50ZXJf6K6+6K6h6K+05piO5LmmLm1kYCB8IOmcgOaxguaIluaVtOS9k+iuvuiuoeWPmOabtOaXtiB8Cg==
+# 开发与贡献指南
+
+本文档说明如何搭建开发环境、运行测试、打包发布以及提交贡献。使用前请先阅读 [README](../README.md) 和 [架构说明](ARCHITECTURE.md)。
+
+---
+
+## 1. 开发环境
+
+### 1.1 基础环境
+
+```bash
+conda create -n PCNCounter python=3.10
+conda activate PCNCounter
+pip install -r requirements_windows.txt   # Windows
+# 或 pip install -r requirements_linux.txt
+```
+
+本项目实际使用的 Conda 环境名为 `Nemacounter`，与文档中的 `PCNCounter` 完全等价，二者都只要求 Python 3.10。
+
+### 1.2 模型文件
+
+开发和运行都需要模型权重，下载方式见 README 的“准备模型权重”一节。请勿把 `.pt` / `.pth` 提交到仓库。
+
+### 1.3 推荐的编辑器设置
+
+- UTF-8 编码，LF 换行（仓库中已通过 `.gitattributes` 统一）
+- Python 3.10 解释器指向上述 Conda 环境
+- 不要在仓库根目录运行 GUI 测试时保存 `conf/gui_settings.ini`，该文件已被忽略
+
+---
+
+## 2. 代码组织约定
+
+- 算法与业务流程放入 `nemacounter/`，GUI 入口只保留 `Nemacounter_gui.py`。
+- 耗时操作通过 `progress_callback` / `log_callback` 回传进度，避免阻塞界面。
+- 文件路径统一走 `common.imread_unicode()` / `imwrite_unicode()` 以支持中文路径。
+- 资源路径统一走 `resource_path()`，兼容开发目录与打包后的 `_internal/`。
+- 新增结果类型时，同步在 `project_web.py` 注册到汇总网页。
+
+---
+
+## 3. 测试
+
+### 3.1 语法检查
+
+```bash
+python -m py_compile Nemacounter_gui.py nemacounter/*.py build.py
+```
+
+### 3.2 核心逻辑回归
+
+仓库中的汇总网页逻辑可用合成数据验证，不依赖模型权重：
+
+```python
+import os, sys, tempfile
+import pandas as pd
+sys.path.insert(0, os.getcwd())
+import nemacounter.project_web as pw
+
+base = tempfile.mkdtemp(prefix='pcn_test_')
+ginfo = os.path.join(base, 'a_globinfo.csv')
+pd.DataFrame({
+    'img_id': [os.path.join(base, 'a.jpg')],
+    'xmin': [10], 'ymin': [10], 'xmax': [50], 'ymax': [50],
+    'class': [0], 'confidence': [0.9],
+}).to_csv(ginfo, index=False, encoding='utf-8-sig')
+
+_, name, project_dir = pw.unique_project_dir(base, '测试项目')
+index = pw.register_detection_task(base, name, [ginfo], project_dir)
+assert os.path.exists(index)
+```
+
+### 3.3 GUI 手动验证清单
+
+- 检测参数、工作模式卡片默认折叠，点击标题可展开/收起
+- 修改检测参数后“保存设置”按钮点亮，点击后才写入 `conf/gui_settings.ini`
+- “查看项目汇总”可用默认浏览器打开 `project/index.html`
+- 详情页“打开标注图”链接可正常打开图片
+- 同名项目不会覆盖历史任务
+
+---
+
+## 4. 打包
+
+```bash
+python build.py
+```
+
+- `build.py` 会先调用 `ensure_app_icon()`，从 `conf/` 下的图片重建 `conf/icon.ico`。
+- PyInstaller 配置在 `Nemacounter_gui.spec`，通过 `collect_all('nemacounter')` 自动包含新模块。
+- 产物在 `dist/PCNCounter/`，部署时必须整目录替换。
+
+**常见问题**：如果 PyInstaller 在 `COLLECT` 阶段删除旧 `dist/PCNCounter` 失败（例如 exe 仍在运行或目录被占用），先关闭程序，再将旧目录改名后重新构建。
+
+---
+
+## 5. 故障排查
+
+| 现象 | 排查方向 |
+|------|----------|
+| 汇总页图片数/计数为 0 | 查看检测日志中的“网页登记来源: … N 行 / M 张图片”；确认 `project` 路径未重复为 `project/project`；打开汇总页会触发 `_repair_empty_tasks()` 自动修复 |
+| 详情页图片打不开 | 确认链接是相对详情页目录计算的 `annotations/...`，不是 `web/annotations/...` |
+| 默认浏览器为 Edge 时页面打不开 | `open_index()` 使用 `os.startfile()` 按系统关联打开；非 Windows 回退到 `webbrowser` |
+| 中文路径图片读取失败 | 统一使用 `common.imread_unicode()` / `imwrite_unicode()` |
+| 模型加载失败 | 检查 `conf/config.ini` 路径，确认权重已下载到 `models/` |
+
+---
+
+## 6. 提交贡献
+
+```bash
+git clone <仓库地址>
+cd NemaCounter-master
+conda activate PCNCounter
+git checkout -b feature/your-change
+
+# 修改代码与文档后
+python -m py_compile Nemacounter_gui.py nemacounter/*.py
+git add .
+git commit -m "feat: 简短描述"
+git push origin feature/your-change
+```
+
+然后在 GitHub 上创建 Pull Request。提交前请确认：
+
+1. 没有把模型权重、`dist/`、`build/`、本地设置文件提交进来。
+2. 更新了受影响的文档（README / 架构说明 / 用户指南）。
+3. 新增功能有对应的测试或手动验证记录。
+
+---
+
+## 7. 文档维护
+
+| 文档 | 何时更新 |
+|------|----------|
+| `README.md` | 功能、安装、目录结构变化时 |
+| `doc/User_Guide_CN.md` / `User_Guide_EN.md` | 操作流程或界面变化时 |
+| `doc/ARCHITECTURE.md` | 模块职责、数据流、文件路径变化时 |
+| `doc/DEVELOPMENT.md` | 开发环境、测试、打包方式变化时 |
+| `doc/PCNCounter_设计说明书.md` | 需求或整体设计变更时 |

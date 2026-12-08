@@ -1,1 +1,12 @@
-IyBQQ05Db3VudGVyIOaWh+ahowoK6aG555uu5Li76K+05piO6K+36KeB5LuT5bqT5qC555uu5b2VIFtSRUFETUUubWRdKC4uL1JFQURNRS5tZCnjgILmnKznm67lvZXmlLblvZXpnaLlkJHkuI3lkIzor7vogIXnmoTmlofmoaPvvJoKCnwg5paH5qGjIHwg6K+76ICFIHwg5YaF5a65IHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IFtVc2VyX0d1aWRlX0NOLm1kXShVc2VyX0d1aWRlX0NOLm1kKSB8IOWunumqjOWupOaTjeS9nOS6uuWRmCB8IOS4reaWh+WujOaVtOS9v+eUqOivtOaYjiB8CnwgW1VzZXJfR3VpZGVfRU4ubWRdKFVzZXJfR3VpZGVfRU4ubWQpIHwgRW5nbGlzaCB1c2VycyB8IEVuZ2xpc2ggdXNhZ2UgZ3VpZGUgfAp8IFtQQ05Db3VudGVyX+iuvuiuoeivtOaYjuS5pi5tZF0oUENOQ291bnRlcl/orr7orqHor7TmmI7kuaYubWQpIHwg6ZyA5rGCL+iuvuiuoeivhOWuoSB8IOmcgOaxguOAgeaooeWdl+iuvuiuoeOAgea1i+ivleeUqOS+i++8iOmDqOWIhueVjOmdouaPj+i/sOS4uuaUuemAoOWJjeeJiOacrO+8jOingeaWh+mmluabtOaWsOivtOaYju+8iSB8CnwgW0FSQ0hJVEVDVFVSRS5tZF0oQVJDSElURUNUVVJFLm1kKSB8IOW8gOWPkeiAhSB8IOS7o+eggeWIhuWxguOAgeaooeWdl+iBjOi0o+OAgeaVsOaNrua1geOAgeaJqeWxleeCuSB8CnwgW0RFVkVMT1BNRU5ULm1kXShERVZFTE9QTUVOVC5tZCkgfCDotKHnjK7ogIUgfCDnjq/looPmkK3lu7rjgIHmtYvor5XjgIHmiZPljIXjgIHmlYXpmpzmjpLmn6XjgIHmj5DkuqTop4TojIMgfAp8IFtwZGYvSG93X3RvX3VzZV9QQ05Db3VudGVyLnBkZl0ocGRmL0hvd190b191c2VfUENOQ291bnRlci5wZGYpIHwg6Iux5paH55So5oi3IHwgUERGIOeJiOeUqOaIt+aJi+WGjCB8Cg==
+# PCNCounter 文档
+
+项目主说明请见仓库根目录 [README.md](../README.md)。本目录收录面向不同读者的文档：
+
+| 文档 | 读者 | 内容 |
+|------|------|------|
+| [User_Guide_CN.md](User_Guide_CN.md) | 实验室操作人员 | 中文完整使用说明 |
+| [User_Guide_EN.md](User_Guide_EN.md) | English users | English usage guide |
+| [PCNCounter_设计说明书.md](PCNCounter_设计说明书.md) | 需求/设计评审 | 需求、模块设计、测试用例（部分界面描述为改造前版本，见文首更新说明） |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | 开发者 | 代码分层、模块职责、数据流、扩展点 |
+| [DEVELOPMENT.md](DEVELOPMENT.md) | 贡献者 | 环境搭建、测试、打包、故障排查、提交规范 |
+| [pdf/How_to_use_PCNCounter.pdf](pdf/How_to_use_PCNCounter.pdf) | 英文用户 | PDF 版用户手册 |

@@ -1,1 +1,218 @@
-aW1wb3J0IGN2Mg0KaW1wb3J0IHBhbmRhcyBhcyBwZA0KaW1wb3J0IG51bXB5IGFzIG5wDQppbXBvcnQgb3MNCg0KaW1wb3J0IG5lbWFjb3VudGVyLmNvbW1vbiBhcyBjb21tb24NCg0KIyBJbml0aWFsaXplIGdsb2JhbCB2YXJpYWJsZXMNCmRyYXdpbmcgPSBGYWxzZQ0Kc2VsZWN0ZWRfYm94ID0gLTENCm5ld19ib3hlcyA9IFtdDQpkZWxldGVkX2JveGVzID0gW10NCmltZyA9IE5vbmUNCmltZ19vcmlnaW5hbCA9IE5vbmUNCmJveGVzID0gW10NCmJveF9jbGFzc2VzID0gW10gICAjIOS4jiBib3hlcyDkuIDkuIDlr7nlupTnmoTnsbvliKvvvIgwPea0u+WtouWbiiwgMT3mrbvlraLlm4rvvIkNCg0KZGVmIGVkaXRfYm94KGV2ZW50LCB4LCB5LCBmbGFncywgcGFyYW0pOg0KICAgIGdsb2JhbCBkcmF3aW5nLCBuZXdfYm94ZXMsIGltZywgc2VsZWN0ZWRfYm94DQogICAgaWYgZXZlbnQgPT0gY3YyLkVWRU5UX0xCVVRUT05ET1dOOg0KICAgICAgICBkcmF3aW5nID0gVHJ1ZQ0KICAgICAgICBuZXdfYm94ZXMuYXBwZW5kKFt4LCB5LCB4LCB5XSkNCiAgICBlbGlmIGV2ZW50ID09IGN2Mi5FVkVOVF9NT1VTRU1PVkU6DQogICAgICAgIGlmIGRyYXdpbmc6DQogICAgICAgICAgICBuZXdfYm94ZXNbLTFdWzJdLCBuZXdfYm94ZXNbLTFdWzNdID0geCwgeQ0KICAgICAgICBlbHNlOg0KICAgICAgICAgICAgaGlnaGxpZ2h0X2JveCh4LCB5KQ0KICAgICAgICByZWRyYXdfaW1hZ2UoKQ0KICAgIGVsaWYgZXZlbnQgPT0gY3YyLkVWRU5UX0xCVVRUT05VUDoNCiAgICAgICAgaWYgZHJhd2luZzoNCiAgICAgICAgICAgIGRyYXdpbmcgPSBGYWxzZQ0KICAgICAgICAgICAgIyBOb3JtYWxpemUgdGhlIGJveCB0byBlbnN1cmUgeG1pbiA8IHhtYXggYW5kIHltaW4gPCB5bWF4DQogICAgICAgICAgICB4X21pbiwgeF9tYXggPSBzb3J0ZWQoW25ld19ib3hlc1stMV1bMF0sIHhdKQ0KICAgICAgICAgICAgeV9taW4sIHlfbWF4ID0gc29ydGVkKFtuZXdfYm94ZXNbLTFdWzFdLCB5XSkNCiAgICAgICAgICAgIG5ld19ib3hlc1stMV0gPSBbeF9taW4sIHlfbWluLCB4X21heCwgeV9tYXhdDQogICAgICAgICAgICByZWRyYXdfaW1hZ2UoKQ0KDQpkZWYgaGlnaGxpZ2h0X2JveCh4LCB5KToNCiAgICBnbG9iYWwgc2VsZWN0ZWRfYm94LCBib3hlcywgbmV3X2JveGVzDQogICAgc2VsZWN0ZWRfYm94ID0gLTENCiAgICBmb3IgaSwgYm94IGluIGVudW1lcmF0ZShib3hlcyArIG5ld19ib3hlcyk6DQogICAgICAgIHhfbWluID0gbWluKGJveFswXSwgYm94WzJdKQ0KICAgICAgICB4X21heCA9IG1heChib3hbMF0sIGJveFsyXSkNCiAgICAgICAgeV9taW4gPSBtaW4oYm94WzFdLCBib3hbM10pDQogICAgICAgIHlfbWF4ID0gbWF4KGJveFsxXSwgYm94WzNdKQ0KICAgICAgICBpZiB4X21pbiA8PSB4IDw9IHhfbWF4IGFuZCB5X21pbiA8PSB5IDw9IHlfbWF4Og0KICAgICAgICAgICAgc2VsZWN0ZWRfYm94ID0gaQ0KDQpkZWYgcmVkcmF3X2ltYWdlKCk6DQogICAgZ2xvYmFsIGltZywgaW1nX29yaWdpbmFsLCBib3hlcywgbmV3X2JveGVzLCBzZWxlY3RlZF9ib3gsIGJveF9jbGFzc2VzDQogICAgaWYgaW1nX29yaWdpbmFsIGlzIG5vdCBOb25lOg0KICAgICAgICBpbWcgPSBpbWdfb3JpZ2luYWwuY29weSgpICAgIyBjdjIuaW1yZWFkIOivu+WPlu+8jOS4uiBCR1Ig5qC85byPDQogICAgICAgIG5fb3JpZyA9IGxlbihib3hlcykNCiAgICAgICAgZm9yIGksIGJveCBpbiBlbnVtZXJhdGUoYm94ZXMgKyBuZXdfYm94ZXMpOg0KICAgICAgICAgICAgIyDnu5/kuIDphY3oibLvvJrnu7895rS75a2i5ZuKKGNsYXNzIDAp77yM57qiPeatu+WtouWbiihjbGFzcyAxKQ0KICAgICAgICAgICAgY2xzX2lkID0gYm94X2NsYXNzZXNbaV0gaWYgaSA8IG5fb3JpZyBhbmQgaSA8IGxlbihib3hfY2xhc3NlcykgZWxzZSAxDQogICAgICAgICAgICBjb2xvciA9ICgwLCAyNTUsIDApIGlmIGNsc19pZCA9PSAwIGVsc2UgKDAsIDAsIDI1NSkNCiAgICAgICAgICAgICMg6YCJ5Lit5qGG5LuF55So5Yqg57KX5Yy65YiG77yM5LiN5YaN5L2/55So56ys5LiJ56eN6aKc6ImyDQogICAgICAgICAgICB0aGlja25lc3MgPSAzIGlmIGkgPT0gc2VsZWN0ZWRfYm94IGVsc2UgMg0KICAgICAgICAgICAgY3YyLnJlY3RhbmdsZShpbWcsIChib3hbMF0sIGJveFsxXSksIChib3hbMl0sIGJveFszXSksIGNvbG9yLCB0aGlja25lc3MpDQogICAgICAgIGRyYXdfbGVnZW5kX29uX2ltYWdlKCkNCg0KZGVmIGRyYXdfbGVnZW5kX29uX2ltYWdlKCk6DQogICAgZ2xvYmFsIGltZw0KICAgIGluc3RydWN0aW9ucyA9IFsiU2VsZWN0ZWQ6IHRoaWNrZXIgYm94IiwNCiAgICAgICAgICAgICAgICAgICAgIkxlZnQgTW91c2UgQnV0dG9uOiBEcmF3IEJveCIsICJSIEtleTogUmVtb3ZlIEhvdmVyaW5nIEJveCIsICJTIEtleTogU2F2ZSAmIEV4aXQgQW5ub3RhdGlvbnMiLA0KICAgICAgICAgICAgICAgICAgICAiRVNDIEtleTogRXhpdCBXaXRob3V0IFNhdmluZyBBbm5vdGF0aW9uIl0NCiAgICBmb250ID0gY3YyLkZPTlRfSEVSU0hFWV9TSU1QTEVYDQogICAgIyBmb250X3NjYWxlID0gMC41DQogICAgZm9udF9zY2FsZSA9IDENCg0KICAgIGNvbG9yID0gKDI1NSwgMjU1LCAyNTUpDQogICAgcG9zaXRpb24gPSAoMTAsIDMwKQ0KICAgIGZvciBpLCBsaW5lIGluIGVudW1lcmF0ZShpbnN0cnVjdGlvbnMpOg0KICAgICAgICBjdjIucHV0VGV4dChpbWcsIGxpbmUsIChwb3NpdGlvblswXSwgcG9zaXRpb25bMV0gKyAxNSAqIGkpLCBmb250LCBmb250X3NjYWxlLCBjb2xvciwgMSwgY3YyLkxJTkVfQUEpDQoNCmRlZiByZW1vdmVfc2VsZWN0ZWRfYm94KCk6DQogICAgZ2xvYmFsIGJveGVzLCBuZXdfYm94ZXMsIHNlbGVjdGVkX2JveCwgZGVsZXRlZF9ib3hlcywgYm94X2NsYXNzZXMNCiAgICBpZiBzZWxlY3RlZF9ib3ggIT0gLTE6DQogICAgICAgIGlmIHNlbGVjdGVkX2JveCA8IGxlbihib3hlcyk6DQogICAgICAgICAgICBkZWxldGVkX2JveGVzLmFwcGVuZChib3hlcy5wb3Aoc2VsZWN0ZWRfYm94KSkNCiAgICAgICAgICAgIGlmIHNlbGVjdGVkX2JveCA8IGxlbihib3hfY2xhc3Nlcyk6DQogICAgICAgICAgICAgICAgYm94X2NsYXNzZXMucG9wKHNlbGVjdGVkX2JveCkNCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgIGRlbGV0ZWRfYm94ZXMuYXBwZW5kKG5ld19ib3hlcy5wb3Aoc2VsZWN0ZWRfYm94IC0gbGVuKGJveGVzKSkpDQogICAgICAgIHNlbGVjdGVkX2JveCA9IC0xDQogICAgICAgIHJlZHJhd19pbWFnZSgpDQoNCmRlZiBydW5fbWFudWFsX2Fubm90YXRpb24oaW1nX3BhdGgsIGJveF9kYXRhLCBjbGFzc2VzPU5vbmUpOg0KICAgIGdsb2JhbCBpbWcsIGltZ19vcmlnaW5hbCwgYm94ZXMsIG5ld19ib3hlcywgZGVsZXRlZF9ib3hlcywgYm94X2NsYXNzZXMsIHNlbGVjdGVkX2JveA0KICAgIGltZyA9IGNvbW1vbi5pbXJlYWRfdW5pY29kZShpbWdfcGF0aCkNCiAgICBjdjIubmFtZWRXaW5kb3coJ0Fubm90YXRpb24gVG9vbCcsIGN2Mi5XSU5ET1dfTk9STUFMKQ0KICAgIGltZ19vcmlnaW5hbCA9IGltZy5jb3B5KCkNCiAgICBib3hlcyA9IGJveF9kYXRhLmNvcHkoKQ0KICAgIGJveF9jbGFzc2VzID0gW2ludChjKSBpZiBzdHIoYykgaW4gKCcwJywgJzAuMCcsICcxJywgJzEuMCcpIGVsc2UgMQ0KICAgICAgICAgICAgICAgICAgIGZvciBjIGluIChjbGFzc2VzIGlmIGNsYXNzZXMgaXMgbm90IE5vbmUgZWxzZSBbMV0gKiBsZW4oYm94ZXMpKV0NCiAgICBzZWxlY3RlZF9ib3ggPSAtMQ0KICAgIHJlZHJhd19pbWFnZSgpDQogICAgY3YyLnNldE1vdXNlQ2FsbGJhY2soJ0Fubm90YXRpb24gVG9vbCcsIGVkaXRfYm94KQ0KICAgIGN2Mi5pbXNob3coJ0Fubm90YXRpb24gVG9vbCcsIGltZykNCg0KICAgIGRjdF9yZXMgPSB7fQ0KICAgIHdoaWxlIFRydWU6DQogICAgICAgIGN2Mi5pbXNob3coJ0Fubm90YXRpb24gVG9vbCcsIGltZykNCiAgICAgICAgayA9IGN2Mi53YWl0S2V5KDEpICYgMHhGRg0KICAgICAgICBpZiBrID09IDI3OiAgIyBFU0Mga2V5IHRvIGV4aXQNCiAgICAgICAgICAgIG5ld19ib3hlcyA9IFtdDQogICAgICAgICAgICBkZWxldGVkX2JveGVzID0gW10NCiAgICAgICAgICAgIGJyZWFrDQogICAgICAgIGVsaWYgayA9PSBvcmQoJ3MnKTogICMgU2F2ZSBvbiBwcmVzc2luZyAncycNCiAgICAgICAgICAgIGRjdF9yZXMgPSB7J2ltZ19pZCc6IGltZ19wYXRoLA0KICAgICAgICAgICAgICAgICAgICAgICAnbmV3X2JveGVzJzogbmV3X2JveGVzLmNvcHkoKSwNCiAgICAgICAgICAgICAgICAgICAgICAgJ2FjdHVhbF9ib3hlcyc6IGJveGVzLmNvcHkoKSwNCiAgICAgICAgICAgICAgICAgICAgICAgJ2RlbGV0ZWRfYm94ZXMnOiBkZWxldGVkX2JveGVzLmNvcHkoKX0NCiAgICAgICAgICAgIG5ld19ib3hlcyA9IFtdDQogICAgICAgICAgICBkZWxldGVkX2JveGVzID0gW10NCiAgICAgICAgICAgIGJyZWFrDQogICAgICAgIGVsaWYgayA9PSBvcmQoJ3InKTogICMgUmVtb3ZlIHNlbGVjdGVkIGJveCBvbiBwcmVzc2luZyAncicNCiAgICAgICAgICAgIHJlbW92ZV9zZWxlY3RlZF9ib3goKQ0KDQogICAgY3YyLmRlc3Ryb3lBbGxXaW5kb3dzKCkNCiAgICByZXR1cm4gZGN0X3Jlcw0KDQpkZWYgYnVpbGRfYm94ZXNfZGF0YWZyYW1lKGJveGVzLCBpbWdfcGF0aCk6DQogICAgZGYgPSBwZC5EYXRhRnJhbWUoYm94ZXMsIGNvbHVtbnM9Wyd4bWluJywgJ3ltaW4nLCAneG1heCcsICd5bWF4J10pDQogICAgZGZbJ2ltZ19pZCddID0gaW1nX3BhdGgNCiAgICByZXR1cm4gZGZbWydpbWdfaWQnLCAneG1pbicsICd5bWluJywgJ3htYXgnLCAneW1heCddXQ0KDQoNCmRlZiBlZGl0aW9uX3dvcmtmbG93KGlucHV0X2ZpbGUsIG91dHB1dF9kaXJlY3RvcnksIHByb2plY3RfaWQsIHByb2dyZXNzX2NhbGxiYWNrPU5vbmUpOg0KICAgICIiIg0KICAgIOaJi+WKqOe8lui+keW3peS9nOa1geeoiw0KICAgIHByb2dyZXNzX2NhbGxiYWNrOiDov5vluqblm57osIPlh73mlbDvvIzmjqXmlLYgKGN1cnJlbnQsIHRvdGFsKSDkuKTkuKrlj4LmlbANCiAgICAiIiINCiAgICBpZiBvcy5wYXRoLmV4aXN0cyhpbnB1dF9maWxlKToNCiAgICAgICAgZGZfaW5wdXQgPSBwZC5yZWFkX2NzdihpbnB1dF9maWxlKQ0KICAgICAgICBsc3RfaW1nX3BhdGhzID0gZGZfaW5wdXRbJ2ltZ19pZCddLnVuaXF1ZSgpDQogICAgICAgIHRvdGFsX2ltYWdlcyA9IGxlbihsc3RfaW1nX3BhdGhzKQ0KICAgICAgICBsc3RfZGZfYWN0dWFsID0gW10NCiAgICAgICAgbHN0X2RmX25ldyA9IFtdDQogICAgICAgIGxzdF9kZl9kZWxldGVkID0gW10NCiAgICAgICAgDQogICAgICAgIGZvciBpZHgsIGltZ19wYXRoIGluIGVudW1lcmF0ZShsc3RfaW1nX3BhdGhzKToNCiAgICAgICAgICAgIGZ1bGxfaW1nX3BhdGggPSBvcy5wYXRoLmpvaW4ob3MucGF0aC5kaXJuYW1lKGlucHV0X2ZpbGUpLCBpbWdfcGF0aCkNCiAgICAgICAgICAgIGRmX2ltZyA9IGRmX2lucHV0W2RmX2lucHV0WydpbWdfaWQnXSA9PSBpbWdfcGF0aF0NCiAgICAgICAgICAgIGJveF9kYXRhID0gY29tbW9uLmNyZWF0ZV9ib3hlcyhkZl9pbWcpDQogICAgICAgICAgICAjIOS7jiBnbG9iaW5mbyDor7vlj5bnsbvliKvvvIzkvb/miYvliqjnvJbovpHnqpflj6PlkIzmoLfmjInjgIznu7895rS7IC8g57qiPeatu+OAjeedgOiJsg0KICAgICAgICAgICAgYm94X2NsYXNzZXMgPSBkZl9pbWdbJ2NsYXNzJ10udG9saXN0KCkgaWYgJ2NsYXNzJyBpbiBkZl9pbWcuY29sdW1ucyBlbHNlIE5vbmUNCiAgICAgICAgICAgIGRjdF9yZXMgPSBydW5fbWFudWFsX2Fubm90YXRpb24oZnVsbF9pbWdfcGF0aCwgYm94X2RhdGEsIGJveF9jbGFzc2VzKQ0KICAgICAgICAgICAgIyBDYXNlIHdoZW4gYm94ZXMgYWRkZWQgYW5kIC8gb3IgcmVtb3ZlZA0KICAgICAgICAgICAgaWYgbGVuKGRjdF9yZXMpID4gMDoNCiAgICAgICAgICAgICAgICBpZiBsZW4oZGN0X3Jlc1snbmV3X2JveGVzJ10pID4gMDoNCiAgICAgICAgICAgICAgICAgICAgbHN0X2RmX25ldy5hcHBlbmQoYnVpbGRfYm94ZXNfZGF0YWZyYW1lKGRjdF9yZXNbJ25ld19ib3hlcyddLCBmdWxsX2ltZ19wYXRoKSkNCiAgICAgICAgICAgICAgICBpZiBsZW4oZGN0X3Jlc1snYWN0dWFsX2JveGVzJ10pID4gMDoNCiAgICAgICAgICAgICAgICAgICAgbHN0X2RmX2FjdHVhbC5hcHBlbmQoYnVpbGRfYm94ZXNfZGF0YWZyYW1lKGRjdF9yZXNbJ2FjdHVhbF9ib3hlcyddLCBmdWxsX2ltZ19wYXRoKSkNCiAgICAgICAgICAgICAgICBpZiBsZW4oZGN0X3Jlc1snZGVsZXRlZF9ib3hlcyddKSA+IDA6DQogICAgICAgICAgICAgICAgICAgIGxzdF9kZl9kZWxldGVkLmFwcGVuZChidWlsZF9ib3hlc19kYXRhZnJhbWUoZGN0X3Jlc1snZGVsZXRlZF9ib3hlcyddLCBmdWxsX2ltZ19wYXRoKSkNCg0KICAgICAgICAgICAgIyBDYXNlIHdoZXJlIG5vdGhpbmcgaGFwcGVuZWQgOiBvdXRwdXQgb3JpZ2luYWwgYm94ZXMNCiAgICAgICAgICAgIGVsc2U6DQogICAgICAgICAgICAgICAgbHN0X2RmX2FjdHVhbC5hcHBlbmQoYnVpbGRfYm94ZXNfZGF0YWZyYW1lKGJveF9kYXRhLCBmdWxsX2ltZ19wYXRoKSkNCiAgICAgICAgICAgIA0KICAgICAgICAgICAgIyDmm7TmlrDov5vluqYNCiAgICAgICAgICAgIGlmIHByb2dyZXNzX2NhbGxiYWNrOg0KICAgICAgICAgICAgICAgIHByb2dyZXNzX2NhbGxiYWNrKGlkeCArIDEsIHRvdGFsX2ltYWdlcykNCg0KICAgICAgICBpZiBsZW4obHN0X2RmX2FjdHVhbCkgPiAwOg0KICAgICAgICAgICAgZGZfYWN0dWFsX2JveGVzID0gcGQuY29uY2F0KGxzdF9kZl9hY3R1YWwpDQogICAgICAgICAgICBkZl9hY3R1YWxfYm94ZXMgPSBkZl9hY3R1YWxfYm94ZXMubWVyZ2UoZGZfaW5wdXRbWydpbWdfaWQnLCAneG1pbicsICd5bWluJywgJ3htYXgnLCAneW1heCcsICdjb25maWRlbmNlJ11dLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvdz0nbGVmdCcsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb249WydpbWdfaWQnLCAneG1pbicsICd5bWluJywgJ3htYXgnLCAneW1heCddKQ0KICAgICAgICBlbHNlOg0KICAgICAgICAgICAgZGZfYWN0dWFsX2JveGVzID0gcGQuRGF0YUZyYW1lKCkNCg0KICAgICAgICBpZiBsZW4obHN0X2RmX25ldykgPiAwOg0KICAgICAgICAgICAgZGZfbmV3X2JveGVzID0gcGQuY29uY2F0KGxzdF9kZl9uZXcpDQogICAgICAgICAgICBkZl9uZXdfYm94ZXNbJ2NvbmZpZGVuY2UnXSA9IG5wLm5hbg0KICAgICAgICBlbHNlOg0KICAgICAgICAgICAgZGZfbmV3X2JveGVzID0gcGQuRGF0YUZyYW1lKCkNCg0KICAgICAgICBpZiBsZW4obHN0X2RmX2RlbGV0ZWQpID4gMDoNCiAgICAgICAgICAgIGRmX2RlbGV0ZWRfYm94ZXMgPSBwZC5jb25jYXQobHN0X2RmX2RlbGV0ZWQpDQogICAgICAgIGVsc2U6DQogICAgICAgICAgICBkZl9kZWxldGVkX2JveGVzID0gcGQuRGF0YUZyYW1lKCkNCg0KICAgICAgICBkZl9nbG9iYWwgPSBwZC5jb25jYXQoW2RmX2FjdHVhbF9ib3hlcywgZGZfbmV3X2JveGVzXSwgaWdub3JlX2luZGV4PVRydWUpDQogICAgICAgICMgSW5zZXJ0IHRoZSBwcm9qZWN0X2lkIGFzIGEgZmlyc3QgY29sdW1uDQogICAgICAgIGRmX2dsb2JhbC5pbnNlcnQobG9jPTAsIGNvbHVtbj0ncHJvamVjdF9pZCcsIHZhbHVlPXByb2plY3RfaWQpDQogICAgICAgICMgSW5zZXJ0IHRoZSBvYmplY3RfaWQgYXMgYSB0aGlyZCBjb2x1bW4NCiAgICAgICAgZGZfZ2xvYmFsLmluc2VydChsb2M9MiwgY29sdW1uPSdvYmplY3RfaWQnLCB2YWx1ZT1kZl9nbG9iYWwuZ3JvdXBieSgnaW1nX2lkJykuY3VtY291bnQoKSArIDEpDQogICAgICAgIGRmX2dsb2JhbC50b19jc3Yob3MucGF0aC5qb2luKG91dHB1dF9kaXJlY3RvcnksIGYie3Byb2plY3RfaWR9X21hbnVhbGVkaXRpb25fZ2xvYmluZm8uY3N2IiksIGluZGV4PUZhbHNlKQ0KDQogICAgICAgIGlmIGRmX2dsb2JhbC5zaGFwZVswXSAhPSAwOg0KICAgICAgICAgICAgIyMgIENyZWF0ZSBhIHN1bW1hcnkgKHBlciBpbWFnZSkgdGFibGUuDQogICAgICAgICAgICBkZl9zdW1tYXJ5ID0gY29tbW9uLmNyZWF0ZV9zdW1tYXJ5X3RhYmxlKGRmX2dsb2JhbCwgcHJvamVjdF9pZCkNCg0KICAgICAgICAgICAgIyMgQ291bnQgdGhlIG51bWJlciBvZiBkZWxldGVkIGFuZCBhZGRlZCBib3hlcyBwZXIgaW1hZ2UNCiAgICAgICAgICAgIGlmIGxlbihkZl9uZXdfYm94ZXMpICE9IDA6DQogICAgICAgICAgICAgICAgZGZfY250X25ldyA9IGRmX25ld19ib3hlcy5yZXNldF9pbmRleCgpLmdyb3VwYnkoJ2ltZ19pZCcpW1snaW1nX2lkJ11dLnNpemUoKS5yZXNldF9pbmRleCgNCiAgICAgICAgICAgICAgICAgICAgbmFtZT0nbmV3X2RldGVjdGlvbicpDQogICAgICAgICAgICAgICAgZGZfc3VtbWFyeSA9IGRmX3N1bW1hcnkubWVyZ2UoZGZfY250X25ldywgaG93PSdsZWZ0Jywgb249J2ltZ19pZCcpDQogICAgICAgICAgICBlbHNlOg0KICAgICAgICAgICAgICAgIGRmX3N1bW1hcnlbJ25ld19kZXRlY3Rpb24nXSA9IG5wLm5hbg0KDQogICAgICAgICAgICBpZiBsZW4oZGZfZGVsZXRlZF9ib3hlcykgIT0gMDoNCiAgICAgICAgICAgICAgICBkZl9jbnRfZGVsZXRlZCA9IGRmX2RlbGV0ZWRfYm94ZXMucmVzZXRfaW5kZXgoKS5ncm91cGJ5KCdpbWdfaWQnKVtbJ2ltZ19pZCddXS5zaXplKCkucmVzZXRfaW5kZXgoDQogICAgICAgICAgICAgICAgICAgIG5hbWU9J2RlbGV0ZWRfZGV0ZWN0aW9uJykNCiAgICAgICAgICAgICAgICBkZl9zdW1tYXJ5ID0gZGZfc3VtbWFyeS5tZXJnZShkZl9jbnRfZGVsZXRlZCwgaG93PSdsZWZ0Jywgb249J2ltZ19pZCcpDQogICAgICAgICAgICBlbHNlOg0KICAgICAgICAgICAgICAgIGRmX3N1bW1hcnlbJ2RlbGV0ZWRfZGV0ZWN0aW9uJ10gPSBucC5uYW4NCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgIGRmX3N1bW1hcnkgPSBwZC5EYXRhRnJhbWUoY29sdW1ucz1kZl9pbnB1dC5jb2x1bW5zLnZhbHVlcykNCiAgICAgICAgZGZfc3VtbWFyeSA9IGRmX3N1bW1hcnkuZmlsbG5hKGludCgwKSkNCiAgICAgICAgZGZfc3VtbWFyeS50b19jc3Yob3MucGF0aC5qb2luKG91dHB1dF9kaXJlY3RvcnksIGYie3Byb2plY3RfaWR9X21hbnVhbGVkaXRpb25fc3VtbWFyeS5jc3YiKSwgaW5kZXg9RmFsc2UpDQoNCiAgICAgICAgcHJpbnQoIlN1Y2Nlc3MiLCAiQW5ub3RhdGlvbnMgc2F2ZWQgc3VjY2Vzc2Z1bGx5LiIpDQogICAgZWxzZToNCiAgICAgICAgcHJpbnQoIkVycm9yIiwgIlRoZSBzcGVjaWZpZWQgZmlsZSBkb2VzIG5vdCBleGlzdC4iKQ0K
+import cv2
+import pandas as pd
+import numpy as np
+import os
+
+import nemacounter.common as common
+
+# Initialize global variables
+drawing = False
+selected_box = -1
+new_boxes = []
+deleted_boxes = []
+img = None
+img_original = None
+boxes = []
+box_classes = []   # 与 boxes 一一对应的类别（0=活孢囊, 1=死孢囊）
+
+def edit_box(event, x, y, flags, param):
+    global drawing, new_boxes, img, selected_box
+    if event == cv2.EVENT_LBUTTONDOWN:
+        drawing = True
+        new_boxes.append([x, y, x, y])
+    elif event == cv2.EVENT_MOUSEMOVE:
+        if drawing:
+            new_boxes[-1][2], new_boxes[-1][3] = x, y
+        else:
+            highlight_box(x, y)
+        redraw_image()
+    elif event == cv2.EVENT_LBUTTONUP:
+        if drawing:
+            drawing = False
+            # Normalize the box to ensure xmin < xmax and ymin < ymax
+            x_min, x_max = sorted([new_boxes[-1][0], x])
+            y_min, y_max = sorted([new_boxes[-1][1], y])
+            new_boxes[-1] = [x_min, y_min, x_max, y_max]
+            redraw_image()
+
+def highlight_box(x, y):
+    global selected_box, boxes, new_boxes
+    selected_box = -1
+    for i, box in enumerate(boxes + new_boxes):
+        x_min = min(box[0], box[2])
+        x_max = max(box[0], box[2])
+        y_min = min(box[1], box[3])
+        y_max = max(box[1], box[3])
+        if x_min <= x <= x_max and y_min <= y <= y_max:
+            selected_box = i
+
+def redraw_image():
+    global img, img_original, boxes, new_boxes, selected_box, box_classes
+    if img_original is not None:
+        img = img_original.copy()   # cv2.imread 读取，为 BGR 格式
+        n_orig = len(boxes)
+        for i, box in enumerate(boxes + new_boxes):
+            # 统一配色：绿=活孢囊(class 0)，红=死孢囊(class 1)
+            cls_id = box_classes[i] if i < n_orig and i < len(box_classes) else 1
+            color = (0, 255, 0) if cls_id == 0 else (0, 0, 255)
+            # 选中框仅用加粗区分，不再使用第三种颜色
+            thickness = 3 if i == selected_box else 2
+            cv2.rectangle(img, (box[0], box[1]), (box[2], box[3]), color, thickness)
+        draw_legend_on_image()
+
+def draw_legend_on_image():
+    global img
+    instructions = ["Selected: thicker box",
+                    "Left Mouse Button: Draw Box", "R Key: Remove Hovering Box", "S Key: Save & Exit Annotations",
+                    "ESC Key: Exit Without Saving Annotation"]
+    font = cv2.FONT_HERSHEY_SIMPLEX
+    # font_scale = 0.5
+    font_scale = 1
+
+    color = (255, 255, 255)
+    position = (10, 30)
+    for i, line in enumerate(instructions):
+        cv2.putText(img, line, (position[0], position[1] + 15 * i), font, font_scale, color, 1, cv2.LINE_AA)
+
+def remove_selected_box():
+    global boxes, new_boxes, selected_box, deleted_boxes, box_classes
+    if selected_box != -1:
+        if selected_box < len(boxes):
+            deleted_boxes.append(boxes.pop(selected_box))
+            if selected_box < len(box_classes):
+                box_classes.pop(selected_box)
+        else:
+            deleted_boxes.append(new_boxes.pop(selected_box - len(boxes)))
+        selected_box = -1
+        redraw_image()
+
+def run_manual_annotation(img_path, box_data, classes=None):
+    global img, img_original, boxes, new_boxes, deleted_boxes, box_classes, selected_box
+    img = common.imread_unicode(img_path)
+    cv2.namedWindow('Annotation Tool', cv2.WINDOW_NORMAL)
+    img_original = img.copy()
+    boxes = box_data.copy()
+    box_classes = [int(c) if str(c) in ('0', '0.0', '1', '1.0') else 1
+                   for c in (classes if classes is not None else [1] * len(boxes))]
+    selected_box = -1
+    redraw_image()
+    cv2.setMouseCallback('Annotation Tool', edit_box)
+    cv2.imshow('Annotation Tool', img)
+
+    dct_res = {}
+    while True:
+        cv2.imshow('Annotation Tool', img)
+        k = cv2.waitKey(1) & 0xFF
+        if k == 27:  # ESC key to exit
+            new_boxes = []
+            deleted_boxes = []
+            break
+        elif k == ord('s'):  # Save on pressing 's'
+            dct_res = {'img_id': img_path,
+                       'new_boxes': new_boxes.copy(),
+                       'actual_boxes': boxes.copy(),
+                       'deleted_boxes': deleted_boxes.copy()}
+            new_boxes = []
+            deleted_boxes = []
+            break
+        elif k == ord('r'):  # Remove selected box on pressing 'r'
+            remove_selected_box()
+
+    cv2.destroyAllWindows()
+    return dct_res
+
+def build_boxes_dataframe(boxes, img_path):
+    df = pd.DataFrame(boxes, columns=['xmin', 'ymin', 'xmax', 'ymax'])
+    df['img_id'] = img_path
+    return df[['img_id', 'xmin', 'ymin', 'xmax', 'ymax']]
+
+
+def edition_workflow(input_file, output_directory, project_id, progress_callback=None):
+    """
+    手动编辑工作流程
+    progress_callback: 进度回调函数，接收 (current, total) 两个参数
+    """
+    if os.path.exists(input_file):
+        df_input = pd.read_csv(input_file)
+        lst_img_paths = df_input['img_id'].unique()
+        total_images = len(lst_img_paths)
+        lst_df_actual = []
+        lst_df_new = []
+        lst_df_deleted = []
+        
+        for idx, img_path in enumerate(lst_img_paths):
+            full_img_path = os.path.join(os.path.dirname(input_file), img_path)
+            df_img = df_input[df_input['img_id'] == img_path]
+            box_data = common.create_boxes(df_img)
+            # 从 globinfo 读取类别，使手动编辑窗口同样按「绿=活 / 红=死」着色
+            box_classes = df_img['class'].tolist() if 'class' in df_img.columns else None
+            dct_res = run_manual_annotation(full_img_path, box_data, box_classes)
+            # Case when boxes added and / or removed
+            if len(dct_res) > 0:
+                if len(dct_res['new_boxes']) > 0:
+                    lst_df_new.append(build_boxes_dataframe(dct_res['new_boxes'], full_img_path))
+                if len(dct_res['actual_boxes']) > 0:
+                    lst_df_actual.append(build_boxes_dataframe(dct_res['actual_boxes'], full_img_path))
+                if len(dct_res['deleted_boxes']) > 0:
+                    lst_df_deleted.append(build_boxes_dataframe(dct_res['deleted_boxes'], full_img_path))
+
+            # Case where nothing happened : output original boxes
+            else:
+                lst_df_actual.append(build_boxes_dataframe(box_data, full_img_path))
+            
+            # 更新进度
+            if progress_callback:
+                progress_callback(idx + 1, total_images)
+
+        if len(lst_df_actual) > 0:
+            df_actual_boxes = pd.concat(lst_df_actual)
+            df_actual_boxes = df_actual_boxes.merge(df_input[['img_id', 'xmin', 'ymin', 'xmax', 'ymax', 'confidence']],
+                                                    how='left',
+                                                    on=['img_id', 'xmin', 'ymin', 'xmax', 'ymax'])
+        else:
+            df_actual_boxes = pd.DataFrame()
+
+        if len(lst_df_new) > 0:
+            df_new_boxes = pd.concat(lst_df_new)
+            df_new_boxes['confidence'] = np.nan
+        else:
+            df_new_boxes = pd.DataFrame()
+
+        if len(lst_df_deleted) > 0:
+            df_deleted_boxes = pd.concat(lst_df_deleted)
+        else:
+            df_deleted_boxes = pd.DataFrame()
+
+        df_global = pd.concat([df_actual_boxes, df_new_boxes], ignore_index=True)
+        # Insert the project_id as a first column
+        df_global.insert(loc=0, column='project_id', value=project_id)
+        # Insert the object_id as a third column
+        df_global.insert(loc=2, column='object_id', value=df_global.groupby('img_id').cumcount() + 1)
+        df_global.to_csv(os.path.join(output_directory, f"{project_id}_manualedition_globinfo.csv"), index=False)
+
+        if df_global.shape[0] != 0:
+            ##  Create a summary (per image) table.
+            df_summary = common.create_summary_table(df_global, project_id)
+
+            ## Count the number of deleted and added boxes per image
+            if len(df_new_boxes) != 0:
+                df_cnt_new = df_new_boxes.reset_index().groupby('img_id')[['img_id']].size().reset_index(
+                    name='new_detection')
+                df_summary = df_summary.merge(df_cnt_new, how='left', on='img_id')
+            else:
+                df_summary['new_detection'] = np.nan
+
+            if len(df_deleted_boxes) != 0:
+                df_cnt_deleted = df_deleted_boxes.reset_index().groupby('img_id')[['img_id']].size().reset_index(
+                    name='deleted_detection')
+                df_summary = df_summary.merge(df_cnt_deleted, how='left', on='img_id')
+            else:
+                df_summary['deleted_detection'] = np.nan
+        else:
+            df_summary = pd.DataFrame(columns=df_input.columns.values)
+        df_summary = df_summary.fillna(int(0))
+        df_summary.to_csv(os.path.join(output_directory, f"{project_id}_manualedition_summary.csv"), index=False)
+
+        print("Success", "Annotations saved successfully.")
+    else:
+        print("Error", "The specified file does not exist.")

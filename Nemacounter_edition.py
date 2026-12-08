@@ -1,1 +1,27 @@
-ZnJvbSBuZW1hY291bnRlci5hcmdzcGFyc2VycyBpbXBvcnQgZWRpdGlvbl9hcmd1bWVudF9wYXJzZXINCmZyb20gbmVtYWNvdW50ZXIuZWRpdGlvbiBpbXBvcnQgZWRpdGlvbl93b3JrZmxvdw0KDQoNCg0KDQoNCg0KDQoNCg0KDQoNCiANCiANCg0KDQoNCiAgICANCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgaW1wb3J0IG9zDQogICAgZnBhdGhfZ2xvYmluZm8gPSByIiINCiAgICBvdXRwdXRfZGlyZWN0b3J5ID0gcicnDQogICAgZnBhdGhfZ2xvYmluZm8gPSBvcy5wYXRoLmFic3BhdGgoZnBhdGhfZ2xvYmluZm8pDQogICAgb3V0cHV0X2RpcmVjdG9yeSA9IG9zLnBhdGguYWJzcGF0aChvdXRwdXRfZGlyZWN0b3J5KQ0KICAgIHByb2plY3RfaWQgPSAndW56ZXViJw0KICAgIGVkaXRpb25fd29ya2Zsb3coZnBhdGhfZ2xvYmluZm8sIG91dHB1dF9kaXJlY3RvcnksIHByb2plY3RfaWQp
+from nemacounter.argsparsers import edition_argument_parser
+from nemacounter.edition import edition_workflow
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+    
+if __name__ == "__main__":
+    import os
+    fpath_globinfo = r""
+    output_directory = r''
+    fpath_globinfo = os.path.abspath(fpath_globinfo)
+    output_directory = os.path.abspath(output_directory)
+    project_id = 'unzeub'
+    edition_workflow(fpath_globinfo, output_directory, project_id)

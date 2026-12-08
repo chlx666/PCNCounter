@@ -1,1 +1,104 @@
-aW1wb3J0IHRvcmNoDQppbXBvcnQgY3YyDQppbXBvcnQgb3MNCmltcG9ydCBudW1weSBhcyBucA0KaW1wb3J0IHBhbmRhcyBhcyBwZA0KZnJvbSBzZWdtZW50X2FueXRoaW5nIGltcG9ydCBzYW1fbW9kZWxfcmVnaXN0cnksIFNhbVByZWRpY3Rvcg0KDQppbXBvcnQgbmVtYWNvdW50ZXIudXRpbHMgYXMgdXRpbHMNCmltcG9ydCBuZW1hY291bnRlci5jb21tb24gYXMgY29tbW9uDQoNCg0KY2xhc3MgUENOQ291bnRlclNlZ21lbnRhdGlvbjoNCg0KICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjaGVja3BvaW50X3BhdGgsIG1vZGVsX3R5cGU9J3ZpdF9oJywgZGV2aWNlPSdjcHUnKToNCiAgICAgICAgIyMgTG9hZCB0aGUgU0FNIG1vZGVsDQogICAgICAgIHNhbSA9IHNhbV9tb2RlbF9yZWdpc3RyeVttb2RlbF90eXBlXShjaGVja3BvaW50PWNoZWNrcG9pbnRfcGF0aCkNCiAgICAgICAgc2FtLnRvKGRldmljZT1kZXZpY2UpDQogICAgICAgIHNlbGYucHJlZGljdG9yID0gU2FtUHJlZGljdG9yKHNhbSkNCg0KICAgIGRlZiBvYmplY3RzX3NlZ21lbnRhdGlvbihzZWxmLCBpbWFnZSwgYm94ZXMpOg0KICAgICAgICBpbWcgPSBpbWFnZS5jb3B5KCkNCiAgICAgICAgaW1nID0gY3YyLmN2dENvbG9yKGltZywgY3YyLkNPTE9SX0JHUjJSR0IpDQogICAgICAgIHNlbGYucHJlZGljdG9yLnNldF9pbWFnZShpbWcpDQogICAgICAgIHRyYW5zZm9ybWVkX2JveGVzID0gc2VsZi5wcmVkaWN0b3IudHJhbnNmb3JtLmFwcGx5X2JveGVzX3RvcmNoKA0KICAgICAgICAgICAgdG9yY2gudGVuc29yKGJveGVzLCBkZXZpY2U9c2VsZi5wcmVkaWN0b3IuZGV2aWNlKSwNCiAgICAgICAgICAgIGltZy5zaGFwZVs6Ml0pDQogICAgICAgIG1hc2tzLCBfLCBfID0gc2VsZi5wcmVkaWN0b3IucHJlZGljdF90b3JjaChwb2ludF9jb29yZHM9Tm9uZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBvaW50X2xhYmVscz1Ob25lLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYm94ZXM9dHJhbnNmb3JtZWRfYm94ZXMsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtdWx0aW1hc2tfb3V0cHV0PUZhbHNlKQ0KICAgICAgICBtYXNrcyA9IG1hc2tzLmNwdSgpLm51bXB5KCkuYXN0eXBlKCd1aW50OCcpLnNxdWVlemUoKQ0KICAgICAgICByZXR1cm4gbWFza3MNCg0KDQpkZWYgYWRkX21hc2tzX29uX2ltYWdlKG1hc2tzLCBpbWcpOg0KICAgICMgaW1nIOeUsSBjb21tb24ucmVhZF9pbWFnZSDor7vlj5bvvIzkuLogUkdCIOagvOW8j++8jOaVheS9v+eUqCBSR0Ig57qi6ImyDQogICAgbWFzayA9IG5wLnN1bShtYXNrcywgYXhpcz0wKQ0KICAgIGltZ1ttYXNrID09IDFdID0gWzI1NSwgMCwgMF0NCg0KDQpkZWYgY3JlYXRlX211bHRpY29sb3JlZF9tYXNrc19pbWFnZShtYXNrcyk6DQogICAgaWYgbWFza3MubmRpbSAhPSAzOg0KICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJFeHBlY3RlZCBhIDNEIGFycmF5IG9mIG1hc2tzIikNCg0KICAgICMgQ3JlYXRlIGEgYmxhY2sgYmFja2dyb3VuZCBpbWFnZQ0KICAgIGJsYWNrX2ltYWdlID0gbnAuemVyb3MoKG1hc2tzLnNoYXBlWzFdLCBtYXNrcy5zaGFwZVsyXSwgMyksIGR0eXBlPW5wLnVpbnQ4KQ0KDQogICAgIyBMb29wIG92ZXIgZWFjaCBtYXNrIGxheWVyDQogICAgZm9yIGkgaW4gcmFuZ2UobWFza3Muc2hhcGVbMF0pOg0KICAgICAgICBjb2xvciA9IG5wLnJhbmRvbS5yYW5kaW50KDEwMCwgMjU2LCBzaXplPTMpICAjIEdlbmVyYXRlIGEgYnJpZ2h0IGNvbG9yDQogICAgICAgIG1hc2tfbGF5ZXIgPSBtYXNrc1tpLCA6LCA6XSAgIyBTZWxlY3QgdGhlIGktdGggbWFzayBsYXllcg0KICAgICAgICAjIEFwcGx5IGNvbG9yIHRvIHBpeGVscyB3aGVyZSBtYXNrX2xheWVyIGlzIDENCiAgICAgICAgZm9yIGMgaW4gcmFuZ2UoMyk6ICAjIEFwcGx5IHRvIGVhY2ggY29sb3IgY2hhbm5lbA0KICAgICAgICAgICAgYmxhY2tfaW1hZ2VbOiwgOiwgY11bbWFza19sYXllciA9PSAxXSA9IGNvbG9yW2NdDQoNCiAgICByZXR1cm4gYmxhY2tfaW1hZ2UNCg0KDQoNCmRlZiBzZWdtZW50YXRpb25fd29ya2Zsb3coZGN0X2FyZ3MpOg0KICAgIGRjdF9hcmdzWydwcm9qZWN0X2lkJ10gPSBvcy5wYXRoLmJhc2VuYW1lKGRjdF9hcmdzWydpbnB1dF9maWxlJ10pLnJlcGxhY2UoJ19nbG9iaW5mby5jc3YnLCAnJykNCiAgICBkY3RfYXJnc1snaW5wdXRfZGlyJ10gPSBvcy5wYXRoLmRpcm5hbWUoZGN0X2FyZ3NbJ2lucHV0X2ZpbGUnXSkNCg0KICAgIGdwdV9pZl9hdmFpbCA9IHV0aWxzLmdldF9ib29sKGRjdF9hcmdzWydncHUnXSkNCiAgICBhZGRfb3ZlcmxheSA9IHV0aWxzLmdldF9ib29sKGRjdF9hcmdzWydhZGRfb3ZlcmxheSddKQ0KICAgIHV0aWxzLnNldF9jcHVfdXNhZ2UoZGN0X2FyZ3NbJ2NwdSddKQ0KICAgIGRldmljZSA9IHRvcmNoLmRldmljZSgnY3VkYTowJyBpZiB0b3JjaC5jdWRhLmlzX2F2YWlsYWJsZSgpIGFuZCBncHVfaWZfYXZhaWwgZWxzZSAnY3B1JykNCg0KICAgIGlmIGFkZF9vdmVybGF5Og0KICAgICAgICBkcGF0aF9vdmVybGF5ID0gb3MucGF0aC5qb2luKGRjdF9hcmdzWydpbnB1dF9kaXInXSwgZGN0X2FyZ3NbJ3Byb2plY3RfaWQnXSwgJ2ltZycsICdzZWdtZW50YXRpb24nKQ0KICAgICAgICBvcy5tYWtlZGlycyhkcGF0aF9vdmVybGF5LCBleGlzdF9vaz1UcnVlKQ0KDQogICAgaWYgdXRpbHMuY2hlY2tfZmlsZV9leGlzdGVuY2UoZGN0X2FyZ3NbJ2lucHV0X2ZpbGUnXSk6DQogICAgICAgIGRmID0gcGQucmVhZF9jc3YoZGN0X2FyZ3NbJ2lucHV0X2ZpbGUnXSkNCiAgICAgICAgbHN0X2ltZ19wYXRocyA9IGRmWydpbWdfaWQnXS51bmlxdWUoKQ0KICAgICAgICBzZWdtZW50YXRpb25fbW9kZWwgPSBQQ05Db3VudGVyU2VnbWVudGF0aW9uKGRjdF9hcmdzWydzZWdhbnknXSwgZGV2aWNlPWRldmljZSkNCiAgICAgICAgZGZbJ3N1cmZhY2UnXSA9IG5wLm5hbg0KDQogICAgICAgIGZvciBpbWdfcGF0aCBpbiBsc3RfaW1nX3BhdGhzOg0KICAgICAgICAgICAgaW1nID0gY29tbW9uLnJlYWRfaW1hZ2UoaW1nX3BhdGgpDQogICAgICAgICAgICBib3hlcyA9IGNvbW1vbi5jcmVhdGVfYm94ZXMoZGZbZGZbJ2ltZ19pZCddID09IGltZ19wYXRoXSkNCiAgICAgICAgICAgIG1hc2tzID0gc2VnbWVudGF0aW9uX21vZGVsLm9iamVjdHNfc2VnbWVudGF0aW9uKGltZywgYm94ZXMpDQogICAgICAgICAgICBkZi5sb2NbZGZbJ2ltZ19pZCddID09IGltZ19wYXRoLCAnc3VyZmFjZSddID0gbnAuc3VtKG5wLnN1bShtYXNrcywgYXhpcz0xKSwgYXhpcz0xKQ0KDQogICAgICAgICAgICBpZiBhZGRfb3ZlcmxheToNCiAgICAgICAgICAgICAgICBhZGRfbWFza3Nfb25faW1hZ2UobWFza3MsIGltZykNCiAgICAgICAgICAgICAgICBmcGF0aF9vdXRfaW1nID0gb3MucGF0aC5qb2luKGRwYXRoX292ZXJsYXksIGYie2RjdF9hcmdzWydwcm9qZWN0X2lkJ119X3tvcy5wYXRoLmJhc2VuYW1lKGltZ19wYXRoKX0iKQ0KICAgICAgICAgICAgICAgICMgcmVhZF9pbWFnZSDov5Tlm54gUkdCIOagvOW8j++8jGN2Mi5pbXdyaXRlIOmcgOimgSBCR1Ig5qC85byP77yM6ZyA6L2s5o2i5ZueIEJHUg0KICAgICAgICAgICAgICAgIGltZ19iZ3IgPSBjdjIuY3Z0Q29sb3IoaW1nLCBjdjIuQ09MT1JfUkdCMkJHUikNCiAgICAgICAgICAgICAgICBjb21tb24uaW13cml0ZV91bmljb2RlKGZwYXRoX291dF9pbWcsIGltZ19iZ3IpDQoNCiAgICAgICAgICAgICAgICBtdWx0aWNvbG9yZWRfaW1nID0gY3JlYXRlX211bHRpY29sb3JlZF9tYXNrc19pbWFnZShtYXNrcykNCiAgICAgICAgICAgICAgICBmcGF0aF9vdXRfbXVsdGkgPSBvcy5wYXRoLmpvaW4oZHBhdGhfb3ZlcmxheSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZiJ7ZGN0X2FyZ3NbJ3Byb2plY3RfaWQnXX1fe29zLnBhdGguYmFzZW5hbWUoaW1nX3BhdGgpfV9jb2xvcmVkLnBuZyIpDQogICAgICAgICAgICAgICAgY29tbW9uLmltd3JpdGVfdW5pY29kZShmcGF0aF9vdXRfbXVsdGksIG11bHRpY29sb3JlZF9pbWcpDQoNCiAgICAgICAgZGYudG9fY3N2KGRjdF9hcmdzWydpbnB1dF9maWxlJ10sIGluZGV4PUZhbHNlKQ0KDQogICAgICAgIHN1bW1hcnlfZnBhdGggPSBvcy5wYXRoLmpvaW4oZGN0X2FyZ3NbJ2lucHV0X2RpciddLCBmIntkY3RfYXJnc1sncHJvamVjdF9pZCddfV9zdW1tYXJ5LmNzdiIpDQogICAgICAgIGRmX3N1bW1hcnlfb3JpZ2luYWwgPSBwZC5yZWFkX2NzdihzdW1tYXJ5X2ZwYXRoKQ0KICAgICAgICBkZl9zdW1tYXJ5X25ldyA9IGNvbW1vbi5jcmVhdGVfc3VtbWFyeV90YWJsZShkZiwgZGN0X2FyZ3NbJ3Byb2plY3RfaWQnXSkNCiAgICAgICAgZGZfc3VtbWFyeSA9IHBkLm1lcmdlKGRmX3N1bW1hcnlfb3JpZ2luYWwsIGRmX3N1bW1hcnlfbmV3W1snaW1nX2lkJywgJ3N1cmZhY2VfbWVhbicsICdzdXJmYWNlX3N0ZCddXSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uPSdpbWdfaWQnKQ0KICAgICAgICBkZl9zdW1tYXJ5LnRvX2NzdihzdW1tYXJ5X2ZwYXRoLCBpbmRleD1GYWxzZSkNCg==
+import torch
+import cv2
+import os
+import numpy as np
+import pandas as pd
+from segment_anything import sam_model_registry, SamPredictor
+
+import nemacounter.utils as utils
+import nemacounter.common as common
+
+
+class PCNCounterSegmentation:
+
+    def __init__(self, checkpoint_path, model_type='vit_h', device='cpu'):
+        ## Load the SAM model
+        sam = sam_model_registry[model_type](checkpoint=checkpoint_path)
+        sam.to(device=device)
+        self.predictor = SamPredictor(sam)
+
+    def objects_segmentation(self, image, boxes):
+        img = image.copy()
+        img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+        self.predictor.set_image(img)
+        transformed_boxes = self.predictor.transform.apply_boxes_torch(
+            torch.tensor(boxes, device=self.predictor.device),
+            img.shape[:2])
+        masks, _, _ = self.predictor.predict_torch(point_coords=None,
+                                                   point_labels=None,
+                                                   boxes=transformed_boxes,
+                                                   multimask_output=False)
+        masks = masks.cpu().numpy().astype('uint8').squeeze()
+        return masks
+
+
+def add_masks_on_image(masks, img):
+    # img 由 common.read_image 读取，为 RGB 格式，故使用 RGB 红色
+    mask = np.sum(masks, axis=0)
+    img[mask == 1] = [255, 0, 0]
+
+
+def create_multicolored_masks_image(masks):
+    if masks.ndim != 3:
+        raise ValueError("Expected a 3D array of masks")
+
+    # Create a black background image
+    black_image = np.zeros((masks.shape[1], masks.shape[2], 3), dtype=np.uint8)
+
+    # Loop over each mask layer
+    for i in range(masks.shape[0]):
+        color = np.random.randint(100, 256, size=3)  # Generate a bright color
+        mask_layer = masks[i, :, :]  # Select the i-th mask layer
+        # Apply color to pixels where mask_layer is 1
+        for c in range(3):  # Apply to each color channel
+            black_image[:, :, c][mask_layer == 1] = color[c]
+
+    return black_image
+
+
+
+def segmentation_workflow(dct_args):
+    dct_args['project_id'] = os.path.basename(dct_args['input_file']).replace('_globinfo.csv', '')
+    dct_args['input_dir'] = os.path.dirname(dct_args['input_file'])
+
+    gpu_if_avail = utils.get_bool(dct_args['gpu'])
+    add_overlay = utils.get_bool(dct_args['add_overlay'])
+    utils.set_cpu_usage(dct_args['cpu'])
+    device = torch.device('cuda:0' if torch.cuda.is_available() and gpu_if_avail else 'cpu')
+
+    if add_overlay:
+        dpath_overlay = os.path.join(dct_args['input_dir'], dct_args['project_id'], 'img', 'segmentation')
+        os.makedirs(dpath_overlay, exist_ok=True)
+
+    if utils.check_file_existence(dct_args['input_file']):
+        df = pd.read_csv(dct_args['input_file'])
+        lst_img_paths = df['img_id'].unique()
+        segmentation_model = PCNCounterSegmentation(dct_args['segany'], device=device)
+        df['surface'] = np.nan
+
+        for img_path in lst_img_paths:
+            img = common.read_image(img_path)
+            boxes = common.create_boxes(df[df['img_id'] == img_path])
+            masks = segmentation_model.objects_segmentation(img, boxes)
+            df.loc[df['img_id'] == img_path, 'surface'] = np.sum(np.sum(masks, axis=1), axis=1)
+
+            if add_overlay:
+                add_masks_on_image(masks, img)
+                fpath_out_img = os.path.join(dpath_overlay, f"{dct_args['project_id']}_{os.path.basename(img_path)}")
+                # read_image 返回 RGB 格式，cv2.imwrite 需要 BGR 格式，需转换回 BGR
+                img_bgr = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
+                common.imwrite_unicode(fpath_out_img, img_bgr)
+
+                multicolored_img = create_multicolored_masks_image(masks)
+                fpath_out_multi = os.path.join(dpath_overlay,
+                                               f"{dct_args['project_id']}_{os.path.basename(img_path)}_colored.png")
+                common.imwrite_unicode(fpath_out_multi, multicolored_img)
+
+        df.to_csv(dct_args['input_file'], index=False)
+
+        summary_fpath = os.path.join(dct_args['input_dir'], f"{dct_args['project_id']}_summary.csv")
+        df_summary_original = pd.read_csv(summary_fpath)
+        df_summary_new = common.create_summary_table(df, dct_args['project_id'])
+        df_summary = pd.merge(df_summary_original, df_summary_new[['img_id', 'surface_mean', 'surface_std']],
+                              on='img_id')
+        df_summary.to_csv(summary_fpath, index=False)

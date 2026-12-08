@@ -1,1 +1,33 @@
-ZnJvbSBQeUluc3RhbGxlci51dGlscy5ob29rcyBpbXBvcnQgY29sbGVjdF9kYXRhX2ZpbGVzLCBjb2xsZWN0X3N1Ym1vZHVsZXMNCg0KIyDmlLbpm4YgeW9sb3Y1IOeahOaJgOacieaVsOaNruaWh+S7tuWSjOWtkOaooeWdlw0KZGF0YXMgPSBjb2xsZWN0X2RhdGFfZmlsZXMoJ3lvbG92NScpDQpoaWRkZW5pbXBvcnRzID0gY29sbGVjdF9zdWJtb2R1bGVzKCd5b2xvdjUnKQ0KDQojIOa3u+WKoOW/heimgeeahOmakOiXj+WvvOWFpQ0KaGlkZGVuaW1wb3J0cyArPSBbDQogICAgJ3lvbG92NS5tb2RlbHMnLA0KICAgICd5b2xvdjUubW9kZWxzLmNvbW1vbicsDQogICAgJ3lvbG92NS5tb2RlbHMuZXhwZXJpbWVudGFsJywNCiAgICAneW9sb3Y1Lm1vZGVscy55b2xvJywNCiAgICAneW9sb3Y1LnV0aWxzJywNCiAgICAneW9sb3Y1LnV0aWxzLmNhbGxiYWNrcycsDQogICAgJ3lvbG92NS51dGlscy5nZW5lcmFsJywNCiAgICAneW9sb3Y1LnV0aWxzLmxvc3MnLA0KICAgICd5b2xvdjUudXRpbHMubWV0cmljcycsDQogICAgJ3lvbG92NS51dGlscy5wbG90cycsDQogICAgJ3lvbG92NS51dGlscy50b3JjaF91dGlscycsDQogICAgIyB5b2xvdjUg5L6d6LWW55qE5aSW6YOo5YyF77yIUHlJbnN0YWxsZXIg5Y+v6IO96YGX5ryP55qE77yJDQogICAgJ3BrZ19yZXNvdXJjZXMnLA0KICAgICdwa2dfcmVzb3VyY2VzLl92ZW5kb3InLA0KICAgICdwa2dfcmVzb3VyY2VzLl92ZW5kb3IucGFja2FnaW5nJywNCiAgICAncGtnX3Jlc291cmNlcy5fdmVuZG9yLnBhY2thZ2luZy52ZXJzaW9uJywNCiAgICAncGtnX3Jlc291cmNlcy5fdmVuZG9yLnB5cGFyc2luZycsDQogICAgJ3BrZ19yZXNvdXJjZXMuX3ZlbmRvci5tb3JlX2l0ZXJ0b29scycsDQogICAgJ3BrZ19yZXNvdXJjZXMuZXh0ZXJuJywNCiAgICAnc2V0dXB0b29scycsDQogICAgJ3RvcmNodmlzaW9uJywNCiAgICAneWFtbCcsDQogICAgJ3RxZG0nLA0KICAgICdzZWFib3JuJywNCl0NCg==
+from PyInstaller.utils.hooks import collect_data_files, collect_submodules
+
+# 收集 yolov5 的所有数据文件和子模块
+datas = collect_data_files('yolov5')
+hiddenimports = collect_submodules('yolov5')
+
+# 添加必要的隐藏导入
+hiddenimports += [
+    'yolov5.models',
+    'yolov5.models.common',
+    'yolov5.models.experimental',
+    'yolov5.models.yolo',
+    'yolov5.utils',
+    'yolov5.utils.callbacks',
+    'yolov5.utils.general',
+    'yolov5.utils.loss',
+    'yolov5.utils.metrics',
+    'yolov5.utils.plots',
+    'yolov5.utils.torch_utils',
+    # yolov5 依赖的外部包（PyInstaller 可能遗漏的）
+    'pkg_resources',
+    'pkg_resources._vendor',
+    'pkg_resources._vendor.packaging',
+    'pkg_resources._vendor.packaging.version',
+    'pkg_resources._vendor.pyparsing',
+    'pkg_resources._vendor.more_itertools',
+    'pkg_resources.extern',
+    'setuptools',
+    'torchvision',
+    'yaml',
+    'tqdm',
+    'seaborn',
+]

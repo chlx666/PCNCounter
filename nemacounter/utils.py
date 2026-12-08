@@ -1,1 +1,62 @@
-aW1wb3J0IG9zDQppbXBvcnQgcHN1dGlsDQppbXBvcnQgdG9yY2gNCg0KZGVmIGxpc3RfaW1hZ2VfZmlsZXMoZGlyX3BhdGgpOg0KICAgICIiIg0KICAgIExpc3QgaW1hZ2VzIHdpdGggY29tbW9uIGltYWdlIGV4dGVuc2lvbnMgaW5jbHVkaW5nIFRJRi9USUZGDQogICAgaW4gYSBnaXZlbiBkaXJlY3Rvcnkgb3Igc3ViZGlyZWN0b3JpZXMNCiAgICAiIiINCiAgICBpbWFnZV9leHRlbnNpb25zID0gWycuanBnJywgJy5qcGVnJywgJy5wbmcnLCAnLmJtcCcsICcudGlmJywgJy50aWZmJywgJy53ZWJwJ10NCiAgICBpbWFnZV9maWxlcyA9IFtdDQoNCiAgICBmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2FsayhkaXJfcGF0aCk6DQogICAgICAgIGZvciBmaWxlIGluIGZpbGVzOg0KICAgICAgICAgICAgXywgZXh0ID0gb3MucGF0aC5zcGxpdGV4dChmaWxlKQ0KICAgICAgICAgICAgaWYgZXh0Lmxvd2VyKCkgaW4gaW1hZ2VfZXh0ZW5zaW9uczoNCiAgICAgICAgICAgICAgICBpbWFnZV9maWxlcy5hcHBlbmQob3MucGF0aC5qb2luKHJvb3QsIGZpbGUpKQ0KDQogICAgcmV0dXJuIGltYWdlX2ZpbGVzDQoNCmRlZiBjaGVja19maWxlX2V4aXN0ZW5jZShwYXRoKToNCiAgICAiIiINCiAgICBDaGVjayBpcyBhIHBhdGggZXhpc3RzIGFuZCBpZiBpdCBwb2ludHMgdG8gYSBmaWxlIChhbmQgbm90IGEgZGlyKQ0KICAgICIiIg0KICAgIHJldHVybiBvcy5wYXRoLmlzZmlsZShwYXRoKQ0KDQpkZWYgZ2V0X2Jvb2woYXJnKToNCiAgICBpZiBhcmc9PTE6DQogICAgICAgIHJldHVybiBUcnVlDQogICAgZWxzZToNCiAgICAgICAgcmV0dXJuIEZhbHNlDQoNCmRlZiBjb21wdXRlX2F2YWlsYWJsZV9jcHUoKToNCiAgICAiIiINCiAgICByZXR1cm5zIHJvdW5kaW5nIHRvIHRoZSBsb3dlciBpbnRlZ2VyDQogICAgIiIiDQogICAgcmV0dXJuIGludChwc3V0aWwuY3B1X2NvdW50KCkqKDEtcHN1dGlsLmNwdV9wZXJjZW50KCkvMTAwKSkNCg0KZGVmIHNldF9jcHVfdXNhZ2Uobik6DQogICAgIiIiDQogICAgU2V0IHRoZSBudW1iZXIgb2YgQ1BVIHRvIGJlIHVzZWQgYnkgcHl0b3JjaC4gDQogICAgDQogICAgSWYgLTEgKGRlZmF1bHQgdmFsdWUpLCBhbGwgdGhlIGF2YWlsYWJsZSBjcHVzIGNhbiBiZSANCiAgICB1c2VkIGJ5IHRvcmNoLiBFbHNlLCB1c2UgdGhlIGdpdmVuIG51bWJlciBvZiBDUFUgbWF4Lg0KICAgICIiIg0KICAgIGlmIG4gIT0gLTE6DQogICAgICAgIGF2YWlsX2NwdSA9IGNvbXB1dGVfYXZhaWxhYmxlX2NwdSgpDQogICAgICAgIGlmIG4gPD0gYXZhaWxfY3B1Og0KICAgICAgICAgICAgdG9yY2guc2V0X251bV90aHJlYWRzKG4pDQogICAgICAgIGVsc2U6DQogICAgICAgICAgICB0b3JjaC5zZXRfbnVtX3RocmVhZHMoYXZhaWxfY3B1KQ0KICAgIGVsc2U6DQogICAgICAgIHRvcmNoLnNldF9udW1fdGhyZWFkcyhhdmFpbF9jcHUpDQogICAgICAgIA0KICAgICAgICANCg0KDQoNCg0KDQoNCg0K
+import os
+import psutil
+import torch
+
+def list_image_files(dir_path):
+    """
+    List images with common image extensions including TIF/TIFF
+    in a given directory or subdirectories
+    """
+    image_extensions = ['.jpg', '.jpeg', '.png', '.bmp', '.tif', '.tiff', '.webp']
+    image_files = []
+
+    for root, dirs, files in os.walk(dir_path):
+        for file in files:
+            _, ext = os.path.splitext(file)
+            if ext.lower() in image_extensions:
+                image_files.append(os.path.join(root, file))
+
+    return image_files
+
+def check_file_existence(path):
+    """
+    Check is a path exists and if it points to a file (and not a dir)
+    """
+    return os.path.isfile(path)
+
+def get_bool(arg):
+    if arg==1:
+        return True
+    else:
+        return False
+
+def compute_available_cpu():
+    """
+    returns rounding to the lower integer
+    """
+    return int(psutil.cpu_count()*(1-psutil.cpu_percent()/100))
+
+def set_cpu_usage(n):
+    """
+    Set the number of CPU to be used by pytorch. 
+    
+    If -1 (default value), all the available cpus can be 
+    used by torch. Else, use the given number of CPU max.
+    """
+    if n != -1:
+        avail_cpu = compute_available_cpu()
+        if n <= avail_cpu:
+            torch.set_num_threads(n)
+        else:
+            torch.set_num_threads(avail_cpu)
+    else:
+        torch.set_num_threads(avail_cpu)
+        
+        
+
+
+
+
+
+
+

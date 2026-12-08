@@ -1,1 +1,396 @@
-IiIiDQrlraLlm4rnur/omavot6jlm77niYfljrvph43mqKHlnZcgKENyb3NzLUltYWdlIEN5c3QgRGVkdXBsaWNhdGlvbikNCg0K5Y6f55CG77yaDQogICAg5Yip55SoIFNJRlQg54m55b6B54K55Yy56YWNICsg5Y2V5bqU5oCn55+p6Zi177yM5bCG5aSa5byg5pyJ6YeN5Y+g5Yy65Z+f55qE5Zu+54mH5a+56b2Q5Yiw5ZCM5LiA5Z2Q5qCH57O777yMDQogICAg54S25ZCO6YCa6L+H6K6h566X6L6555WM5qGG55qEIElvVSAoSW50ZXJzZWN0aW9uIG92ZXIgVW5pb24pIOadpeivhuWIq+mHjeWkjeajgOa1i+eahOWtouWbiuOAgg0KDQrpgILnlKjmnaHku7bvvJoNCiAgICAxLiDnm7jpgrvlm77niYfkuYvpl7TlrZjlnKjkuIDlrprph43lj6DljLrln5/vvIjmjqjojZAgPjE1JSDph43lj6DvvIkNCiAgICAyLiDlm77niYflhoXlrrnnurnnkIbkuLDlr4zvvIzog73lpJ/mj5Dlj5botrPlpJ/nmoTnibnlvoHngrnvvIg+MTDkuKrljLnphY3ngrnvvIkNCiAgICAzLiDlr7nkuo7nibnlvoHngrnkuI3otrPnmoTlm77niYflr7nvvIzoh6rliqjlm57pgIDliLAgUk9JIOaooeadv+WMuemFjQ0KDQrkuLvopoHlh73mlbDvvJoNCiAgICBydW5fZGVkdXBsaWNhdGlvbihnbG9iaW5mb19wYXRoLCBvdXRwdXRfZGlyLCBpb3VfdGhyZXNob2xkPTAuMywgbWluX21hdGNoZXM9MTApDQoiIiINCg0KaW1wb3J0IGN2Mg0KaW1wb3J0IG51bXB5IGFzIG5wDQppbXBvcnQgcGFuZGFzIGFzIHBkDQppbXBvcnQgb3MNCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IGRlZmF1bHRkaWN0DQpmcm9tIGl0ZXJ0b29scyBpbXBvcnQgY29tYmluYXRpb25zDQoNCg0KIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCiMgMS4g5Zu+5YOP6YWN5YeGIOKAlOKAlCDorqHnrpfkuKTlvKDlm77niYfkuYvpl7TnmoTnqbrpl7Tlj5jmjaLlhbPns7sNCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoNCmRlZiBfZ2V0X3NpZnRfZmVhdHVyZXMoaW1nX3BhdGgsIGNhY2hlPU5vbmUpOg0KICAgICIiIg0KICAgIOiOt+WPluaIlue8k+WtmOWbvuWDj+eahCBTSUZUIOeJueW+ge+8iOWFs+mUrueCuSArIOaPj+i/sOWtkO+8ieOAgg0KDQogICAg5Y+C5pWwDQogICAgLS0tLS0tLS0tLQ0KICAgIGltZ19wYXRoIDogc3RyDQogICAgICAgIOWbvueJh+i3r+W+hA0KICAgIGNhY2hlIDogZGljdCwgb3B0aW9uYWwNCiAgICAgICAg54m55b6B57yT5a2Y5a2X5YW477yMa2V5PWltZ19wYXRoLCB2YWx1ZT0oa2V5cG9pbnRzLCBkZXNjcmlwdG9ycykNCg0KICAgIOi/lOWbng0KICAgIC0tLS0tLS0NCiAgICAoa2V5cG9pbnRzLCBkZXNjcmlwdG9ycykg5oiWIChOb25lLCBOb25lKQ0KICAgICIiIg0KICAgIGlmIGNhY2hlIGlzIG5vdCBOb25lIGFuZCBpbWdfcGF0aCBpbiBjYWNoZToNCiAgICAgICAgcmV0dXJuIGNhY2hlW2ltZ19wYXRoXQ0KDQogICAgaW1nID0gY3YyLmltZGVjb2RlKG5wLmZyb21maWxlKGltZ19wYXRoLCBkdHlwZT1ucC51aW50OCksIGN2Mi5JTVJFQURfR1JBWVNDQUxFKQ0KICAgIGlmIGltZyBpcyBOb25lOg0KICAgICAgICByZXN1bHQgPSAoTm9uZSwgTm9uZSkNCiAgICBlbHNlOg0KICAgICAgICBzaWZ0ID0gY3YyLlNJRlRfY3JlYXRlKCkNCiAgICAgICAgcmVzdWx0ID0gc2lmdC5kZXRlY3RBbmRDb21wdXRlKGltZywgTm9uZSkNCg0KICAgIGlmIGNhY2hlIGlzIG5vdCBOb25lOg0KICAgICAgICBjYWNoZVtpbWdfcGF0aF0gPSByZXN1bHQNCg0KICAgIHJldHVybiByZXN1bHQNCg0KDQpkZWYgY29tcHV0ZV9ob21vZ3JhcGh5KGltZzFfcGF0aCwgaW1nMl9wYXRoLCBtaW5fbWF0Y2hlcz0xMCwgc2lmdF9mZWF0dXJlc19jYWNoZT1Ob25lKToNCiAgICAiIiINCiAgICDkvb/nlKggU0lGVCArIEZMQU5OICsgUkFOU0FDIOiuoeeul+S4pOWbvuS5i+mXtOeahOWNleW6lOaAp+efqemYteOAgg0KDQogICAg5Y+C5pWwDQogICAgLS0tLS0tLS0tLQ0KICAgIGltZzFfcGF0aCwgaW1nMl9wYXRoIDogc3RyDQogICAgICAgIOS4pOW8oOWbvueJh+eahOaWh+S7tui3r+W+hA0KICAgIG1pbl9tYXRjaGVzIDogaW50DQogICAgICAgIOacgOWwj+WMuemFjeeJueW+geeCueaVsOmHj++8jOS9juS6juatpOWAvOiupOS4uuWbvueJh+mXtOaXoOmHjeWPoA0KICAgIHNpZnRfZmVhdHVyZXNfY2FjaGUgOiBkaWN0LCBvcHRpb25hbA0KICAgICAgICBTSUZUIOeJueW+gee8k+WtmO+8jOmBv+WFjemHjeWkjeiuoeeul+WQjOS4gOWbvueJh+eahOeJueW+gQ0KDQogICAg6L+U5ZueDQogICAgLS0tLS0tLQ0KICAgIEggOiBucC5uZGFycmF5ICgzeDMpIOaIliBOb25lDQogICAgICAgIOWNleW6lOaAp+efqemYte+8jOWwhiBpbWcyIOWdkOagh+aYoOWwhOWIsCBpbWcxIOWdkOagh+ezu+OAgg0KICAgICAgICBOb25lIOihqOekuumFjeWHhuWksei0pe+8iOaXoOmHjeWPoOaIlueJueW+geS4jei2s++8iQ0KICAgIG1hdGNoX2NvdW50IDogaW50DQogICAgICAgIOWMuemFjeeahOeJueW+geeCueaVsOmHjw0KICAgICIiIg0KICAgIGtwMSwgZGVzMSA9IF9nZXRfc2lmdF9mZWF0dXJlcyhpbWcxX3BhdGgsIHNpZnRfZmVhdHVyZXNfY2FjaGUpDQogICAga3AyLCBkZXMyID0gX2dldF9zaWZ0X2ZlYXR1cmVzKGltZzJfcGF0aCwgc2lmdF9mZWF0dXJlc19jYWNoZSkNCg0KICAgIGlmIGtwMSBpcyBOb25lIG9yIGtwMiBpcyBOb25lIG9yIGRlczEgaXMgTm9uZSBvciBkZXMyIGlzIE5vbmUgb3IgbGVuKGRlczEpIDwgMiBvciBsZW4oZGVzMikgPCAyOg0KICAgICAgICByZXR1cm4gTm9uZSwgMA0KDQogICAgIyBGTEFOTiDljLnphY3lmajvvIhLRC1UcmVl77yM6YCC5ZCIIFNJRlQg5rWu54K55o+P6L+w5a2Q77yJDQogICAgRkxBTk5fSU5ERVhfS0RUUkVFID0gMQ0KICAgIGluZGV4X3BhcmFtcyA9IGRpY3QoYWxnb3JpdGhtPUZMQU5OX0lOREVYX0tEVFJFRSwgdHJlZXM9NSkNCiAgICBzZWFyY2hfcGFyYW1zID0gZGljdChjaGVja3M9NTApDQogICAgZmxhbm4gPSBjdjIuRmxhbm5CYXNlZE1hdGNoZXIoaW5kZXhfcGFyYW1zLCBzZWFyY2hfcGFyYW1zKQ0KDQogICAgbWF0Y2hlcyA9IGZsYW5uLmtubk1hdGNoKGRlczEsIGRlczIsIGs9MikNCg0KICAgICMgTG93ZSdzIHJhdGlvIHRlc3Qg6L+H5ruk6ZSZ6K+v5Yy56YWNDQogICAgZ29vZF9tYXRjaGVzID0gW10NCiAgICBmb3IgbSwgbiBpbiBtYXRjaGVzOg0KICAgICAgICBpZiBtLmRpc3RhbmNlIDwgMC43NSAqIG4uZGlzdGFuY2U6DQogICAgICAgICAgICBnb29kX21hdGNoZXMuYXBwZW5kKG0pDQoNCiAgICBpZiBsZW4oZ29vZF9tYXRjaGVzKSA8IG1pbl9tYXRjaGVzOg0KICAgICAgICByZXR1cm4gTm9uZSwgbGVuKGdvb2RfbWF0Y2hlcykNCg0KICAgICMg5o+Q5Y+W5Yy56YWN54K55Z2Q5qCHDQogICAgc3JjX3B0cyA9IG5wLmZsb2F0MzIoW2twMVttLnF1ZXJ5SWR4XS5wdCBmb3IgbSBpbiBnb29kX21hdGNoZXNdKS5yZXNoYXBlKC0xLCAxLCAyKQ0KICAgIGRzdF9wdHMgPSBucC5mbG9hdDMyKFtrcDJbbS50cmFpbklkeF0ucHQgZm9yIG0gaW4gZ29vZF9tYXRjaGVzXSkucmVzaGFwZSgtMSwgMSwgMikNCg0KICAgICMgUkFOU0FDIOmygeajkuS8sOiuoeWNleW6lOaAp+efqemYtQ0KICAgIEgsIG1hc2sgPSBjdjIuZmluZEhvbW9ncmFwaHkoZHN0X3B0cywgc3JjX3B0cywgY3YyLlJBTlNBQywgNS4wKQ0KDQogICAgcmV0dXJuIEgsIGxlbihnb29kX21hdGNoZXMpDQoNCg0KIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCiMgMi4g6L6555WM5qGG5Y+Y5o2iIOKAlOKAlCDlsIbmo4DmtYvmoYbmipXlvbHliLDnu5/kuIDnmoTlj4LogIPlnZDmoIfns7sNCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoNCmRlZiB0cmFuc2Zvcm1fYm94ZXMoYm94ZXMsIEgpOg0KICAgICIiIg0KICAgIOS9v+eUqOWNleW6lOaAp+efqemYteWwhuS4gOe7hOi+ueeVjOahhuS7juWbvueJh0LlnZDmoIfns7vlj5jmjaLliLDlm77niYdB5Z2Q5qCH57O744CCDQoNCiAgICDlj4LmlbANCiAgICAtLS0tLS0tLS0tDQogICAgYm94ZXMgOiBsaXN0IG9mIFt4bWluLCB5bWluLCB4bWF4LCB5bWF4XQ0KICAgIEggOiBucC5uZGFycmF5ICgzeDMpDQogICAgICAgIOWNleW6lOaAp+efqemYtQ0KDQogICAg6L+U5ZueDQogICAgLS0tLS0tLQ0KICAgIHRyYW5zZm9ybWVkIDogbGlzdCBvZiBbeG1pbiwgeW1pbiwgeG1heCwgeW1heF0NCiAgICAiIiINCiAgICBpZiBIIGlzIE5vbmU6DQogICAgICAgIHJldHVybiBib3hlcw0KDQogICAgdHJhbnNmb3JtZWQgPSBbXQ0KICAgIGZvciBib3ggaW4gYm94ZXM6DQogICAgICAgIHhtaW4sIHltaW4sIHhtYXgsIHltYXggPSBib3gNCiAgICAgICAgIyDlj5jmjaLlm5vkuKrop5LngrkNCiAgICAgICAgY29ybmVycyA9IG5wLmZsb2F0MzIoWw0KICAgICAgICAgICAgW3htaW4sIHltaW5dLA0KICAgICAgICAgICAgW3htYXgsIHltaW5dLA0KICAgICAgICAgICAgW3htYXgsIHltYXhdLA0KICAgICAgICAgICAgW3htaW4sIHltYXhdDQogICAgICAgIF0pLnJlc2hhcGUoLTEsIDEsIDIpDQoNCiAgICAgICAgcHJvamVjdGVkID0gY3YyLnBlcnNwZWN0aXZlVHJhbnNmb3JtKGNvcm5lcnMsIEgpLnJlc2hhcGUoLTEsIDIpDQoNCiAgICAgICAgbmV3X3htaW4gPSBpbnQobnAubWluKHByb2plY3RlZFs6LCAwXSkpDQogICAgICAgIG5ld195bWluID0gaW50KG5wLm1pbihwcm9qZWN0ZWRbOiwgMV0pKQ0KICAgICAgICBuZXdfeG1heCA9IGludChucC5tYXgocHJvamVjdGVkWzosIDBdKSkNCiAgICAgICAgbmV3X3ltYXggPSBpbnQobnAubWF4KHByb2plY3RlZFs6LCAxXSkpDQoNCiAgICAgICAgdHJhbnNmb3JtZWQuYXBwZW5kKFtuZXdfeG1pbiwgbmV3X3ltaW4sIG5ld194bWF4LCBuZXdfeW1heF0pDQoNCiAgICByZXR1cm4gdHJhbnNmb3JtZWQNCg0KDQojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KIyAzLiBJb1Ug6K6h566XIOKAlOKAlCDliKTmlq3kuKTkuKrmoYbmmK/lkKbmjIflkJHlkIzkuIDkuKrlraLlm4oNCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoNCmRlZiBjb21wdXRlX2lvdShib3hfYSwgYm94X2IpOg0KICAgICIiIg0KICAgIOiuoeeul+S4pOS4qui+ueeVjOahhueahCBJb1UgKEludGVyc2VjdGlvbiBvdmVyIFVuaW9uKeOAgg0KICAgICIiIg0KICAgIHhhMSwgeWExLCB4YTIsIHlhMiA9IGJveF9hDQogICAgeGIxLCB5YjEsIHhiMiwgeWIyID0gYm94X2INCg0KICAgICMg5Lqk6ZuG5Yy65Z+fDQogICAgeGkxID0gbWF4KHhhMSwgeGIxKQ0KICAgIHlpMSA9IG1heCh5YTEsIHliMSkNCiAgICB4aTIgPSBtaW4oeGEyLCB4YjIpDQogICAgeWkyID0gbWluKHlhMiwgeWIyKQ0KDQogICAgaW50ZXJfdyA9IG1heCgwLCB4aTIgLSB4aTEpDQogICAgaW50ZXJfaCA9IG1heCgwLCB5aTIgLSB5aTEpDQogICAgaW50ZXJfYXJlYSA9IGludGVyX3cgKiBpbnRlcl9oDQoNCiAgICAjIOWQhOiHqumdouenrw0KICAgIGFyZWFfYSA9ICh4YTIgLSB4YTEpICogKHlhMiAtIHlhMSkNCiAgICBhcmVhX2IgPSAoeGIyIC0geGIxKSAqICh5YjIgLSB5YjEpDQogICAgdW5pb25fYXJlYSA9IGFyZWFfYSArIGFyZWFfYiAtIGludGVyX2FyZWENCg0KICAgIGlmIHVuaW9uX2FyZWEgPD0gMDoNCiAgICAgICAgcmV0dXJuIDAuMA0KDQogICAgcmV0dXJuIGludGVyX2FyZWEgLyB1bmlvbl9hcmVhDQoNCg0KIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCiMgNC4g6Z2i56ev6aqM6K+BIOKAlOKAlCDooaXlhYXmoKHpqozvvIjlkIzkuIDlraLlm4rlnKjkuI3lkIzlm77niYfkuK3pnaLnp6/lupTnm7jov5HvvIkNCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09DQoNCmRlZiBhcmVhX3NpbWlsYXJpdHkoYXJlYTEsIGFyZWEyKToNCiAgICAiIiINCiAgICDov5Tlm57kuKTkuKrpnaLnp6/lgLznmoTnm7jkvLzluqbvvIgwfjHvvIwx6KGo56S65a6M5YWo55u45ZCM77yJ44CCDQogICAg5L2/55So55u45a+55beu5byC55qE6KGl5pWw44CCDQogICAgIiIiDQogICAgaWYgYXJlYTEgPD0gMCBvciBhcmVhMiA8PSAwOg0KICAgICAgICByZXR1cm4gMC4wDQogICAgcmF0aW8gPSBtaW4oYXJlYTEsIGFyZWEyKSAvIG1heChhcmVhMSwgYXJlYTIpDQogICAgcmV0dXJuIHJhdGlvICAjIHJhdGlvIOWcqCAoMCwgMV0g5LmL6Ze077yM6LaK5aSn6LaK55u45Ly8DQoNCg0KIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCiMgNS4g5Li75Y676YeN5rWB56iLDQojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KDQpkZWYgcnVuX2RlZHVwbGljYXRpb24oZ2xvYmluZm9fcGF0aCwgb3V0cHV0X2Rpcj1Ob25lLCBpb3VfdGhyZXNob2xkPTAuMywNCiAgICAgICAgICAgICAgICAgICAgICBhcmVhX3RocmVzaG9sZD0wLjUsIG1pbl9tYXRjaGVzPTEwLCBwcm9ncmVzc19jYWxsYmFjaz1Ob25lLA0KICAgICAgICAgICAgICAgICAgICAgIGxvZ19jYWxsYmFjaz1Ob25lLCBhZGphY2VudF9vbmx5PVRydWUpOg0KICAgICIiIg0KICAgIOWvueajgOa1i+e7k+aenOi/m+ihjOi3qOWbvueJh+WtouWbiuWOu+mHjeOAgg0KDQogICAg5Y+C5pWwDQogICAgLS0tLS0tLS0tLQ0KICAgIGdsb2JpbmZvX3BhdGggOiBzdHINCiAgICAgICAgZ2xvYmluZm8uY3N2IOaWh+S7tui3r+W+hO+8iOWMheWQq+aJgOacieWbvueJh+eahOajgOa1i+e7k+aenO+8iQ0KICAgIG91dHB1dF9kaXIgOiBzdHIsIG9wdGlvbmFsDQogICAgICAgIOi+k+WHuuebruW9leOAgum7mOiupOimhuebluWOn+aWh+S7tuaJgOWcqOebruW9leOAgg0KICAgIGlvdV90aHJlc2hvbGQgOiBmbG9hdA0KICAgICAgICBJb1Ug6ZiI5YC877yM6auY5LqO5q2k5YC855qE5Lik5Liq5qGG6KeG5Li65ZCM5LiA5a2i5ZuK77yI6buY6K6kIDAuM++8iQ0KICAgIGFyZWFfdGhyZXNob2xkIDogZmxvYXQNCiAgICAgICAg6Z2i56ev55u45Ly85bqm6ZiI5YC877yI6buY6K6kIDAuNe+8iQ0KICAgIG1pbl9tYXRjaGVzIDogaW50DQogICAgICAgIFNJRlQg54m55b6B54K55Yy56YWN55qE5pyA5bCP5pWw6YeP77yI6buY6K6kIDEw77yJDQogICAgcHJvZ3Jlc3NfY2FsbGJhY2sgOiBjYWxsYWJsZSwgb3B0aW9uYWwNCiAgICAgICAg6L+b5bqm5Zue6LCDIChjdXJyZW50LCB0b3RhbCkNCiAgICBsb2dfY2FsbGJhY2sgOiBjYWxsYWJsZSwgb3B0aW9uYWwNCiAgICAgICAg5pel5b+X5Zue6LCDIChtZXNzYWdlLCBsb2dfdHlwZSkNCiAgICBhZGphY2VudF9vbmx5IDogYm9vbA0KICAgICAgICDlpoLmnpzkuLogVHJ1Ze+8jOS7heavlOi+g+aOkuW6j+WQjuebuOmCu+eahOWbvueJh+Wvue+8iE8oTikg6ICM6Z2eIE8oTsKyKe+8ieOAgg0KICAgICAgICDpgILnlKjkuo7pobrluo/mi43mkYTjgIHnm7jpgrvmnInph43lj6DnmoTlnLrmma/jgILpu5jorqQgVHJ1ZeOAgg0KDQogICAg6L+U5ZueDQogICAgLS0tLS0tLQ0KICAgIGRmX2NsZWFuIDogcGQuRGF0YUZyYW1lDQogICAgICAgIOWOu+mHjeWQjueahCBEYXRhRnJhbWUNCiAgICByZW1vdmVkX2NvdW50IDogaW50DQogICAgICAgIOiiq+enu+mZpOeahOmHjeWkjeajgOa1i+aVsOmHjw0KICAgICIiIg0KICAgIGRlZiBsb2cobXNnLCBsb2dfdHlwZT0iaW5mbyIpOg0KICAgICAgICBpZiBsb2dfY2FsbGJhY2s6DQogICAgICAgICAgICBsb2dfY2FsbGJhY2sobXNnLCBsb2dfdHlwZSkNCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgIHByaW50KGYiW+WOu+mHjV0ge21zZ30iKQ0KDQogICAgIyDor7vlj5bmlbDmja4NCiAgICBkZiA9IHBkLnJlYWRfY3N2KGdsb2JpbmZvX3BhdGgpDQogICAgaW1nX3BhdGhzID0gc29ydGVkKGRmWydpbWdfaWQnXS51bmlxdWUoKSkNCiAgICBuX2ltYWdlcyA9IGxlbihpbWdfcGF0aHMpDQoNCiAgICBsb2coZiLlvIDlp4vljrvph43vvJrlhbEge25faW1hZ2VzfSDlvKDlm77niYfvvIx7bGVuKGRmKX0g5Liq5qOA5rWL55uu5qCHIiwgImluZm8iKQ0KDQogICAgaWYgbl9pbWFnZXMgPCAyOg0KICAgICAgICBsb2coIuWPquacieS4gOW8oOWbvueJh++8jOaXoOmcgOWOu+mHjSIsICJ3YXJuaW5nIikNCiAgICAgICAgcmV0dXJuIGRmLCAwDQoNCiAgICAjIOaehOW7uuavj+W8oOWbvueJh+eahOajgOa1i+ahhue0ouW8lQ0KICAgIGltZ19ib3hlcyA9IHt9DQogICAgaW1nX2luZGljZXMgPSB7fQ0KICAgIGZvciBpbWdfcGF0aCBpbiBpbWdfcGF0aHM6DQogICAgICAgIHN1YiA9IGRmW2RmWydpbWdfaWQnXSA9PSBpbWdfcGF0aF0NCiAgICAgICAgYm94ZXMgPSBzdWJbWyd4bWluJywgJ3ltaW4nLCAneG1heCcsICd5bWF4J11dLnZhbHVlcy50b2xpc3QoKQ0KICAgICAgICBpbmRpY2VzID0gc3ViLmluZGV4LnRvbGlzdCgpDQogICAgICAgIGltZ19ib3hlc1tpbWdfcGF0aF0gPSBib3hlcw0KICAgICAgICBpbWdfaW5kaWNlc1tpbWdfcGF0aF0gPSBpbmRpY2VzDQoNCiAgICAjIOmcgOimgeenu+mZpOeahCBnbG9iaW5mbyDooYzntKLlvJUNCiAgICByZW1vdmVkX2luZGljZXMgPSBzZXQoKQ0KDQogICAgIyDnlJ/miJDlm77niYflr7nvvJphZGphY2VudF9vbmx5IOS7heavlOi+g+ebuOmCu+WbvueJh++8jOWQpuWImeWFqOaOkuWIlw0KICAgIGlmIGFkamFjZW50X29ubHk6DQogICAgICAgIHBhaXJzID0gWyhpbWdfcGF0aHNbaV0sIGltZ19wYXRoc1tpICsgMV0pIGZvciBpIGluIHJhbmdlKG5faW1hZ2VzIC0gMSldDQogICAgICAgIHRvdGFsX3BhaXJzID0gbGVuKHBhaXJzKQ0KICAgICAgICBsb2coZiLpgrvmjqXmqKHlvI/vvJrmgLvlhbEge3RvdGFsX3BhaXJzfSDlr7nlm77niYfpnIDopoHmr5TovoMiLCAiaW5mbyIpDQogICAgZWxzZToNCiAgICAgICAgcGFpcnMgPSBsaXN0KGNvbWJpbmF0aW9ucyhpbWdfcGF0aHMsIDIpKQ0KICAgICAgICB0b3RhbF9wYWlycyA9IGxlbihwYWlycykNCiAgICAgICAgbG9nKGYi5YWo5o6S5YiX5qih5byP77ya5oC75YWxIHt0b3RhbF9wYWlyc30g5a+55Zu+54mH6ZyA6KaB5q+U6L6DIiwgImluZm8iKQ0KDQogICAgIyBTSUZUIOeJueW+gee8k+WtmO+8muavj+W8oOWbvueJh+WPquiuoeeul+S4gOasoSBTSUZUDQogICAgc2lmdF9jYWNoZSA9IHt9DQogICAgcGFpcl9jb3VudCA9IDANCg0KICAgIGZvciBpbWdfYSwgaW1nX2IgaW4gcGFpcnM6DQogICAgICAgIHBhaXJfY291bnQgKz0gMQ0KICAgICAgICBpZiBwcm9ncmVzc19jYWxsYmFjazoNCiAgICAgICAgICAgIHByb2dyZXNzX2NhbGxiYWNrKHBhaXJfY291bnQsIHRvdGFsX3BhaXJzKQ0KDQogICAgICAgICMg5bCd6K+V6K6h566X5Y2V5bqU5oCn55+p6Zi177yI5L2/55So57yT5a2Y55qE54m55b6B77yJDQogICAgICAgIEgsIG5fbWF0Y2hlcyA9IGNvbXB1dGVfaG9tb2dyYXBoeShpbWdfYSwgaW1nX2IsIG1pbl9tYXRjaGVzPW1pbl9tYXRjaGVzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lmdF9mZWF0dXJlc19jYWNoZT1zaWZ0X2NhY2hlKQ0KDQogICAgICAgIGJveGVzX2EgPSBpbWdfYm94ZXNbaW1nX2FdDQogICAgICAgIGluZGljZXNfYSA9IGltZ19pbmRpY2VzW2ltZ19hXQ0KICAgICAgICBib3hlc19iID0gaW1nX2JveGVzW2ltZ19iXQ0KICAgICAgICBpbmRpY2VzX2IgPSBpbWdfaW5kaWNlc1tpbWdfYl0NCg0KICAgICAgICBpZiBIIGlzIG5vdCBOb25lOg0KICAgICAgICAgICAgIyDlm77niYfmnInph43lj6Ag4oaSIOWwhiBpbWdfYiDnmoTmoYblj5jmjaLliLAgaW1nX2Eg5Z2Q5qCH57O7DQogICAgICAgICAgICBib3hlc19iX3RyYW5zZm9ybWVkID0gdHJhbnNmb3JtX2JveGVzKGJveGVzX2IsIEgpDQoNCiAgICAgICAgICAgIGxvZyhmIuWbvueJh+WvuSBbe29zLnBhdGguYmFzZW5hbWUoaW1nX2EpfSDihpQge29zLnBhdGguYmFzZW5hbWUoaW1nX2IpfV06ICINCiAgICAgICAgICAgICAgICBmIuWMuemFjSB7bl9tYXRjaGVzfSDkuKrnibnlvoHngrnvvIzov5vooYznqbrpl7Tljrvph40iLCAiaW5mbyIpDQoNCiAgICAgICAgICAgICMg6I635Y+W6Z2i56ev5YiX77yI5aaC5p6c5a2Y5Zyo77yJDQogICAgICAgICAgICBoYXNfc3VyZmFjZSA9ICdzdXJmYWNlJyBpbiBkZi5jb2x1bW5zDQoNCiAgICAgICAgICAgIGZvciBpLCBib3hfYSBpbiBlbnVtZXJhdGUoYm94ZXNfYSk6DQogICAgICAgICAgICAgICAgZm9yIGosIGJveF9iX3QgaW4gZW51bWVyYXRlKGJveGVzX2JfdHJhbnNmb3JtZWQpOg0KICAgICAgICAgICAgICAgICAgICBpb3UgPSBjb21wdXRlX2lvdShib3hfYSwgYm94X2JfdCkNCg0KICAgICAgICAgICAgICAgICAgICBpZiBpb3UgPCBpb3VfdGhyZXNob2xkOg0KICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUNCg0KICAgICAgICAgICAgICAgICAgICAjIOmdouenr+mqjOivge+8iOWPr+mAie+8iQ0KICAgICAgICAgICAgICAgICAgICBpZiBoYXNfc3VyZmFjZToNCiAgICAgICAgICAgICAgICAgICAgICAgIGFyZWFfYSA9IGRmLmxvY1tpbmRpY2VzX2FbaV0sICdzdXJmYWNlJ10NCiAgICAgICAgICAgICAgICAgICAgICAgIGFyZWFfYiA9IGRmLmxvY1tpbmRpY2VzX2Jbal0sICdzdXJmYWNlJ10NCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIG5vdCAocGQuaXNuYShhcmVhX2EpIG9yIHBkLmlzbmEoYXJlYV9iKSk6DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2ltID0gYXJlYV9zaW1pbGFyaXR5KGFyZWFfYSwgYXJlYV9iKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIHNpbSA8IGFyZWFfdGhyZXNob2xkOg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZSAgIyDpnaLnp6/lt67lvILlpKfvvIzkuI3mmK/lkIzkuIDlraLlm4oNCg0KICAgICAgICAgICAgICAgICAgICAjIOWIpOWumuS4uumHjeWkje+8jOenu+mZpCBpbWdfYiDkuK3nva7kv6HluqbovoPkvY7nmoTpgqPkuKoNCiAgICAgICAgICAgICAgICAgICAgY29uZl9hID0gZGYubG9jW2luZGljZXNfYVtpXSwgJ2NvbmZpZGVuY2UnXQ0KICAgICAgICAgICAgICAgICAgICBjb25mX2IgPSBkZi5sb2NbaW5kaWNlc19iW2pdLCAnY29uZmlkZW5jZSddDQoNCiAgICAgICAgICAgICAgICAgICAgaWYgY29uZl9hID49IGNvbmZfYjoNCiAgICAgICAgICAgICAgICAgICAgICAgIHJlbW92ZWRfaW5kaWNlcy5hZGQoaW5kaWNlc19iW2pdKQ0KICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGYiICDihpIg5Y676YeNOiB7b3MucGF0aC5iYXNlbmFtZShpbWdfYil9IG9iamVjdF9pZD17ZGYubG9jW2luZGljZXNfYltqXSwnb2JqZWN0X2lkJ119ICINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmIihJb1U9e2lvdTouM2Z9LCDkv53nlZl7b3MucGF0aC5iYXNlbmFtZShpbWdfYSl955qE5qOA5rWLKSIsICJpbmZvIikNCiAgICAgICAgICAgICAgICAgICAgZWxzZToNCiAgICAgICAgICAgICAgICAgICAgICAgIHJlbW92ZWRfaW5kaWNlcy5hZGQoaW5kaWNlc19hW2ldKQ0KICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGYiICDihpIg5Y676YeNOiB7b3MucGF0aC5iYXNlbmFtZShpbWdfYSl9IG9iamVjdF9pZD17ZGYubG9jW2luZGljZXNfYVtpXSwnb2JqZWN0X2lkJ119ICINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmIihJb1U9e2lvdTouM2Z9LCDkv53nlZl7b3MucGF0aC5iYXNlbmFtZShpbWdfYil955qE5qOA5rWLKSIsICJpbmZvIikNCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgICMg5peg6YeN5Y+g5oiW54m55b6B5LiN6LazDQogICAgICAgICAgICBsb2coZiLlm77niYflr7kgW3tvcy5wYXRoLmJhc2VuYW1lKGltZ19hKX0g4oaUIHtvcy5wYXRoLmJhc2VuYW1lKGltZ19iKX1dOiAiDQogICAgICAgICAgICAgICAgZiLku4Uge25fbWF0Y2hlc30g5Liq54m55b6B54K5IOKGkiDot7Pov4fnqbrpl7TphY3lh4YiLCAid2FybmluZyIpDQoNCiAgICAjIOaehOW7uuWOu+mHjeWQjueahCBEYXRhRnJhbWUNCiAgICBkZl9jbGVhbiA9IGRmLmRyb3AoaW5kZXg9bGlzdChyZW1vdmVkX2luZGljZXMpKS5yZXNldF9pbmRleChkcm9wPVRydWUpDQoNCiAgICByZW1vdmVkX2NvdW50ID0gbGVuKHJlbW92ZWRfaW5kaWNlcykNCiAgICBsb2coZiLljrvph43lrozmiJDvvJrnp7vpmaQge3JlbW92ZWRfY291bnR9IOS4qumHjeWkjeajgOa1i++8jOS/neeVmSB7bGVuKGRmX2NsZWFuKX0g5Liq55uu5qCHIiwgInN1Y2Nlc3MiKQ0KDQogICAgIyDkv53lrZjnu5PmnpwNCiAgICBpZiBvdXRwdXRfZGlyIGlzIE5vbmU6DQogICAgICAgIG91dHB1dF9kaXIgPSBvcy5wYXRoLmRpcm5hbWUoZ2xvYmluZm9fcGF0aCkNCg0KICAgICMg5L+d5a2Y5Y676YeN5ZCO55qEIGdsb2JpbmZvDQogICAgYmFzZV9uYW1lID0gb3MucGF0aC5iYXNlbmFtZShnbG9iaW5mb19wYXRoKS5yZXBsYWNlKCcuY3N2JywgJycpDQogICAgZGVkdXBfZ2xvYmluZm9fcGF0aCA9IG9zLnBhdGguam9pbihvdXRwdXRfZGlyLCBmIntiYXNlX25hbWV9X2RlZHVwLmNzdiIpDQogICAgZGZfY2xlYW4udG9fY3N2KGRlZHVwX2dsb2JpbmZvX3BhdGgsIGluZGV4PUZhbHNlKQ0KICAgIGxvZyhmIuWOu+mHjee7k+aenOW3suS/neWtmDoge2RlZHVwX2dsb2JpbmZvX3BhdGh9IiwgInN1Y2Nlc3MiKQ0KDQogICAgIyDph43mlrDnlJ/miJAgc3VtbWFyeQ0KICAgIGZyb20gbmVtYWNvdW50ZXIuY29tbW9uIGltcG9ydCBjcmVhdGVfc3VtbWFyeV90YWJsZQ0KICAgIHByb2plY3RfaWQgPSBvcy5wYXRoLmJhc2VuYW1lKG91dHB1dF9kaXIpDQogICAgZGZfc3VtbWFyeSA9IGNyZWF0ZV9zdW1tYXJ5X3RhYmxlKGRmX2NsZWFuLCBwcm9qZWN0X2lkKQ0KICAgIGRlZHVwX3N1bW1hcnlfcGF0aCA9IG9zLnBhdGguam9pbihvdXRwdXRfZGlyLCBmIntwcm9qZWN0X2lkfV9zdW1tYXJ5X2RlZHVwLmNzdiIpDQogICAgZGZfc3VtbWFyeS50b19jc3YoZGVkdXBfc3VtbWFyeV9wYXRoLCBpbmRleD1GYWxzZSkNCiAgICBsb2coZiLljrvph43lkI7nu5/orqHlt7Lkv53lrZg6IHtkZWR1cF9zdW1tYXJ5X3BhdGh9IiwgInN1Y2Nlc3MiKQ0KDQogICAgIyDnlJ/miJDljrvph43miqXlkYoNCiAgICByZXBvcnRfcGF0aCA9IG9zLnBhdGguam9pbihvdXRwdXRfZGlyLCAiZGVkdXBsaWNhdGlvbl9yZXBvcnQudHh0IikNCiAgICB3aXRoIG9wZW4ocmVwb3J0X3BhdGgsICd3JywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZjoNCiAgICAgICAgZi53cml0ZSgiPSIgKiA2MCArICJcbiIpDQogICAgICAgIGYud3JpdGUoIiAgIFBDTkNvdW50ZXIg6Leo5Zu+54mH5a2i5ZuK5Y676YeN5oql5ZGKXG4iKQ0KICAgICAgICBmLndyaXRlKCI9IiAqIDYwICsgIlxuXG4iKQ0KICAgICAgICBmLndyaXRlKGYi5Zu+54mH5oC75pWwOiAgICAgICAge25faW1hZ2VzfVxuIikNCiAgICAgICAgZi53cml0ZShmIuWOn+Wni+ajgOa1i+ebruagh+aVsDogIHtsZW4oZGYpfVxuIikNCiAgICAgICAgZi53cml0ZShmIuenu+mZpOmHjeWkjeebruagh+aVsDogIHtyZW1vdmVkX2NvdW50fVxuIikNCiAgICAgICAgZi53cml0ZShmIuWOu+mHjeWQjuebruagh+aVsDogICAge2xlbihkZl9jbGVhbil9XG4iKQ0KICAgICAgICBmLndyaXRlKGYi5Y676YeN546HOiAgICAgICAgICB7cmVtb3ZlZF9jb3VudC9sZW4oZGYpKjEwMDouMWZ9JVxuIiBpZiBsZW4oZGYpID4gMCBlbHNlICLljrvph43njoc6IE4vQVxuIikNCiAgICAgICAgZi53cml0ZShmIklvVSDpmIjlgLw6ICAgICAgICB7aW91X3RocmVzaG9sZH1cbiIpDQogICAgICAgIGlmICdzdXJmYWNlJyBpbiBkZi5jb2x1bW5zOg0KICAgICAgICAgICAgZi53cml0ZShmIumdouenr+ebuOS8vOW6pumYiOWAvDogIHthcmVhX3RocmVzaG9sZH1cbiIpDQogICAgICAgIGYud3JpdGUoZiLmnIDlsI/ljLnphY3ngrnmlbA6ICAgIHttaW5fbWF0Y2hlc31cbiIpDQogICAgICAgIGYud3JpdGUoZiJcbiIpDQoNCiAgICAgICAgIyDmjInnsbvliKvnu5/orqENCiAgICAgICAgaWYgJ2NsYXNzJyBpbiBkZi5jb2x1bW5zOg0KICAgICAgICAgICAgb3JpZ19jbGFzczAgPSAoZGZbJ2NsYXNzJ10gPT0gMCkuc3VtKCkNCiAgICAgICAgICAgIG9yaWdfY2xhc3MxID0gKGRmWydjbGFzcyddID09IDEpLnN1bSgpDQogICAgICAgICAgICBjbGVhbl9jbGFzczAgPSAoZGZfY2xlYW5bJ2NsYXNzJ10gPT0gMCkuc3VtKCkNCiAgICAgICAgICAgIGNsZWFuX2NsYXNzMSA9IChkZl9jbGVhblsnY2xhc3MnXSA9PSAxKS5zdW0oKQ0KICAgICAgICAgICAgZi53cml0ZSgi57G75Yir57uf6K6hOlxuIikNCiAgICAgICAgICAgIGYud3JpdGUoZiIgIOa0u+WtouWbijoge29yaWdfY2xhc3MwfSDihpIge2NsZWFuX2NsYXNzMH0gKOenu+mZpCB7b3JpZ19jbGFzczAtY2xlYW5fY2xhc3MwfSlcbiIpDQogICAgICAgICAgICBmLndyaXRlKGYiICDmrbvlraLlm4o6IHtvcmlnX2NsYXNzMX0g4oaSIHtjbGVhbl9jbGFzczF9ICjnp7vpmaQge29yaWdfY2xhc3MxLWNsZWFuX2NsYXNzMX0pXG4iKQ0KDQogICAgbG9nKGYi5Y676YeN5oql5ZGK5bey5L+d5a2YOiB7cmVwb3J0X3BhdGh9IiwgInN1Y2Nlc3MiKQ0KDQogICAgcmV0dXJuIGRmX2NsZWFuLCByZW1vdmVkX2NvdW50DQo=
+"""
+孢囊线虫跨图片去重模块 (Cross-Image Cyst Deduplication)
+
+原理：
+    利用 SIFT 特征点匹配 + 单应性矩阵，将多张有重叠区域的图片对齐到同一坐标系，
+    然后通过计算边界框的 IoU (Intersection over Union) 来识别重复检测的孢囊。
+
+适用条件：
+    1. 相邻图片之间存在一定重叠区域（推荐 >15% 重叠）
+    2. 图片内容纹理丰富，能够提取足够的特征点（>10个匹配点）
+    3. 对于特征点不足的图片对，自动回退到 ROI 模板匹配
+
+主要函数：
+    run_deduplication(globinfo_path, output_dir, iou_threshold=0.3, min_matches=10)
+"""
+
+import cv2
+import numpy as np
+import pandas as pd
+import os
+from collections import defaultdict
+from itertools import combinations
+
+
+# ==============================================================================
+# 1. 图像配准 —— 计算两张图片之间的空间变换关系
+# ==============================================================================
+
+def _get_sift_features(img_path, cache=None):
+    """
+    获取或缓存图像的 SIFT 特征（关键点 + 描述子）。
+
+    参数
+    ----------
+    img_path : str
+        图片路径
+    cache : dict, optional
+        特征缓存字典，key=img_path, value=(keypoints, descriptors)
+
+    返回
+    -------
+    (keypoints, descriptors) 或 (None, None)
+    """
+    if cache is not None and img_path in cache:
+        return cache[img_path]
+
+    img = cv2.imdecode(np.fromfile(img_path, dtype=np.uint8), cv2.IMREAD_GRAYSCALE)
+    if img is None:
+        result = (None, None)
+    else:
+        sift = cv2.SIFT_create()
+        result = sift.detectAndCompute(img, None)
+
+    if cache is not None:
+        cache[img_path] = result
+
+    return result
+
+
+def compute_homography(img1_path, img2_path, min_matches=10, sift_features_cache=None):
+    """
+    使用 SIFT + FLANN + RANSAC 计算两图之间的单应性矩阵。
+
+    参数
+    ----------
+    img1_path, img2_path : str
+        两张图片的文件路径
+    min_matches : int
+        最小匹配特征点数量，低于此值认为图片间无重叠
+    sift_features_cache : dict, optional
+        SIFT 特征缓存，避免重复计算同一图片的特征
+
+    返回
+    -------
+    H : np.ndarray (3x3) 或 None
+        单应性矩阵，将 img2 坐标映射到 img1 坐标系。
+        None 表示配准失败（无重叠或特征不足）
+    match_count : int
+        匹配的特征点数量
+    """
+    kp1, des1 = _get_sift_features(img1_path, sift_features_cache)
+    kp2, des2 = _get_sift_features(img2_path, sift_features_cache)
+
+    if kp1 is None or kp2 is None or des1 is None or des2 is None or len(des1) < 2 or len(des2) < 2:
+        return None, 0
+
+    # FLANN 匹配器（KD-Tree，适合 SIFT 浮点描述子）
+    FLANN_INDEX_KDTREE = 1
+    index_params = dict(algorithm=FLANN_INDEX_KDTREE, trees=5)
+    search_params = dict(checks=50)
+    flann = cv2.FlannBasedMatcher(index_params, search_params)
+
+    matches = flann.knnMatch(des1, des2, k=2)
+
+    # Lowe's ratio test 过滤错误匹配
+    good_matches = []
+    for m, n in matches:
+        if m.distance < 0.75 * n.distance:
+            good_matches.append(m)
+
+    if len(good_matches) < min_matches:
+        return None, len(good_matches)
+
+    # 提取匹配点坐标
+    src_pts = np.float32([kp1[m.queryIdx].pt for m in good_matches]).reshape(-1, 1, 2)
+    dst_pts = np.float32([kp2[m.trainIdx].pt for m in good_matches]).reshape(-1, 1, 2)
+
+    # RANSAC 鲁棒估计单应性矩阵
+    H, mask = cv2.findHomography(dst_pts, src_pts, cv2.RANSAC, 5.0)
+
+    return H, len(good_matches)
+
+
+# ==============================================================================
+# 2. 边界框变换 —— 将检测框投影到统一的参考坐标系
+# ==============================================================================
+
+def transform_boxes(boxes, H):
+    """
+    使用单应性矩阵将一组边界框从图片B坐标系变换到图片A坐标系。
+
+    参数
+    ----------
+    boxes : list of [xmin, ymin, xmax, ymax]
+    H : np.ndarray (3x3)
+        单应性矩阵
+
+    返回
+    -------
+    transformed : list of [xmin, ymin, xmax, ymax]
+    """
+    if H is None:
+        return boxes
+
+    transformed = []
+    for box in boxes:
+        xmin, ymin, xmax, ymax = box
+        # 变换四个角点
+        corners = np.float32([
+            [xmin, ymin],
+            [xmax, ymin],
+            [xmax, ymax],
+            [xmin, ymax]
+        ]).reshape(-1, 1, 2)
+
+        projected = cv2.perspectiveTransform(corners, H).reshape(-1, 2)
+
+        new_xmin = int(np.min(projected[:, 0]))
+        new_ymin = int(np.min(projected[:, 1]))
+        new_xmax = int(np.max(projected[:, 0]))
+        new_ymax = int(np.max(projected[:, 1]))
+
+        transformed.append([new_xmin, new_ymin, new_xmax, new_ymax])
+
+    return transformed
+
+
+# ==============================================================================
+# 3. IoU 计算 —— 判断两个框是否指向同一个孢囊
+# ==============================================================================
+
+def compute_iou(box_a, box_b):
+    """
+    计算两个边界框的 IoU (Intersection over Union)。
+    """
+    xa1, ya1, xa2, ya2 = box_a
+    xb1, yb1, xb2, yb2 = box_b
+
+    # 交集区域
+    xi1 = max(xa1, xb1)
+    yi1 = max(ya1, yb1)
+    xi2 = min(xa2, xb2)
+    yi2 = min(ya2, yb2)
+
+    inter_w = max(0, xi2 - xi1)
+    inter_h = max(0, yi2 - yi1)
+    inter_area = inter_w * inter_h
+
+    # 各自面积
+    area_a = (xa2 - xa1) * (ya2 - ya1)
+    area_b = (xb2 - xb1) * (yb2 - yb1)
+    union_area = area_a + area_b - inter_area
+
+    if union_area <= 0:
+        return 0.0
+
+    return inter_area / union_area
+
+
+# ==============================================================================
+# 4. 面积验证 —— 补充校验（同一孢囊在不同图片中面积应相近）
+# ==============================================================================
+
+def area_similarity(area1, area2):
+    """
+    返回两个面积值的相似度（0~1，1表示完全相同）。
+    使用相对差异的补数。
+    """
+    if area1 <= 0 or area2 <= 0:
+        return 0.0
+    ratio = min(area1, area2) / max(area1, area2)
+    return ratio  # ratio 在 (0, 1] 之间，越大越相似
+
+
+# ==============================================================================
+# 5. 主去重流程
+# ==============================================================================
+
+def run_deduplication(globinfo_path, output_dir=None, iou_threshold=0.3,
+                      area_threshold=0.5, min_matches=10, progress_callback=None,
+                      log_callback=None, adjacent_only=True):
+    """
+    对检测结果进行跨图片孢囊去重。
+
+    参数
+    ----------
+    globinfo_path : str
+        globinfo.csv 文件路径（包含所有图片的检测结果）
+    output_dir : str, optional
+        输出目录。默认覆盖原文件所在目录。
+    iou_threshold : float
+        IoU 阈值，高于此值的两个框视为同一孢囊（默认 0.3）
+    area_threshold : float
+        面积相似度阈值（默认 0.5）
+    min_matches : int
+        SIFT 特征点匹配的最小数量（默认 10）
+    progress_callback : callable, optional
+        进度回调 (current, total)
+    log_callback : callable, optional
+        日志回调 (message, log_type)
+    adjacent_only : bool
+        如果为 True，仅比较排序后相邻的图片对（O(N) 而非 O(N²)）。
+        适用于顺序拍摄、相邻有重叠的场景。默认 True。
+
+    返回
+    -------
+    df_clean : pd.DataFrame
+        去重后的 DataFrame
+    removed_count : int
+        被移除的重复检测数量
+    """
+    def log(msg, log_type="info"):
+        if log_callback:
+            log_callback(msg, log_type)
+        else:
+            print(f"[去重] {msg}")
+
+    # 读取数据
+    df = pd.read_csv(globinfo_path)
+    img_paths = sorted(df['img_id'].unique())
+    n_images = len(img_paths)
+
+    log(f"开始去重：共 {n_images} 张图片，{len(df)} 个检测目标", "info")
+
+    if n_images < 2:
+        log("只有一张图片，无需去重", "warning")
+        return df, 0
+
+    # 构建每张图片的检测框索引
+    img_boxes = {}
+    img_indices = {}
+    for img_path in img_paths:
+        sub = df[df['img_id'] == img_path]
+        boxes = sub[['xmin', 'ymin', 'xmax', 'ymax']].values.tolist()
+        indices = sub.index.tolist()
+        img_boxes[img_path] = boxes
+        img_indices[img_path] = indices
+
+    # 需要移除的 globinfo 行索引
+    removed_indices = set()
+
+    # 生成图片对：adjacent_only 仅比较相邻图片，否则全排列
+    if adjacent_only:
+        pairs = [(img_paths[i], img_paths[i + 1]) for i in range(n_images - 1)]
+        total_pairs = len(pairs)
+        log(f"邻接模式：总共 {total_pairs} 对图片需要比较", "info")
+    else:
+        pairs = list(combinations(img_paths, 2))
+        total_pairs = len(pairs)
+        log(f"全排列模式：总共 {total_pairs} 对图片需要比较", "info")
+
+    # SIFT 特征缓存：每张图片只计算一次 SIFT
+    sift_cache = {}
+    pair_count = 0
+
+    for img_a, img_b in pairs:
+        pair_count += 1
+        if progress_callback:
+            progress_callback(pair_count, total_pairs)
+
+        # 尝试计算单应性矩阵（使用缓存的特征）
+        H, n_matches = compute_homography(img_a, img_b, min_matches=min_matches,
+                                          sift_features_cache=sift_cache)
+
+        boxes_a = img_boxes[img_a]
+        indices_a = img_indices[img_a]
+        boxes_b = img_boxes[img_b]
+        indices_b = img_indices[img_b]
+
+        if H is not None:
+            # 图片有重叠 → 将 img_b 的框变换到 img_a 坐标系
+            boxes_b_transformed = transform_boxes(boxes_b, H)
+
+            log(f"图片对 [{os.path.basename(img_a)} ↔ {os.path.basename(img_b)}]: "
+                f"匹配 {n_matches} 个特征点，进行空间去重", "info")
+
+            # 获取面积列（如果存在）
+            has_surface = 'surface' in df.columns
+
+            for i, box_a in enumerate(boxes_a):
+                for j, box_b_t in enumerate(boxes_b_transformed):
+                    iou = compute_iou(box_a, box_b_t)
+
+                    if iou < iou_threshold:
+                        continue
+
+                    # 面积验证（可选）
+                    if has_surface:
+                        area_a = df.loc[indices_a[i], 'surface']
+                        area_b = df.loc[indices_b[j], 'surface']
+                        if not (pd.isna(area_a) or pd.isna(area_b)):
+                            sim = area_similarity(area_a, area_b)
+                            if sim < area_threshold:
+                                continue  # 面积差异大，不是同一孢囊
+
+                    # 判定为重复，移除 img_b 中置信度较低的那个
+                    conf_a = df.loc[indices_a[i], 'confidence']
+                    conf_b = df.loc[indices_b[j], 'confidence']
+
+                    if conf_a >= conf_b:
+                        removed_indices.add(indices_b[j])
+                        log(f"  → 去重: {os.path.basename(img_b)} object_id={df.loc[indices_b[j],'object_id']} "
+                            f"(IoU={iou:.3f}, 保留{os.path.basename(img_a)}的检测)", "info")
+                    else:
+                        removed_indices.add(indices_a[i])
+                        log(f"  → 去重: {os.path.basename(img_a)} object_id={df.loc[indices_a[i],'object_id']} "
+                            f"(IoU={iou:.3f}, 保留{os.path.basename(img_b)}的检测)", "info")
+        else:
+            # 无重叠或特征不足
+            log(f"图片对 [{os.path.basename(img_a)} ↔ {os.path.basename(img_b)}]: "
+                f"仅 {n_matches} 个特征点 → 跳过空间配准", "warning")
+
+    # 构建去重后的 DataFrame
+    df_clean = df.drop(index=list(removed_indices)).reset_index(drop=True)
+
+    removed_count = len(removed_indices)
+    log(f"去重完成：移除 {removed_count} 个重复检测，保留 {len(df_clean)} 个目标", "success")
+
+    # 保存结果
+    if output_dir is None:
+        output_dir = os.path.dirname(globinfo_path)
+
+    # 保存去重后的 globinfo
+    base_name = os.path.basename(globinfo_path).replace('.csv', '')
+    dedup_globinfo_path = os.path.join(output_dir, f"{base_name}_dedup.csv")
+    df_clean.to_csv(dedup_globinfo_path, index=False)
+    log(f"去重结果已保存: {dedup_globinfo_path}", "success")
+
+    # 重新生成 summary
+    from nemacounter.common import create_summary_table
+    project_id = os.path.basename(output_dir)
+    df_summary = create_summary_table(df_clean, project_id)
+    dedup_summary_path = os.path.join(output_dir, f"{project_id}_summary_dedup.csv")
+    df_summary.to_csv(dedup_summary_path, index=False)
+    log(f"去重后统计已保存: {dedup_summary_path}", "success")
+
+    # 生成去重报告
+    report_path = os.path.join(output_dir, "deduplication_report.txt")
+    with open(report_path, 'w', encoding='utf-8') as f:
+        f.write("=" * 60 + "\n")
+        f.write("   PCNCounter 跨图片孢囊去重报告\n")
+        f.write("=" * 60 + "\n\n")
+        f.write(f"图片总数:        {n_images}\n")
+        f.write(f"原始检测目标数:  {len(df)}\n")
+        f.write(f"移除重复目标数:  {removed_count}\n")
+        f.write(f"去重后目标数:    {len(df_clean)}\n")
+        f.write(f"去重率:          {removed_count/len(df)*100:.1f}%\n" if len(df) > 0 else "去重率: N/A\n")
+        f.write(f"IoU 阈值:        {iou_threshold}\n")
+        if 'surface' in df.columns:
+            f.write(f"面积相似度阈值:  {area_threshold}\n")
+        f.write(f"最小匹配点数:    {min_matches}\n")
+        f.write(f"\n")
+
+        # 按类别统计
+        if 'class' in df.columns:
+            orig_class0 = (df['class'] == 0).sum()
+            orig_class1 = (df['class'] == 1).sum()
+            clean_class0 = (df_clean['class'] == 0).sum()
+            clean_class1 = (df_clean['class'] == 1).sum()
+            f.write("类别统计:\n")
+            f.write(f"  活孢囊: {orig_class0} → {clean_class0} (移除 {orig_class0-clean_class0})\n")
+            f.write(f"  死孢囊: {orig_class1} → {clean_class1} (移除 {orig_class1-clean_class1})\n")
+
+    log(f"去重报告已保存: {report_path}", "success")
+
+    return df_clean, removed_count
