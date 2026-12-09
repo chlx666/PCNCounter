@@ -49,7 +49,7 @@ pip install -r requirements_linux.txt
 ## Running the Software
 
 ```bash
-python Nemacounter_gui.py
+python PCNCounter_gui.py
 ```
 
 ## GUI Usage

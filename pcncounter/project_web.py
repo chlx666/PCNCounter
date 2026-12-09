@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 import pandas as pd
 
-import nemacounter.common as common
+import pcncounter.common as common
 
 
 def get_base_path():
@@ -64,7 +64,7 @@ def unique_project_dir(base_path, project_name):
 
 def _icon_source_paths(base_path):
     """按优先级收集 conf 下的图标来源"""
-    names = ('icon.ico', 'iconnemacounter .ico',
+    names = ('icon.ico', 'iconpcncounter.ico',
              'Snipaste_2026-05-19_11-08-20.jpg')
     paths = []
     if getattr(sys, 'frozen', False):

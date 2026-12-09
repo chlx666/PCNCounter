@@ -1,7 +1,7 @@
 
 
-from nemacounter.argsparsers import segmentation_argument_parser
-from nemacounter.segmentation import segmentation_workflow
+from pcncounter.argsparsers import segmentation_argument_parser
+from pcncounter.segmentation import segmentation_workflow
 
 
     

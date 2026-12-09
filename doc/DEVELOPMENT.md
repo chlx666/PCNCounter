@@ -15,7 +15,7 @@ pip install -r requirements_windows.txt   # Windows
 # 或 pip install -r requirements_linux.txt
 ```
 
-本项目实际使用的 Conda 环境名为 `Nemacounter`，与文档中的 `PCNCounter` 完全等价，二者都只要求 Python 3.10。
+本项目实际使用的 Conda 环境名为 `PCNCounter`，与文档中的 `PCNCounter` 完全等价，二者都只要求 Python 3.10。
 
 ### 1.2 模型文件
 
@@ -31,7 +31,7 @@ pip install -r requirements_windows.txt   # Windows
 
 ## 2. 代码组织约定
 
-- 算法与业务流程放入 `nemacounter/`，GUI 入口只保留 `Nemacounter_gui.py`。
+- 算法与业务流程放入 `pcncounter/`，GUI 入口只保留 `PCNCounter_gui.py`。
 - 耗时操作通过 `progress_callback` / `log_callback` 回传进度，避免阻塞界面。
 - 文件路径统一走 `common.imread_unicode()` / `imwrite_unicode()` 以支持中文路径。
 - 资源路径统一走 `resource_path()`，兼容开发目录与打包后的 `_internal/`。
@@ -44,7 +44,7 @@ pip install -r requirements_windows.txt   # Windows
 ### 3.1 语法检查
 
 ```bash
-python -m py_compile Nemacounter_gui.py nemacounter/*.py build.py
+python -m py_compile PCNCounter_gui.py pcncounter/*.py build.py
 ```
 
 ### 3.2 核心逻辑回归
@@ -55,7 +55,7 @@ python -m py_compile Nemacounter_gui.py nemacounter/*.py build.py
 import os, sys, tempfile
 import pandas as pd
 sys.path.insert(0, os.getcwd())
-import nemacounter.project_web as pw
+import pcncounter.project_web as pw
 
 base = tempfile.mkdtemp(prefix='pcn_test_')
 ginfo = os.path.join(base, 'a_globinfo.csv')
@@ -87,7 +87,7 @@ python build.py
 ```
 
 - `build.py` 会先调用 `ensure_app_icon()`，从 `conf/` 下的图片重建 `conf/icon.ico`。
-- PyInstaller 配置在 `Nemacounter_gui.spec`，通过 `collect_all('nemacounter')` 自动包含新模块。
+- PyInstaller 配置在 `PCNCounter_gui.spec`，通过 `collect_all('pcncounter')` 自动包含新模块。
 - 产物在 `dist/PCNCounter/`，部署时必须整目录替换。
 
 **常见问题**：如果 PyInstaller 在 `COLLECT` 阶段删除旧 `dist/PCNCounter` 失败（例如 exe 仍在运行或目录被占用），先关闭程序，再将旧目录改名后重新构建。
@@ -110,12 +110,12 @@ python build.py
 
 ```bash
 git clone <仓库地址>
-cd NemaCounter-master
+cd PCNCounter
 conda activate PCNCounter
 git checkout -b feature/your-change
 
 # 修改代码与文档后
-python -m py_compile Nemacounter_gui.py nemacounter/*.py
+python -m py_compile PCNCounter_gui.py pcncounter/*.py
 git add .
 git commit -m "feat: 简短描述"
 git push origin feature/your-change

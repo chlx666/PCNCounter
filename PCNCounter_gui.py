@@ -16,17 +16,17 @@ import csv
 import torch
 import cv2
 import threading
-import nemacounter.utils as utils
-import nemacounter.common as common
-from nemacounter.detection import detection_workflow
-from nemacounter.edition import edition_workflow
-from nemacounter.segmentation import PCNCounterSegmentation, add_masks_on_image, create_multicolored_masks_image
-from nemacounter.deduplication import run_deduplication
-from nemacounter.retrain import (retrain_workflow, list_retrain_sessions,
+import pcncounter.utils as utils
+import pcncounter.common as common
+from pcncounter.detection import detection_workflow
+from pcncounter.edition import edition_workflow
+from pcncounter.segmentation import PCNCounterSegmentation, add_masks_on_image, create_multicolored_masks_image
+from pcncounter.deduplication import run_deduplication
+from pcncounter.retrain import (retrain_workflow, list_retrain_sessions,
                                   register_retrain_session)
-from nemacounter.overlay_labels import build_dataset_from_folder
-import nemacounter.project_web as project_web
-from nemacounter.evaluation import evaluate_globinfo
+from pcncounter.overlay_labels import build_dataset_from_folder
+import pcncounter.project_web as project_web
+from pcncounter.evaluation import evaluate_globinfo
 
 CTK.set_appearance_mode("Dark")
 CTK.set_default_color_theme("green")  # 明快的绿色主题
@@ -1879,7 +1879,7 @@ class PCNCounterGUI:
             messagebox.showwarning(self._('warning'), self._('eval_no_results'))
             return
         try:
-            from nemacounter.evaluation import evaluate_globinfo
+            from pcncounter.evaluation import evaluate_globinfo
             stats, report_path = evaluate_globinfo(
                 os.path.join(result_dir, globs[0]), gt, out_dir=result_dir)
             en = self.lang_var.get() == 'English'

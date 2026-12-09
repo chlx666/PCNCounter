@@ -16,7 +16,7 @@ def ensure_app_icon():
     """把 conf 下的图片规范成真正的 icon.ico，供 exe 和窗口复用"""
     target = os.path.join('conf', 'icon.ico')
     sources = (
-        os.path.join('conf', 'iconnemacounter .ico'),
+        os.path.join('conf', 'iconpcncounter.ico'),
         os.path.join('conf', 'Snipaste_2026-05-19_11-08-20.jpg'),
         target,
     )
@@ -79,8 +79,8 @@ def build_exe():
         print("正在安装 PyInstaller...")
         subprocess.check_call([PYTHON_EXE, "-m", "pip", "install", "pyinstaller"])
     
-    # 执行打包 - 使用 Nemacounter 环境的 Python
-    cmd = [PYTHON_EXE, "-m", "PyInstaller", "Nemacounter_gui.spec", "--clean"]
+    # 执行打包 - 使用 PCNCounter 环境的 Python
+    cmd = [PYTHON_EXE, "-m", "PyInstaller", "PCNCounter_gui.spec", "--clean"]
     print(f"执行命令: {' '.join(cmd)}")
     result = subprocess.run(cmd, capture_output=False)
     

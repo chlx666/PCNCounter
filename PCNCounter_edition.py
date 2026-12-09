@@ -1,5 +1,5 @@
-from nemacounter.argsparsers import edition_argument_parser
-from nemacounter.edition import edition_workflow
+from pcncounter.argsparsers import edition_argument_parser
+from pcncounter.edition import edition_workflow
 
 
 

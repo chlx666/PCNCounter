@@ -79,7 +79,7 @@ conda activate PCNCounter
 cd C:\Users\你的用户名\Desktop\PCNCounter
 
 # 4. 运行GUI
-python Nemacounter_gui.py
+python PCNCounter_gui.py
 ```
 
 ## 使用教程

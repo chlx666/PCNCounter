@@ -5,8 +5,8 @@ import numpy as np
 import pandas as pd
 from segment_anything import sam_model_registry, SamPredictor
 
-import nemacounter.utils as utils
-import nemacounter.common as common
+import pcncounter.utils as utils
+import pcncounter.common as common
 
 
 class PCNCounterSegmentation:

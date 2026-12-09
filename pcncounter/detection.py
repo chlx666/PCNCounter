@@ -4,8 +4,8 @@ import os
 import cv2
 import numpy as np
 import pandas as pd
-import nemacounter.utils as utils
-import nemacounter.common as common
+import pcncounter.utils as utils
+import pcncounter.common as common
 import sys
 
 def get_base_path():

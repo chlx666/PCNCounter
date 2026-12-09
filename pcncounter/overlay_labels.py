@@ -20,7 +20,7 @@ import random
 import shutil
 from datetime import datetime
 
-import nemacounter.common as common
+import pcncounter.common as common
 
 MIN_LEN = 10       # 组成一条边的最短连续像素数
 SIDE_MIN = 0.35    # 候选框四边覆盖率下限（过滤交叉配对产生的假框）

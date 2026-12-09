@@ -1,5 +1,5 @@
-from nemacounter.argsparsers import detection_argument_parser
-from nemacounter.detection import detection_workflow
+from pcncounter.argsparsers import detection_argument_parser
+from pcncounter.detection import detection_workflow
 
 
 if __name__=="__main__":

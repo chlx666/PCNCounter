@@ -357,7 +357,7 @@ def run_deduplication(globinfo_path, output_dir=None, iou_threshold=0.3,
     log(f"去重结果已保存: {dedup_globinfo_path}", "success")
 
     # 重新生成 summary
-    from nemacounter.common import create_summary_table
+    from pcncounter.common import create_summary_table
     project_id = os.path.basename(output_dir)
     df_summary = create_summary_table(df_clean, project_id)
     dedup_summary_path = os.path.join(output_dir, f"{project_id}_summary_dedup.csv")

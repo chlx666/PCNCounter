@@ -20,7 +20,7 @@ _hooks_dir = _os.path.join(_os.path.dirname(_os.path.abspath(SPECPATH)), 'hooks'
 # 收集关键包的所有内容
 customtkinter_datas, customtkinter_binaries, customtkinter_hiddenimports = collect_all('customtkinter')
 pil_datas, pil_binaries, pil_hiddenimports = collect_all('PIL')
-nemacounter_datas, nemacounter_binaries, nemacounter_hiddenimports = collect_all('nemacounter')
+pcncounter_datas, pcncounter_binaries, pcncounter_hiddenimports = collect_all('pcncounter')
 yolov5_datas, yolov5_binaries, yolov5_hiddenimports = collect_all('yolov5')
 segment_anything_datas, segment_anything_binaries, segment_anything_hiddenimports = collect_all('segment_anything')
 
@@ -32,14 +32,14 @@ segment_anything_submodules = collect_submodules('segment_anything')
 segment_anything_data_files = collect_data_files('segment_anything')
 
 a = Analysis(
-    ['Nemacounter_gui.py'],
+    ['PCNCounter_gui.py'],
     pathex=_site_packages,
     binaries=[],
     datas=[
         ('models', 'models'),
         ('conf', 'conf'),
         ('doc', 'doc'),
-    ] + customtkinter_datas + pil_datas + nemacounter_datas + yolov5_datas + yolov5_data_files + segment_anything_datas + segment_anything_data_files,
+    ] + customtkinter_datas + pil_datas + pcncounter_datas + yolov5_datas + yolov5_data_files + segment_anything_datas + segment_anything_data_files,
     hiddenimports=[
         'tkinter',
         'tkinter.ttk',
@@ -59,7 +59,7 @@ a = Analysis(
         'segment_anything',
         'setuptools',
         'pkg_resources',
-    ] + customtkinter_hiddenimports + customtkinter_submodules + pil_hiddenimports + nemacounter_hiddenimports + yolov5_hiddenimports + yolov5_submodules + segment_anything_hiddenimports + segment_anything_submodules,
+    ] + customtkinter_hiddenimports + customtkinter_submodules + pil_hiddenimports + pcncounter_hiddenimports + yolov5_hiddenimports + yolov5_submodules + segment_anything_hiddenimports + segment_anything_submodules,
     hookspath=[_hooks_dir],
     hooksconfig={},
     runtime_hooks=[],
@@ -93,7 +93,7 @@ exe = EXE(
 
 coll = COLLECT(
     exe,
-    a.binaries + customtkinter_binaries + pil_binaries + nemacounter_binaries + yolov5_binaries + segment_anything_binaries,
+    a.binaries + customtkinter_binaries + pil_binaries + pcncounter_binaries + yolov5_binaries + segment_anything_binaries,
     a.zipfiles,
     a.datas,
     strip=False,

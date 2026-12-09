@@ -8,18 +8,18 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     GUI 层 (Nemacounter_gui.py)              │
+│                     GUI 层 (PCNCounter_gui.py)              │
 │  主窗口 / 侧边栏设置 / 标签页(检测·编辑·再训练·分割·结果·文档) │
 └──────────────────────────┬──────────────────────────────────┘
                            │ 回调：progress_callback / log_callback
 ┌──────────────────────────▼──────────────────────────────────┐
-│                      业务层 (nemacounter/)                   │
+│                      业务层 (pcncounter/)                   │
 │  detection │ edition │ retrain │ segmentation │ deduplication│
 │  evaluation │ overlay_labels │ project_web                   │
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────▼──────────────────────────────────┐
-│                      工具层 (nemacounter/)                   │
+│                      工具层 (pcncounter/)                   │
 │  common (I/O·汇总表) │ utils (枚举·CPU) │ argsparsers (CLI)   │
 └──────────────────────────┬──────────────────────────────────┘
                            │
@@ -30,7 +30,7 @@
 
 **设计原则**
 
-- GUI 只负责交互与展示，不直接实现检测/训练算法；所有耗时操作下沉到 `nemacounter` 模块，并通过回调把进度和日志回传给界面。
+- GUI 只负责交互与展示，不直接实现检测/训练算法；所有耗时操作下沉到 `pcncounter` 模块，并通过回调把进度和日志回传给界面。
 - 所有流程统一使用 `get_base_path()` / `resource_path()` 定位资源，兼容源码运行和 PyInstaller 打包后的 `_internal` 目录。
 - 检测结果统一落在程序根目录下的 `project/`，由 `project_web.py` 负责生成可浏览的 HTML 汇总。
 
@@ -40,18 +40,18 @@
 
 | 模块 | 主要职责 | 关键入口 |
 |------|----------|----------|
-| `Nemacounter_gui.py` | 主窗口、标签页、设置持久化、按钮回调 | `PCNCounterGUI`、`load_gui_settings()`、`save_gui_settings()`、`resource_path()` |
-| `nemacounter/detection.py` | YOLOv5 推理、后处理（NMS/桥接框抑制/尺寸过滤/形状先验）、结果落盘 | `detection_workflow()`、`PCNCounterDetection`、`suppress_overlapping_cysts()` |
-| `nemacounter/deduplication.py` | SIFT + 单应矩阵对齐跨视野图像，去重重复孢囊 | `run_deduplication()`、`compute_homography()` |
-| `nemacounter/edition.py` | OpenCV 交互式画框编辑、校正结果导出 | `edition_workflow()`、`run_manual_annotation()` |
-| `nemacounter/retrain.py` | 再训练标注、断点续标、YOLO 数据集导出、批次报告与准确率评分 | `retrain_workflow()`、`export_yolo_dataset()`、`register_retrain_session()` |
-| `nemacounter/segmentation.py` | 加载 SAM 并对检出目标生成掩膜 | `PCNCounterSegmentation`、`segmentation_workflow()` |
-| `nemacounter/evaluation.py` | 按面积分桶计算检测准确率 | `evaluate_globinfo()` |
-| `nemacounter/overlay_labels.py` | 从带颜色画框的图片反推 YOLO 标签并划分数据集 | `build_dataset_from_folder()`、`extract_boxes_from_image()` |
-| `nemacounter/project_web.py` | 任务索引、详情页、标注预览图、favicon 生成与旧数据修复 | `register_detection_task()`、`open_index()`、`_repair_empty_tasks()` |
-| `nemacounter/common.py` | 中文路径安全的图像读写、`globinfo` / `summary` 汇总表构建 | `imread_unicode()`、`create_summary_table()` |
-| `nemacounter/utils.py` | 图片枚举、CPU 限制等通用工具 | `list_image_files()`、`set_cpu_usage()` |
-| `nemacounter/argsparsers.py` | 三个命令行入口的参数定义 | `detection_argument_parser()` 等 |
+| `PCNCounter_gui.py` | 主窗口、标签页、设置持久化、按钮回调 | `PCNCounterGUI`、`load_gui_settings()`、`save_gui_settings()`、`resource_path()` |
+| `pcncounter/detection.py` | YOLOv5 推理、后处理（NMS/桥接框抑制/尺寸过滤/形状先验）、结果落盘 | `detection_workflow()`、`PCNCounterDetection`、`suppress_overlapping_cysts()` |
+| `pcncounter/deduplication.py` | SIFT + 单应矩阵对齐跨视野图像，去重重复孢囊 | `run_deduplication()`、`compute_homography()` |
+| `pcncounter/edition.py` | OpenCV 交互式画框编辑、校正结果导出 | `edition_workflow()`、`run_manual_annotation()` |
+| `pcncounter/retrain.py` | 再训练标注、断点续标、YOLO 数据集导出、批次报告与准确率评分 | `retrain_workflow()`、`export_yolo_dataset()`、`register_retrain_session()` |
+| `pcncounter/segmentation.py` | 加载 SAM 并对检出目标生成掩膜 | `PCNCounterSegmentation`、`segmentation_workflow()` |
+| `pcncounter/evaluation.py` | 按面积分桶计算检测准确率 | `evaluate_globinfo()` |
+| `pcncounter/overlay_labels.py` | 从带颜色画框的图片反推 YOLO 标签并划分数据集 | `build_dataset_from_folder()`、`extract_boxes_from_image()` |
+| `pcncounter/project_web.py` | 任务索引、详情页、标注预览图、favicon 生成与旧数据修复 | `register_detection_task()`、`open_index()`、`_repair_empty_tasks()` |
+| `pcncounter/common.py` | 中文路径安全的图像读写、`globinfo` / `summary` 汇总表构建 | `imread_unicode()`、`create_summary_table()` |
+| `pcncounter/utils.py` | 图片枚举、CPU 限制等通用工具 | `list_image_files()`、`set_cpu_usage()` |
+| `pcncounter/argsparsers.py` | 三个命令行入口的参数定义 | `detection_argument_parser()` 等 |
 | `build.py` | 图标规范化与 PyInstaller 打包 | `ensure_app_icon()`、`build_exe()` |
 
 ---
@@ -142,8 +142,8 @@ project/
 | 增加后处理规则 | `detection.py` 的 `suppress_*` / `filter_boxes_by_size` / `apply_shape_prior` |
 | 改进去重算法 | `deduplication.py` 的 `compute_homography()` 与 `run_deduplication()` |
 | 新增汇总页面字段 | `project_web.py` 的 `_render_index()` / `_render_detail()` 与 `build_entries_*` |
-| 增加 GUI 标签页 | `Nemacounter_gui.py` 的 `PCNCounterGUI` 标签页构建方法 |
-| 支持新图像格式 | `nemacounter/utils.py` 的 `list_image_files()` |
+| 增加 GUI 标签页 | `PCNCounter_gui.py` 的 `PCNCounterGUI` 标签页构建方法 |
+| 支持新图像格式 | `pcncounter/utils.py` 的 `list_image_files()` |
 
 ---
 

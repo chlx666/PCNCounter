@@ -25,14 +25,14 @@
 ## 目录结构
 
 ```
-NemaCounter-master/
-├── Nemacounter_gui.py          # GUI 主程序入口
-├── Nemacounter_detection.py    # 检测命令行入口
-├── Nemacounter_edition.py      # 手动编辑命令行入口
-├── Nemacounter_segmentation.py # 分割命令行入口
-├── Nemacounter_gui.spec        # PyInstaller 打包配置
+PCNCounter/
+├── PCNCounter_gui.py          # GUI 主程序入口
+├── PCNCounter_detection.py    # 检测命令行入口
+├── PCNCounter_edition.py      # 手动编辑命令行入口
+├── PCNCounter_segmentation.py # 分割命令行入口
+├── PCNCounter_gui.spec        # PyInstaller 打包配置
 ├── build.py                    # 打包脚本（自动维护 conf/icon.ico）
-├── nemacounter/                # 核心业务模块（见 doc/ARCHITECTURE.md）
+├── pcncounter/                # 核心业务模块（见 doc/ARCHITECTURE.md）
 │   ├── argsparsers.py          # 命令行参数
 │   ├── common.py               # 公共工具（图像读写、汇总表等）
 │   ├── deduplication.py        # 跨图片去重
@@ -103,15 +103,15 @@ seganymodel_path = models/sam_vit_h_4b8939.pth
 ### 4. 运行
 
 ```bash
-python Nemacounter_gui.py
+python PCNCounter_gui.py
 ```
 
 命令行方式（高级用户）：
 
 ```bash
-python Nemacounter_detection.py --help
-python Nemacounter_edition.py --help
-python Nemacounter_segmentation.py --help
+python PCNCounter_detection.py --help
+python PCNCounter_edition.py --help
+python PCNCounter_segmentation.py --help
 ```
 
 ### 5. 打包为桌面程序

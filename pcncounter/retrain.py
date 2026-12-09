@@ -15,7 +15,7 @@ import shutil
 import time
 from datetime import datetime
 
-import nemacounter.common as common
+import pcncounter.common as common
 
 # ============================================================
 # 全局状态（每个图片标注会话的状态）
@@ -705,7 +705,7 @@ names:
         f.write(yaml_content)
 
     # ---- 导出验证集真值，用于「结果」页评估 ----
-    from nemacounter.evaluation import write_validation_gt
+    from pcncounter.evaluation import write_validation_gt
     write_validation_gt(val_gt_rows, os.path.join(dataset_dir, "validation_gt.csv"))
 
     # ---- 生成每张图片的详细校正记录 CSV ----

@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 import os
 
-import nemacounter.common as common
+import pcncounter.common as common
 
 # Initialize global variables
 drawing = False
